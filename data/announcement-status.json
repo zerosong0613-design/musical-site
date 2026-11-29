@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-11-29T02:02:14.974Z",
+ "checkedAt": "2026-11-29T08:14:20.262Z",
  "sources": [
   {
    "url": "https://www.ticketlink.co.kr/help/notice/66660",
@@ -57,13 +57,13 @@
    "source": "네이버 블로그",
    "query": "뮤지컬 티켓 오픈",
    "status": "checked",
-   "matches": 6
+   "matches": 2
   },
   {
    "source": "네이버 블로그",
    "query": "뮤지컬 캐스팅 스케줄",
    "status": "checked",
-   "matches": 14
+   "matches": 13
   },
   {
    "source": "네이버 웹문서",
@@ -96,6 +96,10 @@
   {
    "url": "https://www.econovill.com/news/articleView.html?idxno=758525",
    "status": "review_needed"
+  },
+  {
+   "url": "http://withinnews.co.kr/news/view.html?section=9&category=126&item=&no=41085",
+   "status": "fetch_failed"
   },
   {
    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16284785",
