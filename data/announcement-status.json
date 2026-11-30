@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-11-29T18:28:06.618Z",
+ "checkedAt": "2026-11-30T02:39:50.736Z",
  "sources": [
   {
    "url": "https://www.ticketlink.co.kr/help/notice/66660",
@@ -57,13 +57,13 @@
    "source": "네이버 블로그",
    "query": "뮤지컬 티켓 오픈",
    "status": "checked",
-   "matches": 5
+   "matches": 4
   },
   {
    "source": "네이버 블로그",
    "query": "뮤지컬 캐스팅 스케줄",
    "status": "checked",
-   "matches": 12
+   "matches": 15
   },
   {
    "source": "네이버 웹문서",
@@ -92,6 +92,18 @@
   {
    "url": "https://www.ticketlink.co.kr/help/notice/55665",
    "status": "verified"
+  },
+  {
+   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3767060",
+   "status": "review_needed"
+  },
+  {
+   "url": "https://swtvnews.com/news/newsview.php?ncode=1065573916114783",
+   "status": "review_needed"
+  },
+  {
+   "url": "https://www.bntnews.co.kr/article/view/bnt202611300154",
+   "status": "fetch_failed"
   },
   {
    "url": "https://www.econovill.com/news/articleView.html?idxno=758525",
@@ -139,22 +151,6 @@
   },
   {
    "url": "https://www.dailian.co.kr/news/view/1718267/?sc=Naver",
-   "status": "review_needed"
-  },
-  {
-   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3759970",
-   "status": "review_needed"
-  },
-  {
-   "url": "https://swtvnews.com/news/newsview.php?ncode=1065575565074361",
-   "status": "review_needed"
-  },
-  {
-   "url": "https://www.sctoday.co.kr/news/articleView.html?idxno=49093",
-   "status": "review_needed"
-  },
-  {
-   "url": "https://www.stardailynews.co.kr/news/articleView.html?idxno=602785",
    "status": "review_needed"
   }
  ]
