@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-11-30T02:39:50.736Z",
+ "checkedAt": "2026-11-30T09:21:20.484Z",
  "sources": [
   {
    "url": "https://www.ticketlink.co.kr/help/notice/66660",
@@ -57,13 +57,13 @@
    "source": "네이버 블로그",
    "query": "뮤지컬 티켓 오픈",
    "status": "checked",
-   "matches": 4
+   "matches": 5
   },
   {
    "source": "네이버 블로그",
    "query": "뮤지컬 캐스팅 스케줄",
    "status": "checked",
-   "matches": 15
+   "matches": 17
   },
   {
    "source": "네이버 웹문서",
@@ -92,6 +92,10 @@
   {
    "url": "https://www.ticketlink.co.kr/help/notice/55665",
    "status": "verified"
+  },
+  {
+   "url": "https://www.sportsworldi.com/newsView/20261130509538",
+   "status": "review_needed"
   },
   {
    "url": "https://www.gukjenews.com/news/articleView.html?idxno=3767060",
@@ -147,10 +151,6 @@
   },
   {
    "url": "http://www.srtimes.kr/news/articleView.html?idxno=218380",
-   "status": "review_needed"
-  },
-  {
-   "url": "https://www.dailian.co.kr/news/view/1718267/?sc=Naver",
    "status": "review_needed"
   }
  ]

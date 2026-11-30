@@ -339,17 +339,6 @@
   ]
  },
  {
-  "id": "ticketlink-66671",
-  "at": "2026-12-02 14:00",
-  "title": "뮤지컬 헬로카봇 <카봇크루가 되어줘!> - 수원 티켓오픈 안내",
-  "vendor": "티켓링크",
-  "round": "",
-  "exclusive": false,
-  "presale": false,
-  "url": "https://www.ticketlink.co.kr/help/notice/66671",
-  "mt20id": null
- },
- {
   "id": "nol-26014509",
   "at": "2026-12-03 14:00",
   "title": "뮤지컬 스위니토드(SWEENEY TODD) - 10주년 티켓오픈",
@@ -378,6 +367,17 @@
   "announcementIds": [
    "announcement-d15c5fe5bded71807f2b"
   ]
+ },
+ {
+  "id": "ticketlink-66671",
+  "at": "2026-12-03 14:00",
+  "title": "뮤지컬 헬로카봇 <카봇크루가 되어줘!> - 수원 티켓오픈 안내",
+  "vendor": "티켓링크",
+  "round": "",
+  "exclusive": false,
+  "presale": false,
+  "url": "https://www.ticketlink.co.kr/help/notice/66671",
+  "mt20id": null
  },
  {
   "id": "nol-26014511",
