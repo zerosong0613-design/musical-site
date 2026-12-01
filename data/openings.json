@@ -1,68 +1,5 @@
 [
  {
-  "id": "ticketlink-66578",
-  "at": "2026-11-24 09:00",
-  "title": "뮤지컬 꽥 <꽥꽥탐험대 ; One Shot, One Team > - 서울​ 티켓오픈 안내",
-  "vendor": "티켓링크",
-  "round": "",
-  "exclusive": false,
-  "presale": false,
-  "url": "https://www.ticketlink.co.kr/help/notice/66578",
-  "mt20id": null
- },
- {
-  "id": "ticketlink-66620",
-  "at": "2026-11-24 09:00",
-  "title": "뮤지컬 꽥 <꽥꽥탐험대 ; One Shot, One Team> - 서울 티켓오픈 안내",
-  "vendor": "티켓링크",
-  "round": "",
-  "exclusive": false,
-  "presale": false,
-  "url": "https://www.ticketlink.co.kr/help/notice/66620",
-  "mt20id": null
- },
- {
-  "id": "melon-13303",
-  "at": "2026-11-24 14:00",
-  "title": "뮤지컬 〈레베카〉 3차 티켓 오픈 안내",
-  "vendor": "멜론티켓",
-  "round": "3차",
-  "exclusive": false,
-  "presale": false,
-  "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13303",
-  "mt20id": "PF302516",
-  "auto": "announcement",
-  "announcementIds": [
-   "announcement-a4a0e96dc208390d315d"
-  ]
- },
- {
-  "id": "nol-26013993",
-  "at": "2026-11-24 14:00",
-  "title": "뮤지컬 〈레베카〉 3차 티켓오픈",
-  "vendor": "NOL 티켓",
-  "round": "3차",
-  "exclusive": false,
-  "presale": false,
-  "url": "https://nol.yanolja.com/ticket/products/26013993",
-  "mt20id": "PF302516",
-  "auto": "announcement",
-  "announcementIds": [
-   "announcement-8b1f82082db4e026c938"
-  ]
- },
- {
-  "id": "ticketlink-66568",
-  "at": "2026-11-24 14:00",
-  "title": "뮤지컬 <마이 블러디 보드카> 낭독 공연 티켓오픈 안내",
-  "vendor": "티켓링크",
-  "round": "",
-  "exclusive": true,
-  "presale": false,
-  "url": "https://www.ticketlink.co.kr/help/notice/66568",
-  "mt20id": null
- },
- {
   "id": "yes24-18869",
   "at": "2026-11-25 11:00",
   "title": "뮤지컬 [렛미플라이] 5차 티켓오픈 안내",
@@ -350,11 +287,33 @@
   ]
  },
  {
-  "id": "nol-26014509",
+  "id": "nol-26017292",
   "at": "2026-12-03 14:00",
-  "title": "뮤지컬 스위니토드(SWEENEY TODD) - 10주년 티켓오픈",
+  "title": "2027 뮤지컬 헬로카봇 〈카봇크루가 되어줘〉 - 수원 티켓오픈",
   "vendor": "NOL 티켓",
   "round": "",
+  "exclusive": false,
+  "presale": false,
+  "url": "https://nol.yanolja.com/ticket/products/26017292",
+  "mt20id": null
+ },
+ {
+  "id": "nol-26017105",
+  "at": "2026-12-03 14:00",
+  "title": "뮤지컬 〈캣츠〉 내한공연 - 성남 (Musical CATS) 티켓오픈",
+  "vendor": "NOL 티켓",
+  "round": "",
+  "exclusive": true,
+  "presale": false,
+  "url": "https://nol.yanolja.com/ticket/products/26017105",
+  "mt20id": null
+ },
+ {
+  "id": "nol-26014509",
+  "at": "2026-12-03 14:00",
+  "title": "뮤지컬 스위니토드(SWEENEY TODD) - 10주년 3차 티켓오픈",
+  "vendor": "NOL 티켓",
+  "round": "3차",
   "exclusive": false,
   "presale": false,
   "url": "https://nol.yanolja.com/ticket/products/26014509",
@@ -389,6 +348,32 @@
   "presale": false,
   "url": "https://www.ticketlink.co.kr/help/notice/66671",
   "mt20id": null
+ },
+ {
+  "id": "ticketlink-66691",
+  "at": "2026-12-04 10:00",
+  "title": "베베핀 뮤지컬 <두근두근 새친구> - 인천 티켓오픈 안내",
+  "vendor": "티켓링크",
+  "round": "",
+  "exclusive": false,
+  "presale": false,
+  "url": "https://www.ticketlink.co.kr/help/notice/66691",
+  "mt20id": null
+ },
+ {
+  "id": "ticketlink-66693",
+  "at": "2026-12-08 15:00",
+  "title": "뮤지컬 < V 에버 애프터 > 마지막 티켓오픈 안내",
+  "vendor": "티켓링크",
+  "round": "마지막",
+  "exclusive": true,
+  "presale": false,
+  "url": "https://www.ticketlink.co.kr/help/notice/66693",
+  "mt20id": "PF302270",
+  "auto": "announcement",
+  "announcementIds": [
+   "announcement-9f1ae41e541a16a3c62b"
+  ]
  },
  {
   "id": "nol-26014511",
