@@ -1,18 +1,6 @@
 {
- "checkedAt": "2026-12-01T16:56:59.282Z",
+ "checkedAt": "2026-12-02T16:45:56.852Z",
  "sources": [
-  {
-   "url": "https://www.ticketlink.co.kr/help/notice/66660",
-   "status": "verified"
-  },
-  {
-   "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18899",
-   "status": "verified"
-  },
-  {
-   "url": "https://www.ticketlink.co.kr/help/notice/66652",
-   "status": "verified"
-  },
   {
    "url": "https://www.ticketlink.co.kr/help/notice/66656",
    "status": "verified"
@@ -20,6 +8,10 @@
   {
    "url": "https://www.ticketlink.co.kr/help/notice/66693",
    "status": "verified"
+  },
+  {
+   "url": "https://gall.dcinside.com/mini/board/view/?id=theatergoing&no=128004&page=1",
+   "status": "review_needed"
   },
   {
    "url": "https://gall.dcinside.com/mini/board/view/?id=theatergoing&no=128000&page=1",
@@ -38,10 +30,6 @@
    "status": "review_needed"
   },
   {
-   "url": "https://gall.dcinside.com/mini/board/view/?id=theatergoing&no=127957&page=1",
-   "status": "review_needed"
-  },
-  {
    "url": "https://gall.dcinside.com/mini/board/lists/?id=theatergoing",
    "status": "checked"
   },
@@ -49,7 +37,7 @@
    "source": "네이버 뉴스",
    "query": "뮤지컬 티켓 오픈",
    "status": "checked",
-   "matches": 19
+   "matches": 16
   },
   {
    "source": "네이버 뉴스",
@@ -67,13 +55,13 @@
    "source": "네이버 블로그",
    "query": "뮤지컬 캐스팅 스케줄",
    "status": "checked",
-   "matches": 11
+   "matches": 15
   },
   {
    "source": "네이버 웹문서",
    "query": "뮤지컬 티켓 오픈",
    "status": "checked",
-   "matches": 5
+   "matches": 4
   },
   {
    "source": "네이버 웹문서",
@@ -90,12 +78,16 @@
    "status": "verified"
   },
   {
+   "url": "https://ticket.yes24.com/Notice",
+   "status": "review_needed"
+  },
+  {
    "url": "https://www.ticketlink.co.kr/help/notice/55665",
    "status": "verified"
   },
   {
-   "url": "https://ticket.yes24.com/Notice",
-   "status": "verified"
+   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3769632",
+   "status": "review_needed"
   },
   {
    "url": "https://www.bntnews.co.kr/article/view/bnt202612010290",
@@ -150,7 +142,15 @@
    "status": "review_needed"
   },
   {
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16290569",
+   "status": "review_needed"
+  },
+  {
    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16284397",
+   "status": "review_needed"
+  },
+  {
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16280841",
    "status": "review_needed"
   }
  ]

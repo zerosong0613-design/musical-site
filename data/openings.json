@@ -1,91 +1,5 @@
 [
  {
-  "id": "yes24-18869",
-  "at": "2026-11-25 11:00",
-  "title": "뮤지컬 [렛미플라이] 5차 티켓오픈 안내",
-  "vendor": "예스24",
-  "round": "5차",
-  "exclusive": false,
-  "presale": false,
-  "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18869",
-  "mt20id": "PF299346",
-  "auto": "announcement",
-  "announcementIds": [
-   "announcement-9a13d116723a4ca5bc2a"
-  ]
- },
- {
-  "id": "nol-26012259",
-  "at": "2026-11-25 11:00",
-  "title": "뮤지컬 〈렛미플라이〉 5차 티켓오픈",
-  "vendor": "NOL 티켓",
-  "round": "5차",
-  "exclusive": false,
-  "presale": false,
-  "url": "https://nol.yanolja.com/ticket/products/26012259",
-  "mt20id": "PF299346",
-  "auto": "announcement",
-  "announcementIds": [
-   "announcement-a6e2fef68258d2b052e8"
-  ]
- },
- {
-  "id": "ticketlink-66574",
-  "at": "2026-11-25 11:00",
-  "title": "뮤지컬 <렛미플라이> 5차 티켓오픈 안내",
-  "vendor": "티켓링크",
-  "round": "5차",
-  "exclusive": false,
-  "presale": false,
-  "url": "https://www.ticketlink.co.kr/help/notice/66574",
-  "mt20id": "PF299346",
-  "auto": "announcement",
-  "announcementIds": [
-   "announcement-b14f6bfc8154dd60ba2d"
-  ]
- },
- {
-  "id": "nol-26007416",
-  "at": "2026-11-25 14:00",
-  "title": "뮤지컬 〈겨울왕국〉 한국 초연 (FROZEN The Musical) 티켓오픈",
-  "vendor": "NOL 티켓",
-  "round": "",
-  "exclusive": false,
-  "presale": false,
-  "url": "https://nol.yanolja.com/ticket/products/26007416",
-  "mt20id": "PF292160",
-  "auto": "announcement",
-  "announcementIds": [
-   "announcement-c1970e10d6cd64c8c11e"
-  ]
- },
- {
-  "id": "yes24-18846",
-  "at": "2026-11-25 14:00",
-  "title": "뮤지컬 <겨울왕국> 한국 초연 - 종연시즌 1월 티켓오픈 안내",
-  "vendor": "예스24",
-  "round": "",
-  "exclusive": false,
-  "presale": false,
-  "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18846",
-  "mt20id": "PF292160",
-  "auto": "announcement",
-  "announcementIds": [
-   "announcement-f2c95ba02759e0874806"
-  ]
- },
- {
-  "id": "ticketlink-66592",
-  "at": "2026-11-25 14:00",
-  "title": "뮤지컬 <길동> 낭독 쇼케이스 티켓오픈 안내",
-  "vendor": "티켓링크",
-  "round": "",
-  "exclusive": true,
-  "presale": false,
-  "url": "https://www.ticketlink.co.kr/help/notice/66592",
-  "mt20id": null
- },
- {
   "id": "nol-26015650",
   "at": "2026-11-26 14:00",
   "title": "뮤지컬 〈해밀턴〉 내한공연 - 서울 (Musical HAMILTON) 티켓오픈",
@@ -358,6 +272,17 @@
   "exclusive": false,
   "presale": false,
   "url": "https://www.ticketlink.co.kr/help/notice/66691",
+  "mt20id": null
+ },
+ {
+  "id": "ticketlink-66701",
+  "at": "2026-12-07 11:00",
+  "title": "2026 뮤지컬 <어쩌면 해피엔딩> 온라인 유료 중계​ 티켓오픈 안내",
+  "vendor": "티켓링크",
+  "round": "",
+  "exclusive": true,
+  "presale": false,
+  "url": "https://www.ticketlink.co.kr/help/notice/66701",
   "mt20id": null
  },
  {
