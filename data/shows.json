@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T16:42:24.238Z",
+ "generatedAt": "2026-12-03T20:59:39.407Z",
  "source": "(재)예술경영지원센터 공연예술통합전산망(www.kopis.or.kr)",
  "criteria": {
   "regions": [
@@ -2297,41 +2297,6 @@
    "updatedAt": "2026-02-25 17:46:06"
   },
   {
-   "id": "PF306944",
-   "title": "퍼즐: 기억의 한 조각 [용인]",
-   "from": "2026-12-02",
-   "to": "2026-12-03",
-   "openrun": false,
-   "venue": "용인문화예술원 (마루홀)",
-   "venueId": "FC000664",
-   "hallId": "FC000664-01",
-   "seats": 290,
-   "large": false,
-   "child": "N",
-   "cast": "",
-   "images": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306944_202611191125509230.png"
-   ],
-   "area": "경기도",
-   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306944_261119_112550.png",
-   "state": "공연중",
-   "prices": "전석 10,000원",
-   "times": "수요일 ~ 목요일(19:30)",
-   "runtime": "",
-   "age": "전체 관람가",
-   "producer": "",
-   "license": false,
-   "creative": true,
-   "links": [
-    {
-     "name": "네이버N예약",
-     "url": "https://booking.naver.com/booking/12/bizes/1777165"
-    }
-   ],
-   "registeredAt": "2026-11-19 11:25:51",
-   "updatedAt": "2026-11-23 18:00:03.090735"
-  },
-  {
    "id": "PF302677",
    "title": "미세스 다웃파이어 [서울]",
    "from": "2026-12-03",
@@ -2414,43 +2379,6 @@
    "updatedAt": "2026-11-26 15:00:03.018671"
   },
   {
-   "id": "PF306330",
-   "title": "DMZ 낭독공연",
-   "from": "2026-12-03",
-   "to": "2026-12-03",
-   "openrun": false,
-   "venue": "홍익대 대학로 아트센터 (대극장)",
-   "venueId": "FC001208",
-   "hallId": "FC001208-01",
-   "seats": 702,
-   "large": true,
-   "child": "N",
-   "cast": "차지현, 박경호, 지현준, 강기둥, 김우성, 김민규, 김예환 등",
-   "images": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306330_202611131051320682.jpg",
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306330_202611131051320601.jpg",
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306330_202611131051320400.jpg"
-   ],
-   "area": "서울특별시",
-   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306330_261113_105132.jpg",
-   "state": "공연중",
-   "prices": "1층석 30,000원, 2층석 20,000원",
-   "times": "목요일(19:00)",
-   "runtime": "2시간 10분",
-   "age": "만 11세 이상",
-   "producer": "쎈스(CenS)",
-   "license": false,
-   "creative": true,
-   "links": [
-    {
-     "name": "NHN티켓링크",
-     "url": "http://www.ticketlink.co.kr/product/66949"
-    }
-   ],
-   "registeredAt": "2026-11-13 10:51:32",
-   "updatedAt": "2026-11-13 15:00:03.532917"
-  },
-  {
    "id": "PF303902",
    "title": "사랑을 노래한 시 [인천]",
    "from": "2026-12-04",
@@ -2471,7 +2399,7 @@
    ],
    "area": "인천광역시",
    "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303902_261020_141505.jpg",
-   "state": "공연예정",
+   "state": "공연중",
    "prices": "전석 15,000원",
    "times": "화요일 ~ 금요일(19:30), 토요일 ~ 일요일(15:00)",
    "runtime": "1시간 30분",
@@ -2506,7 +2434,7 @@
    ],
    "area": "인천광역시",
    "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303912_261020_144334.gif",
-   "state": "공연예정",
+   "state": "공연중",
    "prices": "전석 66,000원",
    "times": "금요일(19:30), 토요일(14:00)",
    "runtime": "1시간 50분",
@@ -2548,7 +2476,7 @@
    ],
    "area": "서울특별시",
    "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303043_261012_171201.gif",
-   "state": "공연예정",
+   "state": "공연중",
    "prices": "VIP석 180,000원, R석 150,000원, S석 110,000원, A석 80,000원",
    "times": "화요일(19:30), 수요일(14:30,19:30), 목요일 ~ 금요일(19:30), 토요일(14:00,19:00), 일요일(13:00,18:00), HOL(14:00,19:00)",
    "runtime": "2시간 50분",
@@ -2591,7 +2519,7 @@
    ],
    "area": "경기도",
    "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303612_261016_141757.jpg",
-   "state": "공연예정",
+   "state": "공연중",
    "prices": "R석 60,000원, S석 50,000원, A석 40,000원",
    "times": "금요일(19:30), 토요일(15:00)",
    "runtime": "1시간 20분",
@@ -2630,7 +2558,7 @@
    ],
    "area": "서울특별시",
    "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305676_261106_132405.jpg",
-   "state": "공연예정",
+   "state": "공연중",
    "prices": "전석 45,000원",
    "times": "화요일 ~ 금요일(20:00), 토요일(14:00,17:30), 일요일(14:00)",
    "runtime": "1시간 15분",
@@ -3942,6 +3870,10 @@
    "creative": true,
    "links": [
     {
+     "name": "NHN티켓링크",
+     "url": "http://www.ticketlink.co.kr/product/67250"
+    },
+    {
      "name": "나눔티켓",
      "url": "https://www.nanumticket.or.kr/pe/detail.html?p_marking=&p_new=&start2=0&page_no2=&p_idx=14228"
     },
@@ -3959,7 +3891,7 @@
     }
    ],
    "registeredAt": "2026-11-20 14:27:35",
-   "updatedAt": "2026-11-30 14:25:04"
+   "updatedAt": "2026-12-03 12:46:50"
   },
   {
    "id": "PF306608",
@@ -3991,10 +3923,14 @@
     {
      "name": "놀유니버스",
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016385"
+    },
+    {
+     "name": "타임티켓",
+     "url": "https://timeticket.co.kr/product/7551"
     }
    ],
    "registeredAt": "2026-11-16 17:08:20",
-   "updatedAt": "2026-11-16 18:00:03.025754"
+   "updatedAt": "2026-12-03 14:00:53"
   },
   {
    "id": "PF301439",
@@ -4239,10 +4175,14 @@
     {
      "name": "예스24",
      "url": "https://ticket.yes24.com/Perf/61187"
+    },
+    {
+     "name": "타임티켓",
+     "url": "https://timeticket.co.kr/product/7619"
     }
    ],
    "registeredAt": "2026-11-18 15:23:53",
-   "updatedAt": "2026-11-18 18:00:03.13037"
+   "updatedAt": "2026-12-03 11:28:01"
   },
   {
    "id": "PF306985",
@@ -4459,6 +4399,41 @@
    ],
    "registeredAt": "2026-11-10 15:02:38",
    "updatedAt": "2026-11-10 18:00:03.035831"
+  },
+  {
+   "id": "PF308063",
+   "title": "CHRISTMAS EVE EVE",
+   "from": "2026-12-23",
+   "to": "2026-12-23",
+   "openrun": false,
+   "venue": "거암아트홀 (거암아트홀)",
+   "venueId": "FC003195",
+   "hallId": "FC003195-01",
+   "seats": 144,
+   "large": false,
+   "child": "N",
+   "cast": "이응광, 존 아이젠, 다움, 이소영",
+   "images": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308063_202612031020039320.jpg"
+   ],
+   "area": "서울특별시",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308063_261203_102003.jpg",
+   "state": "공연예정",
+   "prices": "전석 100,000원",
+   "times": "수요일(19:30)",
+   "runtime": "1시간 20분",
+   "age": "만 7세 이상",
+   "producer": "",
+   "license": false,
+   "creative": false,
+   "links": [
+    {
+     "name": "NHN티켓링크",
+     "url": "http://www.ticketlink.co.kr/product/67467"
+    }
+   ],
+   "registeredAt": "2026-12-03 10:20:04",
+   "updatedAt": "2026-12-03 15:00:03.155719"
   },
   {
    "id": "PF299684",
