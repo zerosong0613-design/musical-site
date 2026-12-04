@@ -281,6 +281,21 @@
   ]
  },
  {
+  "id": "yes24-18935",
+  "at": "2026-12-08 15:00",
+  "title": "뮤지컬 [앨런튜링] 2차 티켓오픈 안내",
+  "vendor": "예스24",
+  "round": "2차",
+  "exclusive": false,
+  "presale": false,
+  "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18935",
+  "mt20id": "PF304068",
+  "auto": "announcement",
+  "announcementIds": [
+   "announcement-5d7ff7b34e21e8684675"
+  ]
+ },
+ {
   "id": "ticketlink-66693",
   "at": "2026-12-08 15:00",
   "title": "뮤지컬 < V 에버 애프터 > 마지막 티켓오픈 안내",
@@ -296,6 +311,21 @@
   ]
  },
  {
+  "id": "nol-26014511",
+  "at": "2026-12-09 11:00",
+  "title": "</path></svg> <div class=\"d_flex flex-d_column gap_sp_6 w_100% min-w_0\"> 뮤지컬 〈여신님이 보고 계셔〉 3차 티켓오픈",
+  "vendor": "NOL 티켓",
+  "round": "3차",
+  "exclusive": true,
+  "presale": false,
+  "url": "https://nol.yanolja.com/ticket/products/26014511",
+  "mt20id": "PF303673",
+  "auto": "announcement",
+  "announcementIds": [
+   "announcement-1688c95b6771502454d8"
+  ]
+ },
+ {
   "id": "nol-26017078",
   "at": "2026-12-09 11:00",
   "title": "뮤지컬 〈모차르트!〉 1차 티켓오픈",
@@ -305,21 +335,6 @@
   "presale": false,
   "url": "https://nol.yanolja.com/ticket/products/26017078",
   "mt20id": null
- },
- {
-  "id": "nol-26014511",
-  "at": "2026-12-09 11:00",
-  "title": "뮤지컬 〈여신님이 보고 계셔〉 티켓오픈",
-  "vendor": "NOL 티켓",
-  "round": "",
-  "exclusive": false,
-  "presale": false,
-  "url": "https://nol.yanolja.com/ticket/products/26014511",
-  "mt20id": "PF303673",
-  "auto": "announcement",
-  "announcementIds": [
-   "announcement-1688c95b6771502454d8"
-  ]
  },
  {
   "id": "yes24-18922",

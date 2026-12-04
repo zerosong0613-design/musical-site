@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-03T21:03:17.832Z",
+ "checkedAt": "2026-12-04T01:40:22.917Z",
  "sources": [
   {
    "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18923",
@@ -8,6 +8,10 @@
   {
    "url": "https://www.ticketlink.co.kr/help/notice/66711",
    "status": "verified"
+  },
+  {
+   "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18935",
+   "status": "review_needed"
   },
   {
    "url": "https://www.ticketlink.co.kr/help/notice/66693",
@@ -49,19 +53,19 @@
    "source": "네이버 뉴스",
    "query": "뮤지컬 티켓 오픈",
    "status": "checked",
-   "matches": 13
+   "matches": 12
   },
   {
    "source": "네이버 뉴스",
    "query": "뮤지컬 캐스팅 스케줄",
    "status": "checked",
-   "matches": 5
+   "matches": 4
   },
   {
    "source": "네이버 블로그",
    "query": "뮤지컬 티켓 오픈",
    "status": "checked",
-   "matches": 5
+   "matches": 4
   },
   {
    "source": "네이버 블로그",
@@ -134,19 +138,11 @@
    "status": "review_needed"
   },
   {
-   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16284785",
-   "status": "review_needed"
-  },
-  {
    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16290569",
    "status": "review_needed"
   },
   {
    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16284397",
-   "status": "review_needed"
-  },
-  {
-   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16280841",
    "status": "review_needed"
   }
  ]
