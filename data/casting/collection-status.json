@@ -329,7 +329,12 @@
       "to": "2027-01-03",
       "rows": 35,
       "dataCheckedAt": "2026-12-04",
-      "sourceIssues": []
+      "sourceIssues": [
+        {
+          "url": "https://ticket.yes24.com/Perf/60836",
+          "status": "blocked"
+        }
+      ]
     },
     {
       "mt20id": "PF305507",
@@ -611,6 +616,19 @@
       "sourceCheckedAt": "2026-12-04"
     },
     {
+      "mt20id": "PF308266",
+      "title": "The Mission: K 새벽을 연 사람들",
+      "checkedAt": "2026-12-04",
+      "status": "blocked",
+      "label": "접근 제한",
+      "sourceIssues": [
+        {
+          "url": "https://ticket.yes24.com/Perf/61366",
+          "status": "blocked"
+        }
+      ]
+    },
+    {
       "mt20id": "PF306119",
       "title": "해밀턴 내한공연 (Musical HAMILTON) [서울]",
       "checkedAt": "2026-12-04",
@@ -622,6 +640,14 @@
           "status": "blocked"
         }
       ]
+    },
+    {
+      "mt20id": "PF308269",
+      "title": "캣츠 내한공연 (Musical CATS) [성남]",
+      "checkedAt": "2026-12-04",
+      "status": "pending_extraction",
+      "label": "이미지 확보·표 판독 대기",
+      "sourceCheckedAt": "2026-12-04"
     }
   ],
   "excluded": [

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T20:59:39.407Z",
+ "generatedAt": "2026-12-04T10:38:10.508Z",
  "source": "(재)예술경영지원센터 공연예술통합전산망(www.kopis.or.kr)",
  "criteria": {
   "regions": [
@@ -3886,12 +3886,16 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016739"
     },
     {
+     "name": "예스24",
+     "url": "https://ticket.yes24.com/Perf/61318"
+    },
+    {
      "name": "타임티켓",
      "url": "https://timeticket.co.kr/product/7584"
     }
    ],
    "registeredAt": "2026-11-20 14:27:35",
-   "updatedAt": "2026-12-03 12:46:50"
+   "updatedAt": "2026-12-04 16:31:32"
   },
   {
    "id": "PF306608",
@@ -4738,6 +4742,101 @@
    "updatedAt": "2026-10-14 13:10:52"
   },
   {
+   "id": "PF308222",
+   "title": "어느 겨울의 광장 [대학로]",
+   "from": "2027-01-05",
+   "to": "2027-01-10",
+   "openrun": false,
+   "venue": "열린극장 (열린극장)",
+   "venueId": "FC000516",
+   "hallId": "FC000516-01",
+   "seats": 150,
+   "large": false,
+   "child": "N",
+   "cast": "은유리, 이다윗, 김혜인, 심재민, 박희석, 조승한",
+   "images": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308222_202612040209519963.jpg",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308222_202612040209519902.jpg",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308222_202612040209519601.jpg",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308222_202612040209519260.jpg"
+   ],
+   "area": "서울특별시",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308222_261204_140951.gif",
+   "state": "공연예정",
+   "prices": "전석 50,000원",
+   "times": "화요일 ~ 금요일(19:30), 토요일 ~ 일요일(19:30)",
+   "runtime": "1시간 20분",
+   "age": "만 7세 이상",
+   "producer": "우행시 극단",
+   "license": false,
+   "creative": true,
+   "links": [
+    {
+     "name": "놀유니버스",
+     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017062"
+    }
+   ],
+   "registeredAt": "2026-12-04 14:09:52",
+   "updatedAt": "2026-12-04 15:00:03.078059"
+  },
+  {
+   "id": "PF308266",
+   "title": "The Mission: K 새벽을 연 사람들",
+   "from": "2027-01-13",
+   "to": "2027-01-17",
+   "openrun": false,
+   "venue": "세종문화회관 (세종대극장)",
+   "venueId": "FC000020",
+   "hallId": "FC000020-01",
+   "seats": 3022,
+   "large": true,
+   "child": "N",
+   "cast": "한지상, 신은총, 김동준, 강균성, 권용현, 최영재, 임정진 등",
+   "images": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308266_202612040445271132.png",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308266_202612040445270841.png",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308266_202612040445269590.png"
+   ],
+   "area": "서울특별시",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308266_261204_164526.png",
+   "state": "공연예정",
+   "prices": "VIP석 170,000원, R석 150,000원, S석 130,000원, A석 100,000원, B석 70,000원",
+   "times": "수요일 ~ 목요일(19:30), 금요일(14:00,19:30), 토요일(14:00,18:30), 일요일(15:00)",
+   "runtime": "2시간 20분",
+   "age": "7세 이상",
+   "producer": "",
+   "license": false,
+   "creative": true,
+   "links": [
+    {
+     "name": "NHN티켓링크",
+     "url": "http://www.ticketlink.co.kr/product/67254"
+    },
+    {
+     "name": "놀유니버스",
+     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=P0004950"
+    },
+    {
+     "name": "멜론티켓",
+     "url": "https://ticket.melon.com/performance/index.htm?prodId=214456"
+    },
+    {
+     "name": "세종문화회관",
+     "url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37880&menuNo=200320"
+    },
+    {
+     "name": "예스24",
+     "url": "https://ticket.yes24.com/Perf/61366"
+    },
+    {
+     "name": "클립서비스주식회사",
+     "url": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79591"
+    }
+   ],
+   "registeredAt": "2026-12-04 16:45:27",
+   "updatedAt": "2026-12-04 18:00:03.101104"
+  },
+  {
    "id": "PF306119",
    "title": "해밀턴 내한공연 (Musical HAMILTON) [서울]",
    "from": "2027-01-21",
@@ -4788,6 +4887,41 @@
    ],
    "registeredAt": "2026-11-11 14:47:17",
    "updatedAt": "2026-11-12 11:22:42"
+  },
+  {
+   "id": "PF308269",
+   "title": "캣츠 내한공연 (Musical CATS) [성남]",
+   "from": "2027-01-29",
+   "to": "2027-01-31",
+   "openrun": false,
+   "venue": "성남아트센터 (오페라하우스)",
+   "venueId": "FC000016",
+   "hallId": "FC000016-02",
+   "seats": 1804,
+   "large": true,
+   "child": "N",
+   "cast": "오스틴 치코지, 브리트니 반 로거렌버그, 캐시엘 이톡-위닉, 찰리 팔로우스, 셰-잔 잡, 신디-앤 에이브러햄스, 클리토 반 로이 등",
+   "images": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308269_202612040501373300.jpg"
+   ],
+   "area": "경기도",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308269_261204_170137.gif",
+   "state": "공연예정",
+   "prices": "젤리클석  180,000원, VIP석 180,000원, R석 150,000원, S석 120,000원, A석 80,000원",
+   "times": "금요일(19:30), 토요일 ~ 일요일(14:00,19:00)",
+   "runtime": "2시간 40분",
+   "age": "만 8세 이상",
+   "producer": "에스앤코(S&CO)",
+   "license": false,
+   "creative": false,
+   "links": [
+    {
+     "name": "놀유니버스",
+     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017105"
+    }
+   ],
+   "registeredAt": "2026-12-04 17:01:37",
+   "updatedAt": "2026-12-04 18:00:03.101104"
   }
  ]
 }
