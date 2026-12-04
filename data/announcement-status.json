@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-04T10:41:37.074Z",
+ "checkedAt": "2026-12-04T13:52:01.909Z",
  "sources": [
   {
    "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18923",
@@ -28,6 +28,10 @@
   {
    "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18938",
    "status": "review_needed"
+  },
+  {
+   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13447",
+   "status": "verified"
   },
   {
    "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18939",
@@ -79,7 +83,7 @@
    "source": "네이버 블로그",
    "query": "뮤지컬 캐스팅 스케줄",
    "status": "checked",
-   "matches": 11
+   "matches": 12
   },
   {
    "source": "네이버 웹문서",

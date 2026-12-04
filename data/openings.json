@@ -426,6 +426,23 @@
   ]
  },
  {
+  "id": "melon-13447",
+  "at": "2026-12-11 14:00",
+  "title": "뮤지컬 〈두 도시 이야기〉 4차 티켓 오픈 안내",
+  "vendor": "멜론티켓",
+  "round": "4차",
+  "exclusive": false,
+  "presale": false,
+  "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13447",
+  "mt20id": "PF300974",
+  "auto": "announcement",
+  "announcementIds": [
+   "announcement-8fbded3e3f51b990f361"
+  ],
+  "performanceFrom": "2027-01-05",
+  "performanceTo": "2027-01-24"
+ },
+ {
   "id": "yes24-18939",
   "at": "2026-12-11 15:00",
   "title": "뮤지컬 [윌리엄과 윌리엄의 윌리엄들] 2차 티켓오픈 안내",
