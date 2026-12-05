@@ -443,6 +443,21 @@
   "performanceTo": "2027-01-24"
  },
  {
+  "id": "nol-26013098",
+  "at": "2026-12-11 14:00",
+  "title": "뮤지컬 〈두 도시 이야기〉 티켓오픈",
+  "vendor": "NOL 티켓",
+  "round": "",
+  "exclusive": false,
+  "presale": false,
+  "url": "https://nol.yanolja.com/ticket/products/26013098",
+  "mt20id": "PF300974",
+  "auto": "announcement",
+  "announcementIds": [
+   "announcement-3f528caf57c058c76345"
+  ]
+ },
+ {
   "id": "yes24-18939",
   "at": "2026-12-11 15:00",
   "title": "뮤지컬 [윌리엄과 윌리엄의 윌리엄들] 2차 티켓오픈 안내",
