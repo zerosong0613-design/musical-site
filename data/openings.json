@@ -473,6 +473,21 @@
   ]
  },
  {
+  "id": "ticketlink-66726",
+  "at": "2026-12-15 10:00",
+  "title": "한국수력원자력 프리미어 뮤지컬 <캣츠> 내한공연 티켓오픈 안내",
+  "vendor": "티켓링크",
+  "round": "",
+  "exclusive": false,
+  "presale": false,
+  "url": "https://www.ticketlink.co.kr/help/notice/66726",
+  "mt20id": "PF308269",
+  "auto": "announcement",
+  "announcementIds": [
+   "announcement-e966b32a8194966ee955"
+  ]
+ },
+ {
   "id": "ticketlink-66665",
   "at": "2026-12-15 14:00",
   "title": "2027 뮤지컬 <클래식> 티켓오픈 안내",

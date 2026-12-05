@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T10:38:10.508Z",
+ "generatedAt": "2026-12-05T02:51:47.026Z",
  "source": "(재)예술경영지원센터 공연예술통합전산망(www.kopis.or.kr)",
  "criteria": {
   "regions": [
@@ -2598,7 +2598,7 @@
    ],
    "area": "인천광역시",
    "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306974_261119_135102.png",
-   "state": "공연예정",
+   "state": "공연중",
    "prices": "전석 22,900원",
    "times": "화요일(11:00), 토요일 ~ 일요일(13:00,15:00)",
    "runtime": "55분",
@@ -2633,7 +2633,7 @@
    ],
    "area": "서울특별시",
    "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF302015_260929_151431.gif",
-   "state": "공연예정",
+   "state": "공연중",
    "prices": "OP석 170,000원, VIP석 170,000원, 시카고석 160,000원, R석 150,000원, S석 110,000원, A석 80,000원",
    "times": "화요일 ~ 목요일(19:30), 금요일(15:00,19:30), 토요일(14:00,18:30), 일요일(14:00)",
    "runtime": "2시간 25분",
@@ -2684,7 +2684,7 @@
    ],
    "area": "서울특별시",
    "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305887_261109_171617.jpg",
-   "state": "공연예정",
+   "state": "공연중",
    "prices": "R석 60,000원, S석 40,000원",
    "times": "월요일 ~ 금요일(20:00), 토요일 ~ 일요일(15:00)",
    "runtime": "2시간",
