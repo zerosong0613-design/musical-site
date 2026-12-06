@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T02:51:47.026Z",
+ "generatedAt": "2026-12-06T02:14:16.751Z",
  "source": "(재)예술경영지원센터 공연예술통합전산망(www.kopis.or.kr)",
  "criteria": {
   "regions": [
@@ -2344,41 +2344,6 @@
    "updatedAt": "2026-11-27 15:57:18"
   },
   {
-   "id": "PF307519",
-   "title": "번지점프 [포천]",
-   "from": "2026-12-03",
-   "to": "2026-12-05",
-   "openrun": false,
-   "venue": "대진대학교 (예술관 소극장)",
-   "venueId": "FC001950",
-   "hallId": "FC001950-02",
-   "seats": 50,
-   "large": false,
-   "child": "N",
-   "cast": "정태원, 김예은, 김세연, 서강유, 장이안, 임려은, 박천 등",
-   "images": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307519_202611261243573280.jpg"
-   ],
-   "area": "경기도",
-   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307519_261126_124357.jpg",
-   "state": "공연중",
-   "prices": "전석무료",
-   "times": "목요일 ~ 금요일(19:00), 토요일(14:00,19:00)",
-   "runtime": "2시간 45분",
-   "age": "만 15세 이상",
-   "producer": "대진대학교 연기예술학과",
-   "license": false,
-   "creative": true,
-   "links": [
-    {
-     "name": "플레이티켓",
-     "url": "http://playticket.co.kr/nav/detail.html?idx=4817"
-    }
-   ],
-   "registeredAt": "2026-11-26 12:43:57",
-   "updatedAt": "2026-11-26 15:00:03.018671"
-  },
-  {
    "id": "PF303902",
    "title": "사랑을 노래한 시 [인천]",
    "from": "2026-12-04",
@@ -2415,45 +2380,6 @@
    ],
    "registeredAt": "2026-10-20 14:15:05",
    "updatedAt": "2026-10-20 15:00:00.107706"
-  },
-  {
-   "id": "PF303912",
-   "title": "쉐도우 [인천]",
-   "from": "2026-12-04",
-   "to": "2026-12-05",
-   "openrun": false,
-   "venue": "제물포구문화체육센터(구. 동구문화체육센터) (공연장)",
-   "venueId": "FC002962",
-   "hallId": "FC002962-01",
-   "seats": 495,
-   "large": false,
-   "child": "N",
-   "cast": "신은총, 조용휘, 한지상",
-   "images": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF303912_202610200243344090.png"
-   ],
-   "area": "인천광역시",
-   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303912_261020_144334.gif",
-   "state": "공연중",
-   "prices": "전석 66,000원",
-   "times": "금요일(19:30), 토요일(14:00)",
-   "runtime": "1시간 50분",
-   "age": "만 7세 이상",
-   "producer": "",
-   "license": false,
-   "creative": true,
-   "links": [
-    {
-     "name": "놀유니버스",
-     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014912"
-    },
-    {
-     "name": "엔티켓",
-     "url": "https://www.enticket.com:469/pfm/sub01_view.html?pfmIng=1&p_idx=4445"
-    }
-   ],
-   "registeredAt": "2026-10-20 14:43:34",
-   "updatedAt": "2026-10-21 14:50:05"
   },
   {
    "id": "PF303043",
@@ -2500,45 +2426,6 @@
    ],
    "registeredAt": "2026-10-12 17:12:02",
    "updatedAt": "2026-11-09 14:52:19"
-  },
-  {
-   "id": "PF303612",
-   "title": "오지게 재밌는 가시나들 [안산]",
-   "from": "2026-12-04",
-   "to": "2026-12-05",
-   "openrun": false,
-   "venue": "안산문화예술의전당 (달맞이극장)",
-   "venueId": "FC000018",
-   "hallId": "FC000018-02",
-   "seats": 716,
-   "large": true,
-   "child": "N",
-   "cast": "구옥분, 박채원, 김미려, 강하나, 강정우, 신진경",
-   "images": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF303612_202610160217574430.jpg"
-   ],
-   "area": "경기도",
-   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303612_261016_141757.jpg",
-   "state": "공연중",
-   "prices": "R석 60,000원, S석 50,000원, A석 40,000원",
-   "times": "금요일(19:30), 토요일(15:00)",
-   "runtime": "1시간 20분",
-   "age": "만 7세 이상",
-   "producer": "라이브(주)",
-   "license": false,
-   "creative": true,
-   "links": [
-    {
-     "name": "네이버N예약",
-     "url": "https://booking.naver.com/booking/12/bizes/1744463"
-    },
-    {
-     "name": "예스24",
-     "url": "https://ticket.yes24.com/Perf/60351"
-    }
-   ],
-   "registeredAt": "2026-10-16 14:17:57",
-   "updatedAt": "2026-10-16 15:00:00.152684"
   },
   {
    "id": "PF305676",
@@ -2721,7 +2608,7 @@
    ],
    "area": "경기도",
    "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304274_261023_115010.gif",
-   "state": "공연예정",
+   "state": "공연중",
    "prices": "전석 10,000원",
    "times": "일요일(15:00)",
    "runtime": "1시간 30분",
@@ -2760,7 +2647,7 @@
    ],
    "area": "서울특별시",
    "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305056_261102_131537.gif",
-   "state": "공연예정",
+   "state": "공연중",
    "prices": "전석 88,000원",
    "times": "일요일(17:00)",
    "runtime": "1시간 55분",
