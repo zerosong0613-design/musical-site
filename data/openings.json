@@ -1,16 +1,5 @@
 [
  {
-  "id": "yes24-18897",
-  "at": "2026-11-30 12:00",
-  "title": "뮤지컬 타키포오［몬스터 전쟁의 서막 ; 더 좀비］- 남양주 티켓오픈안내",
-  "vendor": "예스24",
-  "round": "",
-  "exclusive": false,
-  "presale": false,
-  "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18897",
-  "mt20id": null
- },
- {
   "id": "nol-26017095",
   "at": "2026-12-01 14:00",
   "title": "2026 대형 뮤지컬 낭독공연 〈뮤지컬 소현, 새벽을 연 자〉 티켓오픈",
@@ -326,6 +315,17 @@
   "mt20id": null
  },
  {
+  "id": "ticketlink-66730",
+  "at": "2026-12-09 16:00",
+  "title": "뮤지컬 <범도> 쇼케이스 티켓오픈 안내",
+  "vendor": "티켓링크",
+  "round": "",
+  "exclusive": true,
+  "presale": false,
+  "url": "https://www.ticketlink.co.kr/help/notice/66730",
+  "mt20id": null
+ },
+ {
   "id": "yes24-18922",
   "at": "2026-12-10 11:00",
   "title": "뮤지컬 [얼음나무 숲] 2차 티켓오픈 안내",
@@ -356,6 +356,17 @@
   ]
  },
  {
+  "id": "yes24-18948",
+  "at": "2026-12-10 14:00",
+  "title": "뮤지컬 [쉐도우] 1차 티켓오픈 안내",
+  "vendor": "예스24",
+  "round": "1차",
+  "exclusive": false,
+  "presale": false,
+  "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18948",
+  "mt20id": null
+ },
+ {
   "id": "yes24-18937",
   "at": "2026-12-10 14:00",
   "title": "뮤지컬 [이상한 변호사 우영우] 티켓오픈 안내",
@@ -375,6 +386,17 @@
   "exclusive": false,
   "presale": false,
   "url": "https://nol.yanolja.com/ticket/products/26017428",
+  "mt20id": null
+ },
+ {
+  "id": "ticketlink-66731",
+  "at": "2026-12-10 14:00",
+  "title": "뮤지컬 <쉐도우> 1차 티켓오픈 안내",
+  "vendor": "티켓링크",
+  "round": "1차",
+  "exclusive": false,
+  "presale": false,
+  "url": "https://www.ticketlink.co.kr/help/notice/66731",
   "mt20id": null
  },
  {
