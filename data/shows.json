@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T02:14:16.751Z",
+ "generatedAt": "2026-12-07T02:25:24.204Z",
  "source": "(재)예술경영지원센터 공연예술통합전산망(www.kopis.or.kr)",
  "criteria": {
   "regions": [
@@ -967,69 +967,6 @@
    "updatedAt": "2026-11-16 14:04:17"
   },
   {
-   "id": "PF298593",
-   "title": "아나키스트 [대학로]",
-   "from": "2026-09-15",
-   "to": "2026-12-06",
-   "openrun": false,
-   "venue": "예스24아트원(구.대학로아트원씨어터) (1관)",
-   "venueId": "FC000833",
-   "hallId": "FC000833-01",
-   "seats": 393,
-   "large": false,
-   "child": "N",
-   "cast": "김도빈, 최호승, 이진혁, 이지연, 정재환, 정우연, 박좌헌 등",
-   "images": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF298593_202608140414384130.jpg"
-   ],
-   "area": "서울특별시",
-   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF298593_260814_161438.jpg",
-   "state": "공연중",
-   "prices": "R석 77,000원, S석 55,000원",
-   "times": "화요일(20:00), 수요일(16:00,20:00), 목요일 ~ 금요일(20:00), 토요일(15:00,19:00), 일요일(14:00,18:00), HOL(14:00,18:00)",
-   "runtime": "2시간",
-   "age": "만 13세 이상",
-   "producer": "(주)엠비제트컴퍼니",
-   "license": false,
-   "creative": true,
-   "links": [
-    {
-     "name": "L티켓",
-     "url": "https://l-ticket.co.kr/product/detail/135"
-    },
-    {
-     "name": "NHN티켓링크",
-     "url": "http://www.ticketlink.co.kr/product/64924"
-    },
-    {
-     "name": "네이버N예약",
-     "url": "https://booking.naver.com/booking/12/bizes/1716360"
-    },
-    {
-     "name": "대학로티켓닷컴",
-     "url": "http://www.maketicket.co.kr/ticket/GD30964"
-    },
-    {
-     "name": "예스24",
-     "url": "https://ticket.yes24.com/Perf/59694"
-    },
-    {
-     "name": "코스타(Coaster)",
-     "url": "https://ticket.co-star.kr/shop/item.php?it_id=1790584776"
-    },
-    {
-     "name": "클립서비스주식회사",
-     "url": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79376"
-    },
-    {
-     "name": "타임티켓",
-     "url": "https://timeticket.co.kr/product/7408"
-    }
-   ],
-   "registeredAt": "2026-08-14 16:14:38",
-   "updatedAt": "2026-11-26 18:19:58"
-  },
-  {
    "id": "PF296104",
    "title": "콰이어 오브 맨 [대학로]",
    "from": "2026-09-18",
@@ -1782,45 +1719,6 @@
    "updatedAt": "2026-11-09 15:00:03.078038"
   },
   {
-   "id": "PF304765",
-   "title": "붓다, 세상의 길을 묻다 [대학로]",
-   "from": "2026-11-12",
-   "to": "2026-12-06",
-   "openrun": false,
-   "venue": "후암스테이지 (후암스테이지 (구. 마라카 3관, 오씨어터))",
-   "venueId": "FC002777",
-   "hallId": "FC002777-01",
-   "seats": 115,
-   "large": false,
-   "child": "N",
-   "cast": "김현중, 김진만, 문정미, 윤석배, 김용현, 신현희, 최우성 등",
-   "images": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF304765_202610280432352540.jpg"
-   ],
-   "area": "서울특별시",
-   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304765_261028_163235.gif",
-   "state": "공연중",
-   "prices": "전석 50,000원",
-   "times": "월요일 ~ 금요일(19:30), 토요일 ~ 일요일(15:00,18:30)",
-   "runtime": "1시간 40분",
-   "age": "만 12세 이상",
-   "producer": "정유석프로젝트",
-   "license": false,
-   "creative": true,
-   "links": [
-    {
-     "name": "놀유니버스",
-     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015595"
-    },
-    {
-     "name": "타임티켓",
-     "url": "https://timeticket.co.kr/product/7579"
-    }
-   ],
-   "registeredAt": "2026-10-28 16:32:35",
-   "updatedAt": "2026-11-20 10:25:42"
-  },
-  {
    "id": "PF303594",
    "title": "브로큰 넘버스 (BROKEN NUMBERS)",
    "from": "2026-11-18",
@@ -2230,6 +2128,10 @@
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016165"
     },
     {
+     "name": "예스24",
+     "url": "https://ticket.yes24.com/Perf/61407"
+    },
+    {
      "name": "클립서비스주식회사",
      "url": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79586"
     },
@@ -2239,7 +2141,7 @@
     }
    ],
    "registeredAt": "2026-11-13 14:25:28",
-   "updatedAt": "2026-12-01 10:33:59"
+   "updatedAt": "2026-12-07 11:04:33"
   },
   {
    "id": "PF282162",
@@ -2589,82 +2491,6 @@
    "updatedAt": "2026-11-09 18:00:03.153048"
   },
   {
-   "id": "PF304274",
-   "title": "제9회 판타스틱 연극제, 카페 Haven [부천]",
-   "from": "2026-12-06",
-   "to": "2026-12-06",
-   "openrun": false,
-   "venue": "부천시민회관 (소공연장)",
-   "venueId": "FC000122",
-   "hallId": "FC000122-02",
-   "seats": 214,
-   "large": false,
-   "child": "N",
-   "cast": "손진영, 김규원, 이호용",
-   "images": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF304274_202610231150105902.jpg",
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF304274_202610231150105861.jpg",
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF304274_202610231150105050.jpg"
-   ],
-   "area": "경기도",
-   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304274_261023_115010.gif",
-   "state": "공연중",
-   "prices": "전석 10,000원",
-   "times": "일요일(15:00)",
-   "runtime": "1시간 30분",
-   "age": "만 10세 이상",
-   "producer": "극단 남은시간",
-   "license": false,
-   "creative": false,
-   "links": [
-    {
-     "name": "나눔티켓",
-     "url": "https://nanumticket.or.kr/pe/detail.html?p_marking=&p_new=&start2=0&page_no2=1&p_idx=14221"
-    },
-    {
-     "name": "놀유니버스",
-     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014785"
-    }
-   ],
-   "registeredAt": "2026-10-23 11:50:11",
-   "updatedAt": "2026-11-24 14:12:40"
-  },
-  {
-   "id": "PF305056",
-   "title": "Licht: Christmas Prelude",
-   "from": "2026-12-06",
-   "to": "2026-12-06",
-   "openrun": false,
-   "venue": "푸르지오아트홀 (푸르지오아트홀)",
-   "venueId": "FC002246",
-   "hallId": "FC002246-01",
-   "seats": 280,
-   "large": false,
-   "child": "N",
-   "cast": "박은미, 김성식, 김리안, 장윤석, 강하온, 김수호",
-   "images": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF305056_202611020115379540.gif"
-   ],
-   "area": "서울특별시",
-   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305056_261102_131537.gif",
-   "state": "공연중",
-   "prices": "전석 88,000원",
-   "times": "일요일(17:00)",
-   "runtime": "1시간 55분",
-   "age": "전체 관람가",
-   "producer": "",
-   "license": false,
-   "creative": true,
-   "links": [
-    {
-     "name": "놀유니버스",
-     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015550"
-    }
-   ],
-   "registeredAt": "2026-11-02 13:15:38",
-   "updatedAt": "2026-11-02 15:00:03.100972"
-  },
-  {
    "id": "PF304963",
    "title": "윌리엄과 윌리엄의 윌리엄들",
    "from": "2026-12-08",
@@ -2873,10 +2699,14 @@
     {
      "name": "예스24",
      "url": "https://ticket.yes24.com/Perf/60967"
+    },
+    {
+     "name": "클립서비스주식회사",
+     "url": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79597"
     }
    ],
    "registeredAt": "2026-11-05 10:14:42",
-   "updatedAt": "2026-11-09 11:35:18"
+   "updatedAt": "2026-12-07 10:52:20"
   },
   {
    "id": "PF304889",
