@@ -1,27 +1,5 @@
 [
  {
-  "id": "nol-26017095",
-  "at": "2026-12-01 14:00",
-  "title": "2026 대형 뮤지컬 낭독공연 〈뮤지컬 소현, 새벽을 연 자〉 티켓오픈",
-  "vendor": "NOL 티켓",
-  "round": "",
-  "exclusive": true,
-  "presale": false,
-  "url": "https://nol.yanolja.com/ticket/products/26017095",
-  "mt20id": null
- },
- {
-  "id": "ticketlink-66664",
-  "at": "2026-12-01 14:00",
-  "title": "뮤지컬 <사랑해 엄마> - 평택​ 티켓오픈 안내",
-  "vendor": "티켓링크",
-  "round": "",
-  "exclusive": false,
-  "presale": false,
-  "url": "https://www.ticketlink.co.kr/help/notice/66664",
-  "mt20id": null
- },
- {
   "id": "ticketlink-66683",
   "at": "2026-12-02 10:00",
   "title": "베베핀 뮤지컬 <두근두근 새친구> - 군포 티켓오픈 안내",
@@ -178,7 +156,7 @@
   "exclusive": true,
   "presale": false,
   "url": "https://www.ticketlink.co.kr/help/notice/66706",
-  "mt20id": null
+  "mt20id": "PF308301"
  },
  {
   "id": "ticketlink-66701",
@@ -510,6 +488,17 @@
   ]
  },
  {
+  "id": "yes24-18964",
+  "at": "2026-12-14 10:00",
+  "title": "뮤지컬 타키포오 ［몬스터 전쟁의 서막 ; 더 좀비］- 수원 티켓오픈 안내",
+  "vendor": "예스24",
+  "round": "",
+  "exclusive": false,
+  "presale": false,
+  "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18964",
+  "mt20id": null
+ },
+ {
   "id": "ticketlink-66726",
   "at": "2026-12-15 10:00",
   "title": "한국수력원자력 프리미어 뮤지컬 <캣츠> 내한공연 티켓오픈 안내",
@@ -534,5 +523,31 @@
   "presale": false,
   "url": "https://www.ticketlink.co.kr/help/notice/66665",
   "mt20id": null
+ },
+ {
+  "id": "yes24-18962",
+  "at": "2026-12-16 09:00",
+  "title": "2027 베스트셀러 뮤지컬<괜찮아, 안데르센> - 성남 티켓오픈 안내",
+  "vendor": "예스24",
+  "round": "",
+  "exclusive": false,
+  "presale": false,
+  "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18962",
+  "mt20id": null
+ },
+ {
+  "id": "ticketlink-66738",
+  "at": "2026-12-16 14:00",
+  "title": "뮤지컬 <시카고> 3차 티켓오픈 안내",
+  "vendor": "티켓링크",
+  "round": "3차",
+  "exclusive": false,
+  "presale": false,
+  "url": "https://www.ticketlink.co.kr/help/notice/66738",
+  "mt20id": "PF302015",
+  "auto": "announcement",
+  "announcementIds": [
+   "announcement-7b03b1525d9de3332217"
+  ]
  }
 ]

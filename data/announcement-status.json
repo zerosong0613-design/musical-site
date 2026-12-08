@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-07T23:30:48.412Z",
+ "checkedAt": "2026-12-08T07:08:21.626Z",
  "sources": [
   {
    "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18923",
@@ -19,7 +19,7 @@
   },
   {
    "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18922",
-   "status": "review_needed"
+   "status": "verified"
   },
   {
    "url": "https://www.ticketlink.co.kr/help/notice/66705",
@@ -31,7 +31,7 @@
   },
   {
    "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13447",
-   "status": "verified"
+   "status": "fetch_failed"
   },
   {
    "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18939",
@@ -44,6 +44,14 @@
   {
    "url": "https://www.ticketlink.co.kr/help/notice/66726",
    "status": "verified"
+  },
+  {
+   "url": "https://www.ticketlink.co.kr/help/notice/66738",
+   "status": "verified"
+  },
+  {
+   "url": "https://gall.dcinside.com/mini/board/view/?id=theatergoing&no=128053&page=1",
+   "status": "review_needed"
   },
   {
    "url": "https://gall.dcinside.com/mini/board/view/?id=theatergoing&no=128045&page=1",
@@ -62,10 +70,6 @@
    "status": "review_needed"
   },
   {
-   "url": "https://gall.dcinside.com/mini/board/view/?id=theatergoing&no=128000&page=1",
-   "status": "review_needed"
-  },
-  {
    "url": "https://gall.dcinside.com/mini/board/lists/?id=theatergoing",
    "status": "checked"
   },
@@ -73,7 +77,7 @@
    "source": "네이버 뉴스",
    "query": "뮤지컬 티켓 오픈",
    "status": "checked",
-   "matches": 8
+   "matches": 5
   },
   {
    "source": "네이버 뉴스",
@@ -91,7 +95,7 @@
    "source": "네이버 블로그",
    "query": "뮤지컬 캐스팅 스케줄",
    "status": "checked",
-   "matches": 15
+   "matches": 16
   },
   {
    "source": "네이버 웹문서",
@@ -150,15 +154,11 @@
    "status": "review_needed"
   },
   {
-   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3769632",
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16290569",
    "status": "review_needed"
   },
   {
-   "url": "https://www.bntnews.co.kr/article/view/bnt202612010290",
-   "status": "fetch_failed"
-  },
-  {
-   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16290569",
+   "url": "https://blog.naver.com/crmakemw/224508687680",
    "status": "review_needed"
   }
  ]
