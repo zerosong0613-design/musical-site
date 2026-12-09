@@ -1,1 +1,32 @@
-[]
+[
+  {
+    "id": "caci-145086-presale",
+    "at": "2026-12-14 14:00",
+    "title": "뮤지컬 〈레베카〉 4차 티켓 선예매",
+    "vendor": "충무아트센터",
+    "round": "4차",
+    "exclusive": false,
+    "presale": true,
+    "url": "https://www.caci.or.kr/community/ko/notice/145086",
+    "mt20id": "PF302516",
+    "performanceFrom": "2027-01-26",
+    "performanceTo": "2027-02-19"
+  },
+  {
+    "id": "melon-13459",
+    "at": "2026-12-15 11:00",
+    "title": "뮤지컬 〈레베카〉 4차 티켓 오픈 안내",
+    "vendor": "멜론티켓",
+    "round": "4차",
+    "exclusive": false,
+    "presale": false,
+    "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13459",
+    "mt20id": "PF302516",
+    "auto": "announcement",
+    "announcementIds": [
+      "announcement-2b8f1dd4ba3bc6112099"
+    ],
+    "performanceFrom": "2027-01-26",
+    "performanceTo": "2027-02-19"
+  }
+]
