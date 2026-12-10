@@ -8,6 +8,7 @@ import { resolveShows, canonicalId } from '../src/manual-shows.js';
 import { castingGap, castingGapHtml, naverCastingUrl } from '../src/casting-gap.js';
 import { mergeOpenings, castingLink } from '../src/announcement-links.js';
 import { cleanMarkupText, isProductPage, sourceLinkLabel } from '../src/source-content.js';
+import { eventPerformers } from '../src/event-performers.js';
 
 const ROOT = new URL('../', import.meta.url);
 const DIST = new URL('dist/', ROOT);
@@ -244,7 +245,7 @@ for (const s of shows) {
   ]).filter(Boolean).join(' '), 155);
   const pageTitle = hasCasting ? `${s.title} 캐스팅 스케줄·티켓 오픈` : `${s.title} 공연 일정·티켓 오픈·출연진`;
 
-  const performers = (sum?.actors.length ? sum.actors : String(s.cast ?? '').replace(/\s*등\s*$/, '').split(/\s*,\s*/).filter(Boolean)).slice(0, 40);
+  const performers = eventPerformers({ actors: sum?.actors ?? [], cast: s.cast, producer: s.producer });
   const prices = priceNumbers(s);
   const event = {
     '@context': 'https://schema.org', '@type': 'TheaterEvent',
@@ -256,7 +257,7 @@ for (const s of shows) {
     location: { '@type': 'PerformingArtsTheater', name: s.venue,
       address: { '@type': 'PostalAddress', ...(s.area ? { addressRegion: s.area } : {}), addressCountry: 'KR' } },
     ...(s.poster ? { image: [s.poster] } : {}),
-    ...(performers.length ? { performer: performers.map(name => ({ '@type': 'Person', name })) } : {}),
+    ...(performers.length ? { performer: performers } : {}),
     ...(s.producer ? { organizer: { '@type': 'Organization', name: s.producer } } : {}),
     ...(links.length ? { offers: {
       '@type': 'AggregateOffer', url: links[0].url, priceCurrency: 'KRW', offerCount: links.length,
