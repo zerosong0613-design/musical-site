@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T05:26:46.461Z",
+ "generatedAt": "2026-12-10T09:20:26.005Z",
  "source": "(재)예술경영지원센터 공연예술통합전산망(www.kopis.or.kr)",
  "criteria": {
   "regions": [
@@ -1381,7 +1381,7 @@
     }
    ],
    "registeredAt": "2026-09-18 13:49:13",
-   "updatedAt": "2026-11-26 17:35:09"
+   "updatedAt": "2026-12-10 11:45:56"
   },
   {
    "id": "PF302270",
@@ -2131,7 +2131,7 @@
    "links": [
     {
      "name": "NHN티켓링크",
-     "url": "http://www.ticketlink.co.kr/product/66745"
+     "url": "https://www.ticketlink.co.kr/product/67587"
     },
     {
      "name": "네이버N예약",
@@ -2147,7 +2147,7 @@
     }
    ],
    "registeredAt": "2026-11-06 13:12:26",
-   "updatedAt": "2026-11-09 16:55:13"
+   "updatedAt": "2026-12-10 16:08:53"
   },
   {
    "id": "PF306377",
@@ -2555,6 +2555,10 @@
      "url": "https://booking.naver.com/booking/12/bizes/1766321"
     },
     {
+     "name": "놀유니버스",
+     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017535"
+    },
+    {
      "name": "연극열전",
      "url": "https://www.thebestplay.co.kr/program/perf_view.asp?id=280145"
     },
@@ -2564,7 +2568,7 @@
     }
    ],
    "registeredAt": "2026-10-30 14:57:17",
-   "updatedAt": "2026-10-30 18:00:03.114817"
+   "updatedAt": "2026-12-10 13:08:04"
   },
   {
    "id": "PF305019",
@@ -2686,10 +2690,14 @@
     {
      "name": "놀유니버스",
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016688"
+    },
+    {
+     "name": "타임티켓",
+     "url": "https://timeticket.co.kr/product/7570"
     }
    ],
    "registeredAt": "2026-11-19 13:23:42",
-   "updatedAt": "2026-11-19 18:00:03.032953"
+   "updatedAt": "2026-12-10 13:35:26"
   },
   {
    "id": "PF305499",
@@ -2761,7 +2769,7 @@
    ],
    "area": "서울특별시",
    "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304889_261030_105757.gif",
-   "state": "공연예정",
+   "state": "공연중",
    "prices": "R석 50,000원, S석 30,000원",
    "times": "목요일 ~ 금요일(19:30), 금요일(14:30,19:30), 토요일(14:00,18:30), 일요일(15:00)",
    "runtime": "1시간 30분",
@@ -2798,7 +2806,7 @@
    ],
    "area": "인천광역시",
    "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307298_261124_102553.jpg",
-   "state": "공연예정",
+   "state": "공연중",
    "prices": "전석 25,000원",
    "times": "목요일(19:00), 금요일(11:00,19:00)",
    "runtime": "2시간",
@@ -2833,7 +2841,7 @@
    ],
    "area": "경기도",
    "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306682_261117_125530.png",
-   "state": "공연예정",
+   "state": "공연중",
    "prices": "전석무료",
    "times": "목요일(19:00)",
    "runtime": "1시간",
@@ -2868,7 +2876,7 @@
    ],
    "area": "서울특별시",
    "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307887_261201_105047.gif",
-   "state": "공연예정",
+   "state": "공연중",
    "prices": "전석 20,000원",
    "times": "목요일(19:00)",
    "runtime": "1시간",
@@ -2884,6 +2892,42 @@
    ],
    "registeredAt": "2026-12-01 10:50:48",
    "updatedAt": "2026-12-01 15:00:03.039801"
+  },
+  {
+   "id": "PF308612",
+   "title": "제3회 경기 대학생 뮤지컬 페스티벌, 빨래 (예원예술대학교 (연천①) )",
+   "from": "2026-12-10",
+   "to": "2026-12-10",
+   "openrun": false,
+   "venue": "연천수레울아트홀 (대공연장)",
+   "venueId": "FC000142",
+   "hallId": "FC000142-02",
+   "seats": 550,
+   "large": true,
+   "child": "N",
+   "cast": "이연준, 문정선, 김지우, 황혜주, 장원재, 조호성, 권헌진 등",
+   "images": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308612_202612090251337881.jpg",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308612_202612090251337750.jpg"
+   ],
+   "area": "경기도",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308612_261209_145133.jpg",
+   "state": "공연중",
+   "prices": "전석무료",
+   "times": "목요일(17:00)",
+   "runtime": "2시간 10분",
+   "age": "12세 이상",
+   "producer": "",
+   "license": false,
+   "creative": true,
+   "links": [
+    {
+     "name": "언스픽",
+     "url": "https://unspick.com/shows/6da4b0bf-e9b8-486e-9cb3-437a6cbbbdaa"
+    }
+   ],
+   "registeredAt": "2026-12-09 14:51:34",
+   "updatedAt": "2026-12-09 18:00:03.075104"
   },
   {
    "id": "PF307234",
@@ -2903,7 +2947,7 @@
    ],
    "area": "서울특별시",
    "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307234_261123_151734.gif",
-   "state": "공연예정",
+   "state": "공연중",
    "prices": "전석 20,000원",
    "times": "목요일 ~ 금요일(19:30), 토요일(14:00,17:00), 일요일(15:00)",
    "runtime": "1시간 40분",
@@ -3106,6 +3150,42 @@
    ],
    "registeredAt": "2026-10-27 13:06:40",
    "updatedAt": "2026-10-27 15:00:00.104381"
+  },
+  {
+   "id": "PF308567",
+   "title": "제3회 경기 대학생 뮤지컬 페스티벌, 사의 찬미 (안양대학교 (광명①) )",
+   "from": "2026-12-11",
+   "to": "2026-12-11",
+   "openrun": false,
+   "venue": "광명문화예술교육지원센터 광명극장 (광명문화예술교육지원센터 광명극장)",
+   "venueId": "FC002857",
+   "hallId": "FC002857-01",
+   "seats": 480,
+   "large": false,
+   "child": "N",
+   "cast": "진성원, 장서하, 최현서, 곽민철, 김시원, 김장원, 박신양 등",
+   "images": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308567_202612090118489251.png",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308567_202612090118488880.png"
+   ],
+   "area": "경기도",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308567_261209_131848.jpg",
+   "state": "공연예정",
+   "prices": "전석무료",
+   "times": "금요일(17:00)",
+   "runtime": "1시간 40분",
+   "age": "만 15세 이상",
+   "producer": "안양대학교 공연예술학과",
+   "license": false,
+   "creative": true,
+   "links": [
+    {
+     "name": "언스픽",
+     "url": "https://unspick.com/shows/e6bf07cb-e45d-4c1a-befb-c34ed4c78d7d"
+    }
+   ],
+   "registeredAt": "2026-12-09 13:18:49",
+   "updatedAt": "2026-12-09 15:00:03.172044"
   },
   {
    "id": "PF306009",
@@ -3347,6 +3427,42 @@
    ],
    "registeredAt": "2026-10-02 14:59:08",
    "updatedAt": "2026-10-02 18:00:00.088619"
+  },
+  {
+   "id": "PF308569",
+   "title": "제3회 경기 대학생 뮤지컬 페스티벌, 올슉업 (동양대학교 (수원①) )",
+   "from": "2026-12-13",
+   "to": "2026-12-13",
+   "openrun": false,
+   "venue": "수원문화원 (빛누리아트홀) (수원문화원 (빛누리아트홀) )",
+   "venueId": "FC004065",
+   "hallId": "FC004065-01",
+   "seats": 499,
+   "large": false,
+   "child": "N",
+   "cast": "조한결, 정찬우, 안채원, 정동규, 윤수민, 김지우, 정지인 등",
+   "images": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308569_202612090124502521.png",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308569_202612090124502250.png"
+   ],
+   "area": "경기도",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308569_261209_132529.png",
+   "state": "공연예정",
+   "prices": "전석무료",
+   "times": "일요일(17:00)",
+   "runtime": "2시간 35분",
+   "age": "만 7세 이상",
+   "producer": "동양대학교 공연영상학부",
+   "license": false,
+   "creative": true,
+   "links": [
+    {
+     "name": "언스픽",
+     "url": "https://unspick.com/shows/2ce76a38-fded-46a5-8650-d9605bc3a156"
+    }
+   ],
+   "registeredAt": "2026-12-09 13:24:50",
+   "updatedAt": "2026-12-09 15:00:03.172044"
   },
   {
    "id": "PF307553",
@@ -3724,6 +3840,41 @@
    "updatedAt": "2026-12-03 14:00:53"
   },
   {
+   "id": "PF308520",
+   "title": "녹녹 (KNOCK KNOCK)",
+   "from": "2026-12-18",
+   "to": "2026-12-18",
+   "openrun": false,
+   "venue": "서울대학교 (인문소극장)",
+   "venueId": "FC002611",
+   "hallId": "FC002611-04",
+   "seats": 115,
+   "large": false,
+   "child": "N",
+   "cast": "박세은, 김시안, 박소민, 김한휘",
+   "images": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308520_202612080322217460.png"
+   ],
+   "area": "서울특별시",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308520_261208_152221.png",
+   "state": "공연예정",
+   "prices": "전석 15,000원",
+   "times": "금요일(20:00)",
+   "runtime": "1시간 20분",
+   "age": "만 8세 이상",
+   "producer": "",
+   "license": false,
+   "creative": true,
+   "links": [
+    {
+     "name": "네이버N예약",
+     "url": "https://booking.naver.com/booking/5/bizes/1791541"
+    }
+   ],
+   "registeredAt": "2026-12-08 15:22:22",
+   "updatedAt": "2026-12-09 18:00:03.075104"
+  },
+  {
    "id": "PF301439",
    "title": "광화문 연가 [인천]",
    "from": "2026-12-19",
@@ -3814,6 +3965,45 @@
    ],
    "registeredAt": "2026-11-16 13:23:19",
    "updatedAt": "2026-12-01 10:13:02"
+  },
+  {
+   "id": "PF308575",
+   "title": "동망: 낙타산의 가을 [대학로]",
+   "from": "2026-12-19",
+   "to": "2026-12-20",
+   "openrun": false,
+   "venue": "더 씨어터 (더 씨어터)",
+   "venueId": "FC001249",
+   "hallId": "FC001249-01",
+   "seats": 96,
+   "large": false,
+   "child": "N",
+   "cast": "김창완, 김승현, 문시연, 석우성, 이채연, 이예소, 이정훈 등",
+   "images": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308575_202612090135464060.jpg"
+   ],
+   "area": "서울특별시",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308575_261209_133546.gif",
+   "state": "공연예정",
+   "prices": "전석 30,000원",
+   "times": "토요일(14:00,18:00), 일요일(16:00)",
+   "runtime": "1시간 20분",
+   "age": "만 6세 이상",
+   "producer": "성곽길역사문화연구소, 클래시아",
+   "license": false,
+   "creative": true,
+   "links": [
+    {
+     "name": "놀유니버스",
+     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017483"
+    },
+    {
+     "name": "타임티켓",
+     "url": "https://timeticket.co.kr/product/7638"
+    }
+   ],
+   "registeredAt": "2026-12-09 13:35:46",
+   "updatedAt": "2026-12-10 11:14:15"
   },
   {
    "id": "PF305395",
@@ -4010,6 +4200,80 @@
    ],
    "registeredAt": "2026-11-18 15:23:53",
    "updatedAt": "2026-12-03 11:28:01"
+  },
+  {
+   "id": "PF308669",
+   "title": "보더랜드: 만주 1919 낭독공연 [고양]",
+   "from": "2026-12-20",
+   "to": "2026-12-20",
+   "openrun": false,
+   "venue": "고양아람누리 (새라새극장)",
+   "venueId": "FC000127",
+   "hallId": "FC000127-02",
+   "seats": 304,
+   "large": false,
+   "child": "N",
+   "cast": "김수연, 조훈, 박시원, 이정수, 주태윤, 유효준, 이여진 등",
+   "images": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308669_202612100128328450.jpg"
+   ],
+   "area": "경기도",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308669_261210_132832.jpg",
+   "state": "공연예정",
+   "prices": "전석 20,000원",
+   "times": "일요일(15:00)",
+   "runtime": "1시간 40분",
+   "age": "14세 이상",
+   "producer": "",
+   "license": false,
+   "creative": true,
+   "links": [
+    {
+     "name": "고양아람누리(고양문화재단)",
+     "url": "http://www.artgy.or.kr/PF/PF0201V.aspx?showid=0000008558"
+    }
+   ],
+   "registeredAt": "2026-12-10 13:28:33",
+   "updatedAt": "2026-12-10 15:00:03.149756"
+  },
+  {
+   "id": "PF307133",
+   "title": "비트드라마, 블랙홀 (BLACK HOLE)",
+   "from": "2026-12-21",
+   "to": "2026-12-31",
+   "openrun": false,
+   "venue": "소극장 성북오름 (소극장 성북오름)",
+   "venueId": "FC004866",
+   "hallId": "FC004866-01",
+   "seats": 101,
+   "large": false,
+   "child": "N",
+   "cast": "심완준, 강호석, 박진성, 최동혁, 백석, 김하린, 나은비 등",
+   "images": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307133_202612080602044180.jpg"
+   ],
+   "area": "서울특별시",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307133_261208_180204.gif",
+   "state": "공연예정",
+   "prices": "전석 40,000원",
+   "times": "월요일 ~ 목요일(19:30), 금요일(16:00), 토요일 ~ 일요일(16:00)",
+   "runtime": "1시간 20분",
+   "age": "전체 관람가",
+   "producer": "극단 불휘",
+   "license": false,
+   "creative": true,
+   "links": [
+    {
+     "name": "네이버N예약",
+     "url": "https://booking.naver.com/booking/12/bizes/1769603"
+    },
+    {
+     "name": "놀유니버스",
+     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015888"
+    }
+   ],
+   "registeredAt": "2026-11-23 10:32:36",
+   "updatedAt": "2026-12-09 15:00:03.172044"
   },
   {
    "id": "PF306985",
@@ -4232,6 +4496,43 @@
    "updatedAt": "2026-11-10 18:00:03.035831"
   },
   {
+   "id": "PF308540",
+   "title": "현혹 낭독공연",
+   "from": "2026-12-23",
+   "to": "2026-12-23",
+   "openrun": false,
+   "venue": "성수아트홀(성수문화복지회관) (성수아트홀(성수문화복지회관))",
+   "venueId": "FC001173",
+   "hallId": "FC001173-01",
+   "seats": 352,
+   "large": false,
+   "child": "N",
+   "cast": "차윤해, 이지연, 박민성, 홍륜희, 이종영, 김종현, 조현수 등",
+   "images": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308540_202612091057120452.jpg",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308540_202612091057120381.jpg",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308540_202612091057119760.jpg"
+   ],
+   "area": "서울특별시",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308540_261209_105711.gif",
+   "state": "공연예정",
+   "prices": "R석 20,000원, S석 15,000원",
+   "times": "수요일(16:00)",
+   "runtime": "1시간 40분",
+   "age": "8세 이상",
+   "producer": "",
+   "license": false,
+   "creative": true,
+   "links": [
+    {
+     "name": "놀유니버스",
+     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017502"
+    }
+   ],
+   "registeredAt": "2026-12-09 10:57:12",
+   "updatedAt": "2026-12-09 15:00:03.172044"
+  },
+  {
    "id": "PF308063",
    "title": "CHRISTMAS EVE EVE",
    "from": "2026-12-23",
@@ -4378,6 +4679,41 @@
    ],
    "registeredAt": "2026-12-02 11:26:27",
    "updatedAt": "2026-12-02 15:00:03.111332"
+  },
+  {
+   "id": "PF308666",
+   "title": "범도 쇼케이스",
+   "from": "2026-12-29",
+   "to": "2026-12-29",
+   "openrun": false,
+   "venue": "XSCALA(엑스칼라) (공연장)",
+   "venueId": "FC004693",
+   "hallId": "FC004693-01",
+   "seats": 637,
+   "large": true,
+   "child": "N",
+   "cast": "김지훈, 최연동, 강정우, 김단이, 김무현, 이경욱, 이한밀 등",
+   "images": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308666_202612100116380380.jpg"
+   ],
+   "area": "서울특별시",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308666_261210_131638.jpg",
+   "state": "공연예정",
+   "prices": "R석 20,000원",
+   "times": "화요일(19:30)",
+   "runtime": "2시간",
+   "age": "12세 이상",
+   "producer": "네버엔딩플레이(N.E.P Contents)",
+   "license": false,
+   "creative": true,
+   "links": [
+    {
+     "name": "NHN티켓링크",
+     "url": "http://www.ticketlink.co.kr/product/67568"
+    }
+   ],
+   "registeredAt": "2026-12-10 13:16:38",
+   "updatedAt": "2026-12-10 16:49:32"
   },
   {
    "id": "PF306714",
@@ -4662,6 +4998,46 @@
    ],
    "registeredAt": "2026-12-04 16:45:27",
    "updatedAt": "2026-12-04 18:00:03.101104"
+  },
+  {
+   "id": "PF308634",
+   "title": "모차르트!",
+   "from": "2027-01-16",
+   "to": "2027-03-14",
+   "openrun": false,
+   "venue": "예술의전당 [서울] (오페라극장)",
+   "venueId": "FC000001",
+   "hallId": "FC000001-06",
+   "seats": 2283,
+   "large": true,
+   "child": "N",
+   "cast": "박은태, 김준수, 조규현, 김지훈, 박시인, 허윤슬, 민영기 등",
+   "images": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308634_202612090416294930.jpg",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308634_202612090418350560.jpg"
+   ],
+   "area": "서울특별시",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308634_261210_105428.gif",
+   "state": "공연예정",
+   "prices": "R석 180,000원, OP석 180,000원, S석 150,000원, A석 120,000원, B석 90,000원",
+   "times": "화요일(19:30), 수요일(14:00,19:30), 목요일(19:30), 금요일(14:00,19:30), 토요일(14:00,19:30), 일요일(15:00)",
+   "runtime": "2시간 50분",
+   "age": "8세 이상",
+   "producer": "(주)EMK뮤지컬컴퍼니",
+   "license": true,
+   "creative": false,
+   "links": [
+    {
+     "name": "놀유니버스",
+     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017078"
+    },
+    {
+     "name": "멜론티켓",
+     "url": "https://ticket.melon.com/performance/index.htm?prodId=214417"
+    }
+   ],
+   "registeredAt": "2026-12-09 16:16:30",
+   "updatedAt": "2026-12-10 11:06:39"
   },
   {
    "id": "PF306119",
