@@ -1,21 +1,13 @@
 {
- "checkedAt": "2026-12-10T09:23:53.056Z",
+ "checkedAt": "2026-12-10T19:09:18.187Z",
  "sources": [
-  {
-   "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18922",
-   "status": "verified"
-  },
-  {
-   "url": "https://www.ticketlink.co.kr/help/notice/66705",
-   "status": "verified"
-  },
   {
    "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18938",
    "status": "review_needed"
   },
   {
    "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13447",
-   "status": "verified"
+   "status": "fetch_failed"
   },
   {
    "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18939",
@@ -81,7 +73,7 @@
    "source": "네이버 블로그",
    "query": "뮤지컬 티켓 오픈",
    "status": "checked",
-   "matches": 21
+   "matches": 9
   },
   {
    "source": "네이버 블로그",
@@ -118,7 +110,7 @@
    "status": "verified"
   },
   {
-   "url": "https://ticket.yes24.com/Notice",
+   "url": "https://www.ticketlink.co.kr/help/notice/55839",
    "status": "verified"
   },
   {
@@ -126,8 +118,8 @@
    "status": "verified"
   },
   {
-   "url": "https://www.ticketlink.co.kr/help/notice/55839",
-   "status": "verified"
+   "url": "https://ticket.yes24.com/Notice",
+   "status": "review_needed"
   },
   {
    "url": "https://www.gukjenews.com/news/articleView.html?idxno=3777426",
@@ -159,6 +151,10 @@
   },
   {
    "url": "https://www.sportsworldi.com/newsView/20261208505168",
+   "status": "review_needed"
+  },
+  {
+   "url": "https://www.mediapen.com/news/view/1143140",
    "status": "review_needed"
   }
  ]
