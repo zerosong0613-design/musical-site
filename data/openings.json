@@ -1,16 +1,5 @@
 [
  {
-  "id": "ticketlink-66691",
-  "at": "2026-12-04 10:00",
-  "title": "베베핀 뮤지컬 <두근두근 새친구> - 인천 티켓오픈 안내",
-  "vendor": "티켓링크",
-  "round": "",
-  "exclusive": false,
-  "presale": false,
-  "url": "https://www.ticketlink.co.kr/help/notice/66691",
-  "mt20id": null
- },
- {
   "id": "ticketlink-66706",
   "at": "2026-12-04 14:00",
   "title": "뮤지컬 리딩 쇼케이스 <향란>​​ 티켓오픈 안내",
@@ -121,17 +110,6 @@
   "announcementIds": [
    "announcement-1688c95b6771502454d8"
   ]
- },
- {
-  "id": "nol-26013994",
-  "at": "2026-12-09 11:00",
-  "title": "2027 뮤지컬 〈숲속 100층짜리 집〉 추가 티켓오픈",
-  "vendor": "NOL 티켓",
-  "round": "추가",
-  "exclusive": false,
-  "presale": false,
-  "url": "https://nol.yanolja.com/ticket/products/26013994",
-  "mt20id": null
  },
  {
   "id": "nol-26017078",
@@ -360,28 +338,6 @@
   "announcementIds": [
    "announcement-44a8c3c05392d6570655"
   ]
- },
- {
-  "id": "nol-26017604",
-  "at": "2026-12-14 10:00",
-  "title": "뮤지컬 타키포오 [몬스터 전쟁의 서막 ; 더 좀비] - 수원 티켓오픈",
-  "vendor": "NOL 티켓",
-  "round": "",
-  "exclusive": false,
-  "presale": false,
-  "url": "https://nol.yanolja.com/ticket/products/26017604",
-  "mt20id": null
- },
- {
-  "id": "yes24-18964",
-  "at": "2026-12-14 10:00",
-  "title": "뮤지컬 타키포오 ［몬스터 전쟁의 서막 ; 더 좀비］- 수원 티켓오픈 안내",
-  "vendor": "예스24",
-  "round": "",
-  "exclusive": false,
-  "presale": false,
-  "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18964",
-  "mt20id": null
  },
  {
   "id": "ticketlink-66726",

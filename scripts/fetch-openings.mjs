@@ -1,4 +1,5 @@
 import { isEligibleShow } from '../src/show-filter.js';
+import { isFamilyOpening } from '../src/announcement-links.js';
 // 예매처 티켓 오픈 공지 → data/openings.json
 // 멜론티켓·예스24·티켓링크의 공지 목록에서 일시·제목·링크만 가져온다(본문은 가져오지 않는다).
 // KOPIS에 아직 등록되지 않은 작품도 티켓 오픈은 먼저 공지되므로, 작품을 못 맞춰도 목록에는 남긴다.
@@ -108,6 +109,7 @@ const letters = s => s.replace(/[^\p{L}\p{N}]/gu, '');
 const bare = s => letters(s.replace(/\s*[\[(].*$/, ''));
 
 function classify(vendor, item) {
+  if (isFamilyOpening(item)) return null;
   const t = item.title;
   if (!/뮤지컬/.test(t) || !/오픈/.test(t)) return null;
   if ((config.excludeKeywords ?? []).some(k => t.includes(k)) || /가족|성탄|산타|인형극/.test(t)) return null;
@@ -141,7 +143,7 @@ for (const [vendor, load] of Object.entries(SOURCES)) {
   }
 }
 
-const openings = [...merged.values()].filter(o => o.at >= cutoff).sort((a, b) => a.at.localeCompare(b.at) || a.title.localeCompare(b.title, 'ko'));
+const openings = [...merged.values()].filter(o => o.at >= cutoff && !isFamilyOpening(o)).sort((a, b) => a.at.localeCompare(b.at) || a.title.localeCompare(b.title, 'ko'));
 await writeFile(new URL('data/openings.json', ROOT), JSON.stringify(openings, null, 1) + '\n');
 console.log(`티켓 오픈 ${openings.length}건 저장`);
 if (failed === Object.keys(SOURCES).length) process.exit(1);

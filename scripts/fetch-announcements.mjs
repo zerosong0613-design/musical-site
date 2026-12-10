@@ -1,6 +1,7 @@
 import {searchNaver,searchSources,searchCandidate} from './lib/naver-news.mjs';
 import {isProductPage} from '../src/source-content.js';
 import { isEligibleShow } from '../src/show-filter.js';
+import { isFamilyOpening } from '../src/announcement-links.js';
 // 공지 하나를 예매오픈/캐스팅 양쪽으로 분배한다. 비공식 글은 원문 발견·검토용이다.
 import {readFile,writeFile} from 'node:fs/promises';
 import {hash,extractImages,isBlocked} from './lib/source-images.mjs';
@@ -14,7 +15,7 @@ const master=(await read('data/shows.json',{})).shows??[];
 const manualShows=await read('data/shows.manual.json',[]);
 const shows=resolveShows(master,manualShows,await read('data/show-aliases.json',{})).shows.filter(s=>isEligibleShow(s)&&s.to>=new Date(Date.now()+9*3600e3).toISOString().slice(0,10));
 const prior=await read('data/announcements.json',[]);const records=new Map(prior.map(a=>[a.id,a]));
-const openings=await read('data/openings.json',[]),notices=await read('data/notices.json',[]);
+const openings=(await read('data/openings.json',[])).filter(o=>!isFamilyOpening(o)),notices=await read('data/notices.json',[]);
 const statuses=[];let pageCount=0;
 const maxPages=config.announcements?.maxPagesPerRun??30;
 const today=new Date(Date.now()+9*3600e3).toISOString().slice(0,10);
@@ -121,6 +122,6 @@ const cutoff=new Date(Date.now()+9*3600e3-7*86400e3).toISOString().slice(0,16).r
 await save('data/announcements.json',announcements);
 await save('data/announcement-pages.json',cache);
 await save('data/announcement-status.json',{checkedAt:new Date().toISOString(),sources:statuses});
-await save('data/openings.json',result.openings.filter(o=>o.at>=cutoff));
+await save('data/openings.json',result.openings.filter(o=>o.at>=cutoff&&!isFamilyOpening(o)));
 await save('data/notices.json',result.notices.slice(0,500));
 console.log(`통합 공지 ${announcements.length}건 · 확인 대기 ${announcements.filter(a=>a.status==='review_needed').length}건 · 예매오픈 ${result.openings.length}건`);
