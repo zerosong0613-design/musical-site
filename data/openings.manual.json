@@ -28,5 +28,27 @@
     ],
     "performanceFrom": "2027-01-26",
     "performanceTo": "2027-02-19"
+  },
+  {
+    "id": "ticketlink-66726",
+    "at": "2026-12-15 10:00",
+    "title": "한국수력원자력 프리미어 뮤지컬 〈캣츠〉 내한공연 티켓오픈 (1~3회차)",
+    "vendor": "티켓링크",
+    "round": "",
+    "exclusive": true,
+    "presale": false,
+    "url": "https://www.ticketlink.co.kr/help/notice/66726",
+    "mt20id": "PF308269"
+  },
+  {
+    "id": "ticketlink-66726-4-5",
+    "at": "2026-12-15 14:00",
+    "title": "한국수력원자력 프리미어 뮤지컬 〈캣츠〉 내한공연 티켓오픈 (4~5회차)",
+    "vendor": "티켓링크",
+    "round": "",
+    "exclusive": true,
+    "presale": false,
+    "url": "https://www.ticketlink.co.kr/help/notice/66726",
+    "mt20id": "PF308269"
   }
 ]
