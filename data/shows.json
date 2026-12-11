@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T09:20:26.005Z",
+ "generatedAt": "2026-12-11T10:52:44.607Z",
  "source": "(재)예술경영지원센터 공연예술통합전산망(www.kopis.or.kr)",
  "criteria": {
   "regions": [
@@ -928,6 +928,45 @@
    ],
    "registeredAt": "2026-06-30 13:49:11",
    "updatedAt": "2026-11-20 13:41:13"
+  },
+  {
+   "id": "PF295172",
+   "title": "늦은 봄날",
+   "from": "2026-07-17",
+   "to": "2027-01-03",
+   "openrun": true,
+   "venue": "엠스테이지 (구.인사아트홀) (1관), 블랙박스 1357 (블랙박스 1357(B1))",
+   "venueId": "FC004947",
+   "hallId": "FC001535-01, FC004947-01",
+   "seats": null,
+   "large": false,
+   "child": "N",
+   "cast": "김찬우, 온지환, 김지수, 박건우, 강다희, 전소하, 권오현 등",
+   "images": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF295172_202610011105349090.jpg"
+   ],
+   "area": "서울특별시",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF295172_260702_145427.gif",
+   "state": "공연중",
+   "prices": "전석 60,000원",
+   "times": "수요일 ~ 금요일(19:00), 토요일 ~ 일요일(14:00), HOL(14:00)",
+   "runtime": "2시간",
+   "age": "전체 관람가",
+   "producer": "블랙박스 1357, 엠스테이지",
+   "license": false,
+   "creative": true,
+   "links": [
+    {
+     "name": "네이버N예약",
+     "url": "https://booking.naver.com/booking/12/bizes/1744323"
+    },
+    {
+     "name": "놀유니버스",
+     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014494"
+    }
+   ],
+   "registeredAt": "2026-07-02 14:54:27",
+   "updatedAt": "2026-12-11 13:53:06"
   },
   {
    "id": "PF292160",
@@ -2426,10 +2465,14 @@
     {
      "name": "네이버N예약",
      "url": "https://booking.naver.com/booking/12/bizes/1773144"
+    },
+    {
+     "name": "타임티켓",
+     "url": "https://timeticket.co.kr/product/7649"
     }
    ],
    "registeredAt": "2026-11-06 13:24:05",
-   "updatedAt": "2026-11-06 15:00:03.112494"
+   "updatedAt": "2026-12-11 10:59:38"
   },
   {
    "id": "PF302015",
@@ -2824,112 +2867,6 @@
    "updatedAt": "2026-11-24 15:00:03.04272"
   },
   {
-   "id": "PF306682",
-   "title": "문화살롱 4회차, 팬텀부터 렌트까지: 올 댓 뮤지컬 [파주]",
-   "from": "2026-12-10",
-   "to": "2026-12-10",
-   "openrun": false,
-   "venue": "문산행복센터 (대공연장)",
-   "venueId": "FC000666",
-   "hallId": "FC000666-01",
-   "seats": 463,
-   "large": false,
-   "child": "N",
-   "cast": "강상범, 구정은, 김홍제, 서영",
-   "images": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306682_202611171255308790.jpg"
-   ],
-   "area": "경기도",
-   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306682_261117_125530.png",
-   "state": "공연중",
-   "prices": "전석무료",
-   "times": "목요일(19:00)",
-   "runtime": "1시간",
-   "age": "만 7세 이상",
-   "producer": "",
-   "license": false,
-   "creative": false,
-   "links": [
-    {
-     "name": "파주문화재단",
-     "url": "http://paju.moonhwain.kr/rsvc/rsv_pm.html?b_id=paju&p_idx=861"
-    }
-   ],
-   "registeredAt": "2026-11-17 12:55:31",
-   "updatedAt": "2026-11-17 15:00:03.079705"
-  },
-  {
-   "id": "PF307887",
-   "title": "제1025회 목요예술무대, 아홉 번째 파장: 이아름솔 & 김환희",
-   "from": "2026-12-10",
-   "to": "2026-12-10",
-   "openrun": false,
-   "venue": "강남씨어터 (강남씨어터)",
-   "venueId": "FC001619",
-   "hallId": "FC001619-01",
-   "seats": 232,
-   "large": false,
-   "child": "N",
-   "cast": "이아름솔, 김환희",
-   "images": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307887_202612011050475970.jpg"
-   ],
-   "area": "서울특별시",
-   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307887_261201_105047.gif",
-   "state": "공연중",
-   "prices": "전석 20,000원",
-   "times": "목요일(19:00)",
-   "runtime": "1시간",
-   "age": "만 7세 이상",
-   "producer": "",
-   "license": false,
-   "creative": false,
-   "links": [
-    {
-     "name": "놀유니버스",
-     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016959"
-    }
-   ],
-   "registeredAt": "2026-12-01 10:50:48",
-   "updatedAt": "2026-12-01 15:00:03.039801"
-  },
-  {
-   "id": "PF308612",
-   "title": "제3회 경기 대학생 뮤지컬 페스티벌, 빨래 (예원예술대학교 (연천①) )",
-   "from": "2026-12-10",
-   "to": "2026-12-10",
-   "openrun": false,
-   "venue": "연천수레울아트홀 (대공연장)",
-   "venueId": "FC000142",
-   "hallId": "FC000142-02",
-   "seats": 550,
-   "large": true,
-   "child": "N",
-   "cast": "이연준, 문정선, 김지우, 황혜주, 장원재, 조호성, 권헌진 등",
-   "images": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308612_202612090251337881.jpg",
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308612_202612090251337750.jpg"
-   ],
-   "area": "경기도",
-   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308612_261209_145133.jpg",
-   "state": "공연중",
-   "prices": "전석무료",
-   "times": "목요일(17:00)",
-   "runtime": "2시간 10분",
-   "age": "12세 이상",
-   "producer": "",
-   "license": false,
-   "creative": true,
-   "links": [
-    {
-     "name": "언스픽",
-     "url": "https://unspick.com/shows/6da4b0bf-e9b8-486e-9cb3-437a6cbbbdaa"
-    }
-   ],
-   "registeredAt": "2026-12-09 14:51:34",
-   "updatedAt": "2026-12-09 18:00:03.075104"
-  },
-  {
    "id": "PF307234",
    "title": "황금세계",
    "from": "2026-12-10",
@@ -2984,7 +2921,7 @@
    ],
    "area": "서울특별시",
    "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307079_261120_132724.gif",
-   "state": "공연예정",
+   "state": "공연중",
    "prices": "전석 50,000원",
    "times": "금요일(19:30), 토요일(14:00,19:30), 일요일(14:00)",
    "runtime": "1시간 40분",
@@ -3019,7 +2956,7 @@
    ],
    "area": "경기도",
    "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306042_261111_110434.gif",
-   "state": "공연예정",
+   "state": "공연중",
    "prices": "R석 20,000원, S석 10,000원",
    "times": "금요일(15:00,19:30), 토요일(13:00,16:30)",
    "runtime": "1시간 30분",
@@ -3054,7 +2991,7 @@
    ],
    "area": "경기도",
    "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF303193_261013_141054.gif",
-   "state": "공연예정",
+   "state": "공연중",
    "prices": "R석 60,000원, S석 40,000원",
    "times": "금요일(19:30), 토요일(17:00)",
    "runtime": "1시간 20분",
@@ -3089,7 +3026,7 @@
    ],
    "area": "서울특별시",
    "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307590_261126_162006.png",
-   "state": "공연예정",
+   "state": "공연중",
    "prices": "전석 10,000원",
    "times": "금요일(20:00), 토요일(15:00)",
    "runtime": "40분",
@@ -3126,7 +3063,7 @@
    ],
    "area": "서울특별시",
    "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF304574_261027_130640.jpg",
-   "state": "공연예정",
+   "state": "공연중",
    "prices": "전석 66,000원",
    "times": "화요일 ~ 금요일(20:00), 토요일(15:00,19:00), 일요일(14:00,18:00)",
    "runtime": "1시간 40분",
@@ -3170,7 +3107,7 @@
    ],
    "area": "경기도",
    "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308567_261209_131848.jpg",
-   "state": "공연예정",
+   "state": "공연중",
    "prices": "전석무료",
    "times": "금요일(17:00)",
    "runtime": "1시간 40분",
@@ -4337,10 +4274,11 @@
    "seats": 150,
    "large": false,
    "child": "N",
-   "cast": "이인철, 송하루, 김다니엘, 조예나",
+   "cast": "지근우, 송유진, 김다니엘, 임하연, 강은경",
    "images": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306722_202611170241547481.png",
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306722_202611170241547410.png"
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306722_202612111259332830.png",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306722_202612111259332941.png",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306722_202612111259333002.png"
    ],
    "area": "서울특별시",
    "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306722_261117_144154.jpg",
@@ -4359,7 +4297,7 @@
     }
    ],
    "registeredAt": "2026-11-17 14:41:55",
-   "updatedAt": "2026-11-17 15:00:03.079705"
+   "updatedAt": "2026-12-11 13:00:17"
   },
   {
    "id": "PF302842",
@@ -4566,6 +4504,47 @@
    ],
    "registeredAt": "2026-12-03 10:20:04",
    "updatedAt": "2026-12-03 15:00:03.155719"
+  },
+  {
+   "id": "PF307776",
+   "title": "오렌지 스카이 [대학로]",
+   "from": "2026-12-24",
+   "to": "2026-12-25",
+   "openrun": false,
+   "venue": "달밤엔씨어터 (달밤엔씨어터)",
+   "venueId": "FC001884",
+   "hallId": "FC001884-01",
+   "seats": 109,
+   "large": false,
+   "child": "N",
+   "cast": "이재형, 문성욱, 허정호, 서은교, 정달빛, 강한나, 박송연 등",
+   "images": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307776_202612110902093150.jpg",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307776_202612110902093411.jpg",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307776_202612110902093482.jpg"
+   ],
+   "area": "서울특별시",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307776_261211_155329.gif",
+   "state": "공연예정",
+   "prices": "전석 50,000원",
+   "times": "목요일(19:30), 금요일(18:00)",
+   "runtime": "1시간 40분",
+   "age": "10세 이상",
+   "producer": "달밤엔컴퍼니(달밤N컴퍼니)",
+   "license": false,
+   "creative": true,
+   "links": [
+    {
+     "name": "네이버N예약",
+     "url": "https://booking.naver.com/booking/12/bizes/397304"
+    },
+    {
+     "name": "놀유니버스",
+     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017543"
+    }
+   ],
+   "registeredAt": "2026-11-30 13:45:04",
+   "updatedAt": "2026-12-11 18:00:03.024792"
   },
   {
    "id": "PF299684",
@@ -5034,10 +5013,62 @@
     {
      "name": "멜론티켓",
      "url": "https://ticket.melon.com/performance/index.htm?prodId=214417"
+    },
+    {
+     "name": "예스24",
+     "url": "https://ticket.yes24.com/Perf/61507"
     }
    ],
    "registeredAt": "2026-12-09 16:16:30",
-   "updatedAt": "2026-12-10 11:06:39"
+   "updatedAt": "2026-12-11 11:05:11"
+  },
+  {
+   "id": "PF308733",
+   "title": "이상한 변호사 우영우",
+   "from": "2027-01-17",
+   "to": "2027-02-06",
+   "openrun": false,
+   "venue": "티켓링크 1975 씨어터(구.능동 어린이회관) (티켓링크 1975 씨어터(구.무지개극장))",
+   "venueId": "FC000156",
+   "hallId": "FC000156-01",
+   "seats": 1010,
+   "large": true,
+   "child": "N",
+   "cast": "김이후, 홍나현, 이재환, 원형훈, 송정식, 양승리, 김보미 등",
+   "images": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308733_202612111055563591.jpg",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308733_202612111055563540.jpg"
+   ],
+   "area": "서울특별시",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308733_261211_105556.gif",
+   "state": "공연예정",
+   "prices": "VIP석 150,000원, R석 130,000원, S석 100,000원",
+   "times": "수요일 ~ 금요일(19:30), 토요일 ~ 일요일(13:00,18:00)",
+   "runtime": "2시간 40분",
+   "age": "8세 이상",
+   "producer": "라이브(주), 롯데컬처웍스",
+   "license": false,
+   "creative": true,
+   "links": [
+    {
+     "name": "NHN티켓링크",
+     "url": "http://www.ticketlink.co.kr/product/67171"
+    },
+    {
+     "name": "놀유니버스",
+     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017428"
+    },
+    {
+     "name": "예스24",
+     "url": "https://ticket.yes24.com/Perf/61526"
+    },
+    {
+     "name": "클립서비스주식회사",
+     "url": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79613"
+    }
+   ],
+   "registeredAt": "2026-12-11 10:55:56",
+   "updatedAt": "2026-12-11 15:00:03.039646"
   },
   {
    "id": "PF306119",
@@ -5125,6 +5156,53 @@
    ],
    "registeredAt": "2026-12-04 17:01:37",
    "updatedAt": "2026-12-04 18:00:03.101104"
+  },
+  {
+   "id": "PF308642",
+   "title": "쉐도우 [대학로]",
+   "from": "2027-02-13",
+   "to": "2027-05-02",
+   "openrun": false,
+   "venue": "링크아트센터 (페이코홀)",
+   "venueId": "FC003244",
+   "hallId": "FC003244-01",
+   "seats": 470,
+   "large": false,
+   "child": "N",
+   "cast": "조진호, 임규형, 신은총, 조용휘, 한지상, 박성환, 김찬호 등",
+   "images": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308642_202612101034446440.jpg"
+   ],
+   "area": "서울특별시",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308642_261210_103444.jpg",
+   "state": "공연예정",
+   "prices": "VIP석 88,000원, R석 66,000원",
+   "times": "화요일(20:00), 수요일(16:00,20:00), 목요일 ~ 금요일(20:00), 토요일(15:00,19:00), 일요일(14:00,18:00)",
+   "runtime": "1시간 50분",
+   "age": "8세 이상",
+   "producer": "(주)블루스테이지",
+   "license": false,
+   "creative": true,
+   "links": [
+    {
+     "name": "NHN티켓링크",
+     "url": "http://www.ticketlink.co.kr/product/67341"
+    },
+    {
+     "name": "네이버N예약",
+     "url": "https://booking.naver.com/booking/12/bizes/1800842"
+    },
+    {
+     "name": "예스24",
+     "url": "https://ticket.yes24.com/Perf/61461"
+    },
+    {
+     "name": "클립서비스주식회사",
+     "url": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79602"
+    }
+   ],
+   "registeredAt": "2026-12-10 10:34:45",
+   "updatedAt": "2026-12-11 15:00:03.039646"
   }
  ]
 }

@@ -589,7 +589,7 @@
   "contentHash": "286b3640224f4a24178770d3cb5e33dc118c14e3c52c5894d1b5ca3bddb587af"
  },
  "https://nol.yanolja.com/ticket/products/26013993": {
-  "checkedAt": "2026-11-24",
+  "checkedAt": "2026-12-11",
   "status": "product_page"
  },
  "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18708": {
@@ -4236,9 +4236,9 @@
   "error": "HTTP 403"
  },
  "https://www.topstarnews.net/news/articleView.html?idxno=16292246": {
-  "checkedAt": "2026-12-10",
+  "checkedAt": "2026-12-11",
   "status": "review_needed",
-  "contentHash": "29bd92c34fb4a055f19d2928950970ae2b957c04d68374e054f8a0478003d478"
+  "contentHash": "28d147849a97ade0bcc77fed98bc96f5951d2e62a4c5cda1ebf818b6608d21b9"
  },
  "https://blog.naver.com/rosablume/224503363967": {
   "checkedAt": "2026-12-04",
@@ -4263,12 +4263,12 @@
  "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18938": {
   "checkedAt": "2026-12-11",
   "status": "review_needed",
-  "contentHash": "7e1d51c8ebd33194627edf5c926e7c212ac76e51a26b99f6f43b07f7ff7bb695"
+  "contentHash": "bbe86bff1f3586705c2fc9a876a6a229783a8985d60a974160e3cd031e01846e"
  },
  "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18939": {
   "checkedAt": "2026-12-11",
   "status": "review_needed",
-  "contentHash": "4b2d7cfda433bfabcb18dcf0ef940f835382094dd05463fdbd7523bb5e84c584"
+  "contentHash": "12c4ad3de6d3f86000021814bb9d96560699020eab433e4367f253236053c7d1"
  },
  "https://www.ticketlink.co.kr/help/notice/66723": {
   "checkedAt": "2026-12-11",
@@ -4334,7 +4334,7 @@
  "https://gall.dcinside.com/mini/board/view/?id=theatergoing&no=128053&page=1": {
   "checkedAt": "2026-12-11",
   "status": "review_needed",
-  "contentHash": "137bf362ab71f5836ac3d0bc63fab8ab6e78e1cdfafb45857bb406a982dcd663"
+  "contentHash": "86303567ac96ecbf6bd39834f50b76e71b659ba868cf58e4c99a038182e9dbfe"
  },
  "https://blog.naver.com/crmakemw/224508687680": {
   "checkedAt": "2026-12-08",
@@ -4374,7 +4374,7 @@
  "https://ticket.melon.com/csoon/detail.htm?csoonId=13459": {
   "checkedAt": "2026-12-11",
   "status": "fetch_failed",
-  "error": "fetch failed"
+  "error": "HTTP 423"
  },
  "https://gall.dcinside.com/mini/board/view/?id=theatergoing&no=128061&page=1": {
   "checkedAt": "2026-12-11",
@@ -4404,7 +4404,7 @@
  "http://www.celuvmedia.com/article.php?aid=1796798196532322006": {
   "checkedAt": "2026-12-11",
   "status": "not_relevant",
-  "contentHash": "36a566dc020cfc355ae37171131b9f4c605c2ed22601cbbc56ed5091d48afcf9"
+  "contentHash": "918699f67053deb20f0fc3ff335a571fa70167d3539534d43f52a6bce4b160fc"
  },
  "https://blog.naver.com/tripjisu/224510258358": {
   "checkedAt": "2026-12-09",
@@ -4444,7 +4444,7 @@
  "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18972": {
   "checkedAt": "2026-12-11",
   "status": "review_needed",
-  "contentHash": "610a063211926b86d201d4cbcc061ad997161b91c500595dfac3110365443d46"
+  "contentHash": "67fb96c1a6e9e93a7022879a930e099afd90852e2032bdf3ca005d68ccbf9912"
  },
  "https://www.ticketlink.co.kr/help/notice/66759": {
   "checkedAt": "2026-12-11",
@@ -4454,12 +4454,12 @@
  "https://www.gukjenews.com/news/articleView.html?idxno=3777426": {
   "checkedAt": "2026-12-11",
   "status": "review_needed",
-  "contentHash": "bdb3f3798f0528e092a6a761971d13f4893dbf41f09a10a9da1cedc79348405d"
+  "contentHash": "69fab06f6c1cf4e83bde6320a8fbb7a84821c4f447b6f45848a0a9be5f3a1d45"
  },
  "https://www.slist.kr/news/articleView.html?idxno=788432": {
   "checkedAt": "2026-12-11",
   "status": "review_needed",
-  "contentHash": "356b0a834d1c24b3d78ba3cff602cb2d4cce22653d842f51f8617dbe876c00f6"
+  "contentHash": "3b459becb2c2f99a2f63c52059ae6bad4be4d31cb5b21e8121eca131b079af06"
  },
  "https://www.bntnews.co.kr/article/view/bnt202612090208": {
   "checkedAt": "2026-12-11",
@@ -4469,31 +4469,41 @@
  "https://www.topstarnews.net/news/articleView.html?idxno=16297238": {
   "checkedAt": "2026-12-11",
   "status": "review_needed",
-  "contentHash": "f54badaafb50ce07595c468a46a6ae0b78a11316a4b082b96d70e8ff951af7eb"
+  "contentHash": "eae1fac55a2cc03306f4dc53da42961e694419480bdeb2585cd7e40edf19072f"
  },
  "http://www.ftoday.co.kr/news/articleView.html?idxno=371584": {
   "checkedAt": "2026-12-11",
   "status": "review_needed",
-  "contentHash": "c0b2fdae68a30c5f951d4e14b899b0317954fdc372a9c070716bc6dee27c0f72"
+  "contentHash": "0184701acff0a587b25fdccb1c13e680e58a641981a01e099fc2f6ba04079301"
  },
  "https://sports.khan.co.kr/article/202612090210003?pt=nv": {
   "checkedAt": "2026-12-11",
   "status": "review_needed",
-  "contentHash": "6d989048606600983299823f25f20bcb20cf1c311e7b0fcad9471bacbb4305ca"
+  "contentHash": "6db5caca8f357adead8b8ecbf0804ddbbffe19dcb447d18fe3b96b4722ebeb34"
  },
  "https://www.topstarnews.net/news/articleView.html?idxno=16296404": {
   "checkedAt": "2026-12-11",
   "status": "review_needed",
-  "contentHash": "0afb05ff226ffc99e4d38860a87cf735293f34bb4a97874dcb0effdb46160d81"
+  "contentHash": "d9c4f78c22a8fe95606cd8eb19822aa735fb24257e6fa69f1e230ea030100991"
  },
  "https://www.sportsworldi.com/newsView/20261208505168": {
   "checkedAt": "2026-12-11",
   "status": "review_needed",
-  "contentHash": "c48ca8fde1142178a661de58f0d666c3b17e90aefb073f027d28b720436ae5f6"
+  "contentHash": "4d98fb1f15e04f135e722ffffbb677c8096d3e6010d9d9dbd39a51a3472bd572"
  },
  "https://www.mediapen.com/news/view/1143140": {
   "checkedAt": "2026-12-11",
   "status": "review_needed",
   "contentHash": "461d06cb30172a7ad3696e08c889b6cd5e0974ec098ecf89d3ccd5fa4436706d"
+ },
+ "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18983": {
+  "checkedAt": "2026-12-11",
+  "status": "review_needed",
+  "contentHash": "0a58e37c3453d4a1cbe38f28f68a7b5aaa45b41e2a4d0ec1bbf3376d78f1c06f"
+ },
+ "https://sports.donga.com/life/article/all/20261209/135169378/1": {
+  "checkedAt": "2026-12-11",
+  "status": "review_needed",
+  "contentHash": "df4ffd29950a62fe4c599ab370e5cd8029be33c1979d5049b54ed6f86426a9ce"
  }
 }

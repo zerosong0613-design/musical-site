@@ -1,16 +1,5 @@
 [
  {
-  "id": "ticketlink-66706",
-  "at": "2026-12-04 14:00",
-  "title": "뮤지컬 리딩 쇼케이스 <향란>​​ 티켓오픈 안내",
-  "vendor": "티켓링크",
-  "round": "",
-  "exclusive": true,
-  "presale": false,
-  "url": "https://www.ticketlink.co.kr/help/notice/66706",
-  "mt20id": "PF308301"
- },
- {
   "id": "ticketlink-66701",
   "at": "2026-12-07 11:00",
   "title": "2026 뮤지컬 <어쩌면 해피엔딩> 온라인 유료 중계​ 티켓오픈 안내",
@@ -183,7 +172,7 @@
   "exclusive": false,
   "presale": false,
   "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18948",
-  "mt20id": null
+  "mt20id": "PF308642"
  },
  {
   "id": "yes24-18937",
@@ -194,7 +183,7 @@
   "exclusive": false,
   "presale": false,
   "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18937",
-  "mt20id": null
+  "mt20id": "PF308733"
  },
  {
   "id": "nol-26017428",
@@ -340,6 +329,17 @@
   ]
  },
  {
+  "id": "ticketlink-66770",
+  "at": "2026-12-14 10:00",
+  "title": "판타지 어드벤처 뮤지컬 〈김동희 세계관 – 환장 RPG: 핵쟁이 마왕과의 대결〉 - 서울 티켓오픈 안내",
+  "vendor": "티켓링크",
+  "round": "",
+  "exclusive": true,
+  "presale": false,
+  "url": "https://www.ticketlink.co.kr/help/notice/66770",
+  "mt20id": null
+ },
+ {
   "id": "ticketlink-66726",
   "at": "2026-12-15 10:00",
   "title": "한국수력원자력 프리미어 뮤지컬 <캣츠> 내한공연 티켓오픈 안내",
@@ -370,6 +370,21 @@
   ]
  },
  {
+  "id": "nol-26013993",
+  "at": "2026-12-15 11:00",
+  "title": "뮤지컬 〈레베카〉 추가 티켓오픈",
+  "vendor": "NOL 티켓",
+  "round": "추가",
+  "exclusive": false,
+  "presale": false,
+  "url": "https://nol.yanolja.com/ticket/products/26013993",
+  "mt20id": "PF302516",
+  "auto": "announcement",
+  "announcementIds": [
+   "announcement-8b1f82082db4e026c938"
+  ]
+ },
+ {
   "id": "ticketlink-66665",
   "at": "2026-12-15 14:00",
   "title": "2027 뮤지컬 <클래식> 티켓오픈 안내",
@@ -378,6 +393,28 @@
   "exclusive": false,
   "presale": false,
   "url": "https://www.ticketlink.co.kr/help/notice/66665",
+  "mt20id": null
+ },
+ {
+  "id": "nol-26017434",
+  "at": "2026-12-15 14:00",
+  "title": "뮤지컬 〈장수탕 선녀님〉 티켓오픈",
+  "vendor": "NOL 티켓",
+  "round": "",
+  "exclusive": false,
+  "presale": false,
+  "url": "https://nol.yanolja.com/ticket/products/26017434",
+  "mt20id": null
+ },
+ {
+  "id": "nol-26017658",
+  "at": "2026-12-15 14:00",
+  "title": "뮤지컬 〈황홀한 그림자〉 티켓오픈",
+  "vendor": "NOL 티켓",
+  "round": "",
+  "exclusive": false,
+  "presale": false,
+  "url": "https://nol.yanolja.com/ticket/products/26017658",
   "mt20id": null
  },
  {
@@ -460,6 +497,21 @@
   "auto": "announcement",
   "announcementIds": [
    "announcement-7b03b1525d9de3332217"
+  ]
+ },
+ {
+  "id": "yes24-18983",
+  "at": "2026-12-17 14:00",
+  "title": "식스 더 뮤지컬(SIX THE MUSICAL) 3차 티켓오픈 안내",
+  "vendor": "예스24",
+  "round": "3차",
+  "exclusive": false,
+  "presale": false,
+  "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18983",
+  "mt20id": "PF302744",
+  "auto": "announcement",
+  "announcementIds": [
+   "announcement-54ede97e73cb928fe94c"
   ]
  }
 ]
