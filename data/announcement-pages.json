@@ -4198,7 +4198,7 @@
  "https://www.topstarnews.net/news/articleView.html?idxno=16290569": {
   "checkedAt": "2026-12-12",
   "status": "review_needed",
-  "contentHash": "181e43dbd5121a00b1e4fa92e2fca0ea4f9c1ba61d16ee7a05948466431975ac"
+  "contentHash": "c26c0e5180573afcdc2c610d92102faed495e4e1c1c404940c660869eebb7ed3"
  },
  "https://blog.naver.com/supseong24/224502075949": {
   "checkedAt": "2026-12-03",
@@ -4238,7 +4238,7 @@
  "https://www.topstarnews.net/news/articleView.html?idxno=16292246": {
   "checkedAt": "2026-12-12",
   "status": "review_needed",
-  "contentHash": "20c018cf7eff0788a30a30a36be3edf0ef04fdbba6fc409eb81c0fbbb6566711"
+  "contentHash": "4bdc5e74ad45ba97c79be711866048f7199f9fd7719187a02604d3912c08c60c"
  },
  "https://blog.naver.com/rosablume/224503363967": {
   "checkedAt": "2026-12-04",
@@ -4373,13 +4373,13 @@
  },
  "https://ticket.melon.com/csoon/detail.htm?csoonId=13459": {
   "checkedAt": "2026-12-12",
-  "status": "fetch_failed",
-  "error": "HTTP 423"
+  "status": "verified",
+  "contentHash": "13bc086484db9a6350a10e14e37d2c71c5fad0c09bbad072526859724035eba3"
  },
  "https://gall.dcinside.com/mini/board/view/?id=theatergoing&no=128061&page=1": {
   "checkedAt": "2026-12-12",
   "status": "review_needed",
-  "contentHash": "4dfd67fb40c1a4121d1a5b93978cff0065fe785f3406e8da0040ce4ce61d7b4d"
+  "contentHash": "7a0ead5e93adebe076eef314ae4013ddf59a713dee9ceb991be0949c8ff6252d"
  },
  "https://www.ticketlink.co.kr/help/notice/55839": {
   "checkedAt": "2026-12-12",
@@ -4404,7 +4404,7 @@
  "http://www.celuvmedia.com/article.php?aid=1796798196532322006": {
   "checkedAt": "2026-12-12",
   "status": "not_relevant",
-  "contentHash": "46847512c527fb28c940caf1f1ba23c908c29e3e3aeec64cb29f20d08603bec3"
+  "contentHash": "403c5fbb085ebbcb69d40668753283cd00aa31c677e019907cd55eb8d87db646"
  },
  "https://blog.naver.com/tripjisu/224510258358": {
   "checkedAt": "2026-12-09",
@@ -4444,7 +4444,7 @@
  "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18972": {
   "checkedAt": "2026-12-12",
   "status": "review_needed",
-  "contentHash": "f65750ccd7d0f939dd99a232dd81d6cddad2ed49a73bdbed13e62683d915ca4f"
+  "contentHash": "c4a732700506a87665d3c37c570b5db1380d091a57cb86a188a3cb1efab257c5"
  },
  "https://www.ticketlink.co.kr/help/notice/66759": {
   "checkedAt": "2026-12-12",
@@ -4454,12 +4454,12 @@
  "https://www.gukjenews.com/news/articleView.html?idxno=3777426": {
   "checkedAt": "2026-12-12",
   "status": "review_needed",
-  "contentHash": "efdf772ad73cd65e72d449cb6068081eb826c472ef76afa37be5df763025622f"
+  "contentHash": "5fa71ba7f7580116be816958ee7337ac5dae3da5d7a009427170d4456e591fb8"
  },
  "https://www.slist.kr/news/articleView.html?idxno=788432": {
   "checkedAt": "2026-12-12",
   "status": "review_needed",
-  "contentHash": "a9b61fe2c32e107eece919b822c15a08c8e8bcf15550fcfbe23301cc682ac6ac"
+  "contentHash": "d4644a3fcd8df32c751ee883e12b3e2bee6766ae7b276b96642e09d17c61f7ed"
  },
  "https://www.bntnews.co.kr/article/view/bnt202612090208": {
   "checkedAt": "2026-12-12",
@@ -4469,27 +4469,27 @@
  "https://www.topstarnews.net/news/articleView.html?idxno=16297238": {
   "checkedAt": "2026-12-12",
   "status": "review_needed",
-  "contentHash": "6e2d62bd726a0016c6dbd1536c0544b928df2ff42f789e684d0b38637a0df8d5"
+  "contentHash": "cc5888de78207e10aedeadae630f9835f702d9594ddad76cd6ec7d0859153d5a"
  },
  "http://www.ftoday.co.kr/news/articleView.html?idxno=371584": {
   "checkedAt": "2026-12-12",
   "status": "review_needed",
-  "contentHash": "de1664e58d524e0945a19c23e6c931e3daf7a16666702e0d6762a411c8527c09"
+  "contentHash": "2553fabe242edbc6f500652a4fbba1d54c382d476b6558f21fc808d62c5b5ddc"
  },
  "https://sports.khan.co.kr/article/202612090210003?pt=nv": {
   "checkedAt": "2026-12-12",
   "status": "review_needed",
-  "contentHash": "3071d771d408b0b3d8dd1f730642e20550e7508e280c5ee0007f7f9fc69f89f5"
+  "contentHash": "35e7f5900b1e7f387511c47cf3d3ea2e78732d71b10f7ac95aa1c3264888af77"
  },
  "https://www.topstarnews.net/news/articleView.html?idxno=16296404": {
   "checkedAt": "2026-12-12",
   "status": "review_needed",
-  "contentHash": "e848ed883b23f2ff8e33ebe3ef5dc447e4c2101037a7ce93f58c36bdfdee8e5a"
+  "contentHash": "7cccebbcdc677ea54bb18e0a43f101eb6668af7a66e14310b2497de8a0ba83ce"
  },
  "https://www.sportsworldi.com/newsView/20261208505168": {
   "checkedAt": "2026-12-12",
   "status": "review_needed",
-  "contentHash": "4d98fb1f15e04f135e722ffffbb677c8096d3e6010d9d9dbd39a51a3472bd572"
+  "contentHash": "4b25de04f91930c6f675e87f60fa6afd491614cbd605af05d00c7d7a16b6b792"
  },
  "https://www.mediapen.com/news/view/1143140": {
   "checkedAt": "2026-12-11",
@@ -4499,12 +4499,12 @@
  "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18983": {
   "checkedAt": "2026-12-12",
   "status": "review_needed",
-  "contentHash": "33a97d1eb73b8bf90a06c33a6b59ef26293502ff4c41a2d281078cd1201f1034"
+  "contentHash": "2438a36dd53609d07831cc909c6e7ec6b16ee228907848ac1cacaf633f7bcd68"
  },
  "https://sports.donga.com/life/article/all/20261209/135169378/1": {
   "checkedAt": "2026-12-12",
   "status": "review_needed",
-  "contentHash": "80f5cbe485bec6e39be7a076c686f8a2f7b32674c0402be83718e68039a6105c"
+  "contentHash": "c30c9be44c10135d6535f0c965b20f5c4161af7458aed3b2961c592fadf6d9ef"
  },
  "https://blog.naver.com/eunzzing17/224513042976": {
   "checkedAt": "2026-12-12",
@@ -4520,5 +4520,20 @@
   "checkedAt": "2026-12-12",
   "status": "not_relevant",
   "contentHash": "83e6f41b23429b6e2af39acf36a0a6c86cdb3b8c3d29af4444f6dc5932b63235"
+ },
+ "https://www.ticketlink.co.kr/help/notice/65741": {
+  "checkedAt": "2026-12-12",
+  "status": "verified",
+  "contentHash": "1acf22d4abc38415dd1aceea886bb14d079a213460d150765cb64b16c2bf9979"
+ },
+ "https://blog.naver.com/seohyang1/224513711514": {
+  "checkedAt": "2026-12-12",
+  "status": "not_relevant",
+  "contentHash": "4c1522b2526454410120674d83b9749fef972f1ac7e21e4ec35b2bfa8b949fa3"
+ },
+ "https://blog.naver.com/fpwjsem90/224513685344": {
+  "checkedAt": "2026-12-12",
+  "status": "review_needed",
+  "contentHash": "049344cd55352a177db6b9cb84dea846093444257969ef465abc137fab824cd4"
  }
 }
