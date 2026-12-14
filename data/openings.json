@@ -1,16 +1,5 @@
 [
  {
-  "id": "ticketlink-66701",
-  "at": "2026-12-07 11:00",
-  "title": "2026 뮤지컬 <어쩌면 해피엔딩> 온라인 유료 중계​ 티켓오픈 안내",
-  "vendor": "티켓링크",
-  "round": "",
-  "exclusive": true,
-  "presale": false,
-  "url": "https://www.ticketlink.co.kr/help/notice/66701",
-  "mt20id": null
- },
- {
   "id": "yes24-18923",
   "at": "2026-12-08 14:00",
   "title": "프랑스 뮤지컬 [로미오와 줄리엣] 3차 티켓오픈 안내",
@@ -238,7 +227,7 @@
   "exclusive": false,
   "presale": false,
   "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18924",
-  "mt20id": null
+  "mt20id": "PF308829"
  },
  {
   "id": "nol-26017294",
@@ -512,6 +501,58 @@
   "auto": "announcement",
   "announcementIds": [
    "announcement-54ede97e73cb928fe94c"
+  ]
+ },
+ {
+  "id": "ticketlink-66792",
+  "at": "2026-12-17 15:00",
+  "title": "<아기상어 쿵짝쿵짝 뮤지컬 in 영등포> 2차 티켓오픈 안내",
+  "vendor": "티켓링크",
+  "round": "2차",
+  "exclusive": false,
+  "presale": false,
+  "url": "https://www.ticketlink.co.kr/help/notice/66792",
+  "mt20id": null
+ },
+ {
+  "id": "ticketlink-66790",
+  "at": "2026-12-18 11:00",
+  "title": "뮤지컬 <오셀로와 이아고> 1차 티켓오픈 안내",
+  "vendor": "티켓링크",
+  "round": "1차",
+  "exclusive": false,
+  "presale": false,
+  "url": "https://www.ticketlink.co.kr/help/notice/66790",
+  "mt20id": null
+ },
+ {
+  "id": "nol-26007416",
+  "at": "2026-12-23 14:00",
+  "title": "뮤지컬 〈겨울왕국〉 한국 초연 (FROZEN The Musical) 티켓오픈",
+  "vendor": "NOL 티켓",
+  "round": "",
+  "exclusive": false,
+  "presale": false,
+  "url": "https://nol.yanolja.com/ticket/products/26007416",
+  "mt20id": "PF292160",
+  "auto": "announcement",
+  "announcementIds": [
+   "announcement-c1970e10d6cd64c8c11e"
+  ]
+ },
+ {
+  "id": "yes24-18988",
+  "at": "2026-12-23 14:00",
+  "title": "뮤지컬 <겨울왕국> 한국 초연-마지막 티켓오픈 안내",
+  "vendor": "예스24",
+  "round": "마지막",
+  "exclusive": false,
+  "presale": false,
+  "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18988",
+  "mt20id": "PF292160",
+  "auto": "announcement",
+  "announcementIds": [
+   "announcement-9e9404904e58968dd6b9"
   ]
  }
 ]
