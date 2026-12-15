@@ -1,80 +1,5 @@
 [
  {
-  "id": "yes24-18923",
-  "at": "2026-12-08 14:00",
-  "title": "프랑스 뮤지컬 [로미오와 줄리엣] 3차 티켓오픈 안내",
-  "vendor": "예스24",
-  "round": "3차",
-  "exclusive": false,
-  "presale": false,
-  "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18923",
-  "mt20id": "PF305670",
-  "auto": "announcement",
-  "announcementIds": [
-   "announcement-e4ba9a040ddaba66f9ef"
-  ]
- },
- {
-  "id": "nol-26015424",
-  "at": "2026-12-08 14:00",
-  "title": "프랑스 뮤지컬 〈로미오와 줄리엣〉 3차 티켓오픈",
-  "vendor": "NOL 티켓",
-  "round": "3차",
-  "exclusive": false,
-  "presale": false,
-  "url": "https://nol.yanolja.com/ticket/products/26015424",
-  "mt20id": "PF305670",
-  "auto": "announcement",
-  "announcementIds": [
-   "announcement-b3b6a320aad450a48c03"
-  ]
- },
- {
-  "id": "ticketlink-66711",
-  "at": "2026-12-08 14:00",
-  "title": "프랑스 뮤지컬 <로미오와 줄리엣> 3차 티켓오픈 안내",
-  "vendor": "티켓링크",
-  "round": "3차",
-  "exclusive": false,
-  "presale": false,
-  "url": "https://www.ticketlink.co.kr/help/notice/66711",
-  "mt20id": "PF305670",
-  "auto": "announcement",
-  "announcementIds": [
-   "announcement-4a28f67cccefb0f7be96"
-  ]
- },
- {
-  "id": "yes24-18935",
-  "at": "2026-12-08 15:00",
-  "title": "뮤지컬 [앨런튜링] 2차 티켓오픈 안내",
-  "vendor": "예스24",
-  "round": "2차",
-  "exclusive": false,
-  "presale": false,
-  "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18935",
-  "mt20id": "PF304068",
-  "auto": "announcement",
-  "announcementIds": [
-   "announcement-5d7ff7b34e21e8684675"
-  ]
- },
- {
-  "id": "ticketlink-66693",
-  "at": "2026-12-08 15:00",
-  "title": "뮤지컬 < V 에버 애프터 > 마지막 티켓오픈 안내",
-  "vendor": "티켓링크",
-  "round": "마지막",
-  "exclusive": true,
-  "presale": false,
-  "url": "https://www.ticketlink.co.kr/help/notice/66693",
-  "mt20id": "PF302270",
-  "auto": "announcement",
-  "announcementIds": [
-   "announcement-9f1ae41e541a16a3c62b"
-  ]
- },
- {
   "id": "nol-26014511",
   "at": "2026-12-09 11:00",
   "title": "</path></svg> <div class=\"d_flex flex-d_column gap_sp_6 w_100% min-w_0\"> 뮤지컬 〈여신님이 보고 계셔〉 3차 티켓오픈",
@@ -515,6 +440,32 @@
   "mt20id": null
  },
  {
+  "id": "nol-26015729",
+  "at": "2026-12-18 11:00",
+  "title": "뮤지컬 〈아가사 AGATHA〉 티켓오픈",
+  "vendor": "NOL 티켓",
+  "round": "",
+  "exclusive": false,
+  "presale": false,
+  "url": "https://nol.yanolja.com/ticket/products/26015729",
+  "mt20id": "PF305507",
+  "auto": "announcement",
+  "announcementIds": [
+   "announcement-c181cd0123f5ba455f00"
+  ]
+ },
+ {
+  "id": "nol-26017782",
+  "at": "2026-12-18 11:00",
+  "title": "뮤지컬 〈오셀로와 이아고〉 티켓오픈",
+  "vendor": "NOL 티켓",
+  "round": "",
+  "exclusive": false,
+  "presale": false,
+  "url": "https://nol.yanolja.com/ticket/products/26017782",
+  "mt20id": null
+ },
+ {
   "id": "ticketlink-66790",
   "at": "2026-12-18 11:00",
   "title": "뮤지컬 <오셀로와 이아고> 1차 티켓오픈 안내",
@@ -523,6 +474,58 @@
   "exclusive": false,
   "presale": false,
   "url": "https://www.ticketlink.co.kr/help/notice/66790",
+  "mt20id": null
+ },
+ {
+  "id": "yes24-18992",
+  "at": "2026-12-18 13:00",
+  "title": "뮤지컬 [아가사 AGATHA] 3차 티켓오픈 안내",
+  "vendor": "예스24",
+  "round": "3차",
+  "exclusive": false,
+  "presale": false,
+  "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18992",
+  "mt20id": "PF305507",
+  "auto": "announcement",
+  "announcementIds": [
+   "announcement-52ebee542498237f9fb0"
+  ]
+ },
+ {
+  "id": "ticketlink-66804",
+  "at": "2026-12-18 13:00",
+  "title": "뮤지컬 < B사감: 악당의 러브레터 >​ 1차 티켓오픈 안내",
+  "vendor": "티켓링크",
+  "round": "1차",
+  "exclusive": false,
+  "presale": false,
+  "url": "https://www.ticketlink.co.kr/help/notice/66804",
+  "mt20id": null
+ },
+ {
+  "id": "yes24-18993",
+  "at": "2026-12-18 15:00",
+  "title": "뮤지컬 [앨런튜링] 혜공 전관 - 그래이공 DAY 티켓오픈 안내",
+  "vendor": "예스24",
+  "round": "",
+  "exclusive": true,
+  "presale": false,
+  "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18993",
+  "mt20id": "PF304068",
+  "auto": "announcement",
+  "announcementIds": [
+   "announcement-e5a561f5b4d63137cea2"
+  ]
+ },
+ {
+  "id": "ticketlink-66799",
+  "at": "2026-12-22 14:00",
+  "title": "뮤지컬 <미아 파밀리아> 1차 티켓오픈 안내",
+  "vendor": "티켓링크",
+  "round": "1차",
+  "exclusive": false,
+  "presale": false,
+  "url": "https://www.ticketlink.co.kr/help/notice/66799",
   "mt20id": null
  },
  {
@@ -553,6 +556,21 @@
   "auto": "announcement",
   "announcementIds": [
    "announcement-9e9404904e58968dd6b9"
+  ]
+ },
+ {
+  "id": "yes24-18991",
+  "at": "2026-12-24 14:00",
+  "title": "뮤지컬 <오페라의 유령> 40주년 스페셜 시즌-마지막 티켓오픈 안내",
+  "vendor": "예스24",
+  "round": "마지막",
+  "exclusive": false,
+  "presale": false,
+  "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18991",
+  "mt20id": "PF302842",
+  "auto": "announcement",
+  "announcementIds": [
+   "announcement-870a447eb844d4aad706"
   ]
  }
 ]
