@@ -24,10 +24,13 @@ const FAMILY_PRODUCTIONS = [
  '베베핀뮤지컬두근두근새친구',
  '헬로카봇카봇크루가되어줘',
 ];
+// 어린이 캐릭터 공연: 제목에 캐릭터 이름이 있으면 가족 공연으로 본다
+const KIDS_BRANDS = /아기상어|핑크퐁|뽀로로|꼬마버스타요|캐치티니핑|티니핑|브레드이발소|신비아파트|코코몽|로보카폴리|미니특공대|슈퍼윙스/;
 export function isFamilyOpening({ id, title }) {
  if (FAMILY_OPENING_IDS.has(id)) return true;
  const name = String(title ?? '').normalize('NFKC').replace(/[^\p{L}\p{N}]/gu, '');
  return /(?:어린이|가족|유아|아동|키즈)(?:뮤지컬|음악극|공연)/.test(name)
+  || KIDS_BRANDS.test(name)
   || FAMILY_PRODUCTIONS.some(known => name.includes(known));
 }
 

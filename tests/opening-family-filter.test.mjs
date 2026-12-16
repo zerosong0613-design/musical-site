@@ -11,6 +11,8 @@ const family = [
  row('ticketlink-66691', '베베핀 뮤지컬 <두근두근 새친구>'),
  row('ticketlink-66671', '뮤지컬 헬로카봇 <카봇크루가 되어줘!>'),
  row('new-cats-family', '어린이 뮤지컬 〈캣츠〉'),
+ row('ticketlink-66792', '<아기상어 쿵짝쿵짝 뮤지컬 in 영등포> 2차 티켓오픈 안내'),
+ row('pororo-new', '뮤지컬 뽀로로와 친구들 - 대학로'),
 ];
 const adult = [
  row('ticketlink-66726', '프리미어 뮤지컬 〈캣츠〉 내한공연', {minAge:8,mt20id:'PF308269'}),
