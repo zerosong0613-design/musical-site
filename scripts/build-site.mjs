@@ -10,6 +10,7 @@ import { mergeOpenings, castingLink, groupOpenings } from '../src/announcement-l
 import { venueName } from '../src/venue.js';
 import { cleanMarkupText, isProductPage, sourceLinkLabel } from '../src/source-content.js';
 import { eventPerformers } from '../src/event-performers.js';
+import { noticeSource, noticeExcerpt, noticeFallbackTitle, groupNoticesByDay, splitRecentNoticeGroups, noticeDayLabel } from '../src/notice-view.js';
 
 const ROOT = new URL('../', import.meta.url);
 const DIST = new URL('dist/', ROOT);
@@ -111,24 +112,30 @@ function openingItems(list) {
   }).join('')}</ol>`;
 }
 
-function noticeItems(list) {
-  return `<ol class="openings">${list.map(n => {
-    const k = new Date(new Date(n.at).getTime() + 9 * 3600e3);
+function noticeItems(list, { level = 2, split = false } = {}) {
+  const item = n => {
     const show = shows.find(s => s.id === n.mt20id);
+    const name = show ? '' : castingMap.get(n.mt20id)?.title || noticeFallbackTitle(n.title);
     const url = safeUrl(n.url);
+    const excerpt = n.lines ? '' : noticeExcerpt(cleanMarkupText(n.excerpt));
     return `<li>
-      <div class="when"><b>${k.getUTCMonth() + 1}/${k.getUTCDate()}</b> <span class="day d${k.getUTCDay()}">${DAYS[k.getUTCDay()]}</span></div>
       <div class="what">
         <em class="tag">${n.kind === 'change' ? '변경' : n.kind === 'roster' ? '출연진' : '스케줄'}</em>
-        ${show ? `<strong><a href="${showPath(show.id)}">${esc(show.title)}</a></strong>` : n.title ? `<strong>${esc(n.title)}</strong>` : ''}
-        <span class="muted">${esc(n.source)}</span>
+        ${show ? `<strong><a href="${showPath(show.id)}">${esc(show.title)}</a></strong>` : name ? `<strong>${esc(name)}</strong>` : ''}
+        <span class="muted">${esc(noticeSource(n.source))}</span>
         ${n.lines
           ? `<span class="excerpt">${n.lines.slice(0, 6).map(esc).join('<br>')}${n.lines.length > 6 ? `<br>외 ${n.lines.length - 6}건` : ''}</span>`
-          : `<span class="excerpt">${esc(cleanMarkupText(n.excerpt))}…</span>`}
+          : excerpt ? `<span class="excerpt">${esc(excerpt)}…</span>` : ''}
         ${url ? `<a class="link" href="${esc(url)}" target="_blank" rel="noopener">${sourceLinkLabel(url)}</a>` : ''}
       </div>
     </li>`;
-  }).join('')}</ol>`;
+  };
+  const block = g => `<div class="notice-day"><h${level} class="day-head">${noticeDayLabel(g.day)}</h${level}><ol class="openings notices">${g.items.map(item).join('')}</ol></div>`;
+  const groups = groupNoticesByDay(list);
+  if (!split) return `<div class="notice-days">${groups.map(block).join('')}</div>`;
+  const { recent, older } = splitRecentNoticeGroups(groups, today);
+  const olderCount = older.reduce((a, g) => a + g.items.length, 0);
+  return `<div class="notice-days">${recent.map(block).join('')}${older.length ? `<details class="more-notices"><summary>이전 공지 더 보기 <span class="muted">${olderCount}건</span></summary>${older.map(block).join('')}</details>` : ''}</div>`;
 }
 
 // ── 페이지 껍데기: index.html에 페이지별 제목·설명·구조화 데이터·본문을 끼운다 ──
@@ -284,7 +291,7 @@ for (const s of shows) {
     </div></section>
     <section><h2>캐스팅 스케줄</h2>${castingHtml}</section>
     ${openings.length ? `<section><h2>티켓 오픈</h2>${openingItems(openings)}</section>` : ''}
-    ${showNotices.length ? `<section><h2>캐스팅 공지</h2>${noticeItems(showNotices)}</section>` : ''}`,
+    ${showNotices.length ? `<section><h2>캐스팅 공지</h2>${noticeItems(showNotices, { level: 3 })}</section>` : ''}`,
   }));
 }
 
@@ -295,7 +302,7 @@ await emit('notices.html', page({
   description: '예매처 캐스팅표를 매일 비교해 새로 공개된 스케줄과 바뀐 배우, 제작사 캐스팅 공지를 모아 보여 줍니다.',
   body: `<h1>캐스팅 공지</h1>
     <p class="note">예매처 캐스팅 표를 매일 비교해 새로 공개된 구간과 바뀐 배우를 올립니다. 예매처·제작사 공지를 함께 확인하며, 기사·커뮤니티에서 발견한 정보는 원출처 확인 후 반영합니다.</p>
-    ${notices.length ? noticeItems(notices.slice(0, 80)) : '<p class="empty">아직 수집된 공지가 없습니다.</p>'}`,
+    ${notices.length ? noticeItems(notices.slice(0, 80), { split: true }) : '<p class="empty">아직 수집된 공지가 없습니다.</p>'}`,
 }));
 const upcomingOpenings = openingsAll.filter(o => o.at.slice(0, 10) >= today);
 await emit('openings.html', page({
