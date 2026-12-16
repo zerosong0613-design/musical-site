@@ -177,6 +177,9 @@ await rm(DIST, { recursive: true, force: true });
 await mkdir(DIST, { recursive: true });
 await cp(new URL('src/', ROOT), new URL('src/', DIST), { recursive: true });
 await cp(new URL('og.png', ROOT), new URL('og.png', DIST));
+for (const f of ['favicon.svg', 'favicon-32.png', 'apple-touch-icon.png', 'icon-192.png', 'icon-512.png', 'site.webmanifest']) {
+  await cp(new URL(f, ROOT), new URL(f, DIST));
+}
 await cp(new URL('data/', ROOT), new URL('data/', DIST), { recursive: true, filter: src => !/[\\/]data[\\/]casting[\\/]src([\\/]|$)/.test(src) });
 
 const listed = shows.filter(s => s.to >= today && isEligibleShow(s));
@@ -197,7 +200,8 @@ await emit('index.html', page({
     <h2>공연 예정</h2><ul class="cards">${soon.map(s => card(s, 99)).join('')}</ul>`,
   ld: [
     { '@context': 'https://schema.org', '@type': 'WebSite', name: SITE_NAME, url: SITE + '/', inLanguage: 'ko',
-      description: '수도권 300석 이상 뮤지컬의 캐스팅 스케줄, 배우 출연 회차, 티켓 오픈 일정 모음' },
+      description: '수도권 300석 이상 뮤지컬의 캐스팅 스케줄, 배우 출연 회차, 티켓 오픈 일정 모음',
+      publisher: { '@type': 'Organization', name: SITE_NAME, url: SITE + '/', logo: SITE + '/icon-512.png' } },
     { '@context': 'https://schema.org', '@type': 'ItemList', name: '공연 중·예정 뮤지컬',
       itemListElement: [...now, ...soon].map((s, i) => ({ '@type': 'ListItem', position: i + 1, url: SITE + showPath(s.id), name: s.title })) },
   ],
