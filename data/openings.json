@@ -1,53 +1,5 @@
 [
  {
-  "id": "nol-26014511",
-  "at": "2026-12-09 11:00",
-  "title": "</path></svg> <div class=\"d_flex flex-d_column gap_sp_6 w_100% min-w_0\"> 뮤지컬 〈여신님이 보고 계셔〉 3차 티켓오픈",
-  "vendor": "NOL 티켓",
-  "round": "3차",
-  "exclusive": true,
-  "presale": false,
-  "url": "https://nol.yanolja.com/ticket/products/26014511",
-  "mt20id": "PF303673",
-  "auto": "announcement",
-  "announcementIds": [
-   "announcement-1688c95b6771502454d8"
-  ]
- },
- {
-  "id": "nol-26017078",
-  "at": "2026-12-09 11:00",
-  "title": "뮤지컬 〈모차르트!〉 1차 티켓오픈",
-  "vendor": "NOL 티켓",
-  "round": "1차",
-  "exclusive": false,
-  "presale": false,
-  "url": "https://nol.yanolja.com/ticket/products/26017078",
-  "mt20id": null
- },
- {
-  "id": "nol-26017502",
-  "at": "2026-12-09 11:00",
-  "title": "뮤지컬 〈현혹〉 낭독 공연 티켓오픈",
-  "vendor": "NOL 티켓",
-  "round": "",
-  "exclusive": false,
-  "presale": false,
-  "url": "https://nol.yanolja.com/ticket/products/26017502",
-  "mt20id": null
- },
- {
-  "id": "ticketlink-66730",
-  "at": "2026-12-09 16:00",
-  "title": "뮤지컬 <범도> 쇼케이스 티켓오픈 안내",
-  "vendor": "티켓링크",
-  "round": "",
-  "exclusive": true,
-  "presale": false,
-  "url": "https://www.ticketlink.co.kr/help/notice/66730",
-  "mt20id": "PF308666"
- },
- {
   "id": "yes24-18922",
   "at": "2026-12-10 11:00",
   "title": "뮤지컬 [얼음나무 숲] 2차 티켓오픈 안내",
@@ -119,17 +71,6 @@
   "exclusive": false,
   "presale": false,
   "url": "https://www.ticketlink.co.kr/help/notice/66731",
-  "mt20id": null
- },
- {
-  "id": "yes24-18965",
-  "at": "2026-12-11 10:00",
-  "title": "2027년 만원대의 행복 참여형 뮤지컬 [슈퍼윙스] - 고양 티켓오픈안내",
-  "vendor": "예스24",
-  "round": "",
-  "exclusive": false,
-  "presale": false,
-  "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18965",
   "mt20id": null
  },
  {
@@ -429,30 +370,15 @@
   ]
  },
  {
-  "id": "ticketlink-66792",
-  "at": "2026-12-17 15:00",
-  "title": "<아기상어 쿵짝쿵짝 뮤지컬 in 영등포> 2차 티켓오픈 안내",
-  "vendor": "티켓링크",
-  "round": "2차",
-  "exclusive": false,
-  "presale": false,
-  "url": "https://www.ticketlink.co.kr/help/notice/66792",
-  "mt20id": null
- },
- {
-  "id": "nol-26015729",
+  "id": "ticketlink-66812",
   "at": "2026-12-18 11:00",
-  "title": "뮤지컬 〈아가사 AGATHA〉 티켓오픈",
-  "vendor": "NOL 티켓",
+  "title": "2027 뮤지컬 낭동공연 <실비아, 살다> 티켓오픈 안내",
+  "vendor": "티켓링크",
   "round": "",
-  "exclusive": false,
+  "exclusive": true,
   "presale": false,
-  "url": "https://nol.yanolja.com/ticket/products/26015729",
-  "mt20id": "PF305507",
-  "auto": "announcement",
-  "announcementIds": [
-   "announcement-c181cd0123f5ba455f00"
-  ]
+  "url": "https://www.ticketlink.co.kr/help/notice/66812",
+  "mt20id": null
  },
  {
   "id": "nol-26017782",
@@ -492,6 +418,21 @@
   ]
  },
  {
+  "id": "nol-26015729",
+  "at": "2026-12-18 13:00",
+  "title": "뮤지컬 〈아가사 AGATHA〉 티켓오픈",
+  "vendor": "NOL 티켓",
+  "round": "",
+  "exclusive": false,
+  "presale": false,
+  "url": "https://nol.yanolja.com/ticket/products/26015729",
+  "mt20id": "PF305507",
+  "auto": "announcement",
+  "announcementIds": [
+   "announcement-c181cd0123f5ba455f00"
+  ]
+ },
+ {
   "id": "ticketlink-66804",
   "at": "2026-12-18 13:00",
   "title": "뮤지컬 < B사감: 악당의 러브레터 >​ 1차 티켓오픈 안내",
@@ -501,6 +442,21 @@
   "presale": false,
   "url": "https://www.ticketlink.co.kr/help/notice/66804",
   "mt20id": null
+ },
+ {
+  "id": "ticketlink-66813",
+  "at": "2026-12-18 14:00",
+  "title": "뮤지컬 <두 도시 이야기> - 인천 티켓오픈 안내",
+  "vendor": "티켓링크",
+  "round": "",
+  "exclusive": false,
+  "presale": false,
+  "url": "https://www.ticketlink.co.kr/help/notice/66813",
+  "mt20id": "PF300974",
+  "auto": "announcement",
+  "announcementIds": [
+   "announcement-7baecfe5b7a1852c48c5"
+  ]
  },
  {
   "id": "yes24-18993",
@@ -515,6 +471,36 @@
   "auto": "announcement",
   "announcementIds": [
    "announcement-e5a561f5b4d63137cea2"
+  ]
+ },
+ {
+  "id": "yes24-18994",
+  "at": "2026-12-22 12:00",
+  "title": "뮤지컬 [마하고니] 마지막 티켓오픈 안내",
+  "vendor": "예스24",
+  "round": "마지막",
+  "exclusive": false,
+  "presale": false,
+  "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18994",
+  "mt20id": "PF301746",
+  "auto": "announcement",
+  "announcementIds": [
+   "announcement-6c498c852324ecc72b6e"
+  ]
+ },
+ {
+  "id": "ticketlink-66808",
+  "at": "2026-12-22 12:00",
+  "title": "뮤지컬 <마하고니> 마지막 티켓 오픈 안내",
+  "vendor": "티켓링크",
+  "round": "마지막",
+  "exclusive": false,
+  "presale": false,
+  "url": "https://www.ticketlink.co.kr/help/notice/66808",
+  "mt20id": "PF301746",
+  "auto": "announcement",
+  "announcementIds": [
+   "announcement-18bb99cd8d03491ba961"
   ]
  },
  {
@@ -556,6 +542,21 @@
   "auto": "announcement",
   "announcementIds": [
    "announcement-9e9404904e58968dd6b9"
+  ]
+ },
+ {
+  "id": "nol-26013995",
+  "at": "2026-12-24 14:00",
+  "title": "뮤지컬 〈오페라의 유령〉 40주년 스페셜 시즌 (Phantom of The Opera) 티켓오픈",
+  "vendor": "NOL 티켓",
+  "round": "",
+  "exclusive": false,
+  "presale": false,
+  "url": "https://nol.yanolja.com/ticket/products/26013995",
+  "mt20id": "PF302842",
+  "auto": "announcement",
+  "announcementIds": [
+   "announcement-5ee3f637b825f1d86d3c"
   ]
  },
  {

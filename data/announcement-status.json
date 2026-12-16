@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-15T19:58:21.869Z",
+ "checkedAt": "2026-12-16T09:08:57.582Z",
  "sources": [
   {
    "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18972",
@@ -19,11 +19,23 @@
   },
   {
    "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18992",
-   "status": "review_needed"
+   "status": "verified"
+  },
+  {
+   "url": "https://www.ticketlink.co.kr/help/notice/66813",
+   "status": "verified"
   },
   {
    "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18993",
+   "status": "verified"
+  },
+  {
+   "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18994",
    "status": "review_needed"
+  },
+  {
+   "url": "https://www.ticketlink.co.kr/help/notice/66808",
+   "status": "verified"
   },
   {
    "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18988",
@@ -46,10 +58,6 @@
    "status": "review_needed"
   },
   {
-   "url": "https://gall.dcinside.com/mini/board/view/?id=theatergoing&no=128045&page=1",
-   "status": "review_needed"
-  },
-  {
    "url": "https://gall.dcinside.com/mini/board/lists/?id=theatergoing",
    "status": "checked"
   },
@@ -63,31 +71,31 @@
    "source": "네이버 뉴스",
    "query": "뮤지컬 캐스팅 스케줄",
    "status": "checked",
-   "matches": 3
+   "matches": 4
   },
   {
    "source": "네이버 블로그",
    "query": "뮤지컬 티켓 오픈",
    "status": "checked",
-   "matches": 13
+   "matches": 12
   },
   {
    "source": "네이버 블로그",
    "query": "뮤지컬 캐스팅 스케줄",
    "status": "checked",
-   "matches": 13
+   "matches": 14
   },
   {
    "source": "네이버 웹문서",
    "query": "뮤지컬 티켓 오픈",
    "status": "checked",
-   "matches": 8
+   "matches": 7
   },
   {
    "source": "네이버 웹문서",
    "query": "뮤지컬 캐스팅 스케줄",
    "status": "checked",
-   "matches": 6
+   "matches": 5
   },
   {
    "url": "https://www.ticketlink.co.kr/help/notice/59492",
@@ -152,14 +160,6 @@
   {
    "url": "https://www.bntnews.co.kr/article/view/bnt202612150103",
    "status": "fetch_failed"
-  },
-  {
-   "url": "https://www.slist.kr/news/articleView.html?idxno=789833",
-   "status": "review_needed"
-  },
-  {
-   "url": "https://www.sportsseoul.com/news/read/1656458?ref=naver",
-   "status": "review_needed"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T15:22:35.116Z",
+ "generatedAt": "2026-12-16T09:05:32.849Z",
  "source": "(재)예술경영지원센터 공연예술통합전산망(www.kopis.or.kr)",
  "criteria": {
   "regions": [
@@ -11,6 +11,81 @@
   "excludeChildren": true
  },
  "shows": [
+  {
+   "id": "PF173894",
+   "title": "프리즌 [H씨어터]",
+   "from": "2021-05-01",
+   "to": "2026-12-31",
+   "openrun": true,
+   "venue": "에이치씨어터 (익스트림씨어터 2관)",
+   "venueId": "FC001804",
+   "hallId": "FC001804-01",
+   "seats": 180,
+   "large": false,
+   "child": "N",
+   "cast": "하준석, 장원준, 유대근, 이현준, 김우진, 김동훈, 김동근 등",
+   "images": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF173894_202612160116074260.jpg"
+   ],
+   "area": "서울특별시",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF173894_260413_145942.gif",
+   "state": "공연중",
+   "prices": "전석 50,000원",
+   "times": "월요일(14:00), 화요일 ~ 금요일(16:00), 토요일(14:00,16:30), 일요일(15:00)",
+   "runtime": "1시간 30분",
+   "age": "만 9세 이상",
+   "producer": "(주)극단가게",
+   "company": "(주)극단가게, (주)극단가게",
+   "planner": "(주)극단가게",
+   "host": "(주)극단가게",
+   "supervisor": "",
+   "license": false,
+   "creative": true,
+   "links": [
+    {
+     "name": "11번가",
+     "url": "https://ticket.11st.co.kr/Product/Detail?id=265154"
+    },
+    {
+     "name": "네이버N예약",
+     "url": "https://booking.naver.com/booking/12/bizes/348118"
+    },
+    {
+     "name": "네이버N예약",
+     "url": "https://booking.naver.com/booking/12/bizes/348118/items/3888901"
+    },
+    {
+     "name": "놀유니버스",
+     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=21003285"
+    },
+    {
+     "name": "대학로티켓닷컴",
+     "url": "http://www.maketicket.co.kr/ticket/GD19338"
+    },
+    {
+     "name": "예스24",
+     "url": "http://ticket.yes24.com/Pages/Perf/Detail/Detail.aspx?IdPerf=38930"
+    },
+    {
+     "name": "옥션",
+     "url": "http://ticket1.auction.co.kr/VIP/Item?IdPerf=38798"
+    },
+    {
+     "name": "위메프",
+     "url": "https://ticket.wemakeprice.com/product/3000007147"
+    },
+    {
+     "name": "쿠팡",
+     "url": "https://trip.coupang.com/tp/products/30000000421596"
+    },
+    {
+     "name": "타임티켓",
+     "url": "https://www.timeticket.co.kr/index.php?number=4352"
+    }
+   ],
+   "registeredAt": "2021-04-23 10:52:47",
+   "updatedAt": "2026-12-16 13:16:14"
+  },
   {
    "id": "PF235543",
    "title": "난타 [명동]",
@@ -35,6 +110,10 @@
    "runtime": "1시간 30분",
    "age": "12개월 이상",
    "producer": "(주)피엠씨프러덕션(PMC Production)",
+   "company": "(주)피엠씨프러덕션(PMC Production), (주)피엠씨프러덕션(PMC Production)",
+   "planner": "(주)피엠씨프러덕션(PMC Production)",
+   "host": "",
+   "supervisor": "",
    "license": false,
    "creative": true,
    "links": [
@@ -78,6 +157,10 @@
    "runtime": "1시간 50분",
    "age": "8세 이상",
    "producer": "",
+   "company": "(주)디케이알스튜디오(DKR STUDIO)",
+   "planner": "(주)디케이알스튜디오(DKR STUDIO)",
+   "host": "(주)디케이알스튜디오(DKR STUDIO)",
+   "supervisor": "(주)디케이알스튜디오(DKR STUDIO), 제이티앤미디어(주)(JTN미디어(주))",
    "license": false,
    "creative": true,
    "links": [
@@ -141,6 +224,10 @@
    "runtime": "1시간 40분",
    "age": "만 7세 이상",
    "producer": "극단 무하",
+   "company": "극단 무하, 극단 무하",
+   "planner": "극단 무하",
+   "host": "극단 무하",
+   "supervisor": "극단 무하",
    "license": false,
    "creative": true,
    "links": [
@@ -184,6 +271,10 @@
    "runtime": "1시간 15분",
    "age": "전체 관람가",
    "producer": "(주)펜타토닉",
+   "company": "(주)펜타토닉, (주)펜타토닉",
+   "planner": "(주)펜타토닉",
+   "host": "(주)펜타토닉",
+   "supervisor": "(주)펜타토닉",
    "license": false,
    "creative": true,
    "links": [
@@ -255,6 +346,10 @@
    "runtime": "1시간 30분",
    "age": "12개월 이상",
    "producer": "(주)피엠씨프러덕션(PMC Production)",
+   "company": "(주)피엠씨프러덕션(PMC Production)",
+   "planner": "",
+   "host": "",
+   "supervisor": "",
    "license": false,
    "creative": true,
    "links": [
@@ -298,6 +393,10 @@
    "runtime": "1시간 15분",
    "age": "전체 관람가",
    "producer": "(주)펜타토닉",
+   "company": "(주)펜타토닉, (주)펜타토닉",
+   "planner": "(주)펜타토닉",
+   "host": "(주)펜타토닉",
+   "supervisor": "(주)펜타토닉",
    "license": false,
    "creative": true,
    "links": [
@@ -349,6 +448,10 @@
    "runtime": "1시간 20분",
    "age": "36개월 이상",
    "producer": "",
+   "company": "주식회사 에이씨피",
+   "planner": "주식회사 에이씨피",
+   "host": "주식회사 에이씨피",
+   "supervisor": "",
    "license": false,
    "creative": true,
    "links": [
@@ -408,6 +511,10 @@
    "runtime": "1시간 10분",
    "age": "만 19세 이상",
    "producer": "터치파이브",
+   "company": "(유)브러쉬씨어터, 터치파이브",
+   "planner": "(유)브러쉬씨어터",
+   "host": "터치파이브",
+   "supervisor": "터치파이브",
    "license": false,
    "creative": true,
    "links": [
@@ -459,6 +566,10 @@
    "runtime": "1시간 40분",
    "age": "만 9세 이상",
    "producer": "하마컴퍼니",
+   "company": "더바이블앤컬쳐, 하마컴퍼니",
+   "planner": "더바이블앤컬쳐",
+   "host": "하마컴퍼니",
+   "supervisor": "하마컴퍼니",
    "license": false,
    "creative": true,
    "links": [
@@ -518,6 +629,10 @@
    "runtime": "1시간 15분",
    "age": "만 19세 이상",
    "producer": "",
+   "company": "(주)아트피엠",
+   "planner": "(주)아트피엠",
+   "host": "(주)아트피엠",
+   "supervisor": "(주)아트피엠",
    "license": false,
    "creative": true,
    "links": [
@@ -561,6 +676,10 @@
    "runtime": "1시간 30분",
    "age": "만 19세 이상",
    "producer": "아라컴퍼니",
+   "company": "아라컴퍼니, 아라컴퍼니",
+   "planner": "아라컴퍼니",
+   "host": "아라컴퍼니",
+   "supervisor": "아라컴퍼니",
    "license": false,
    "creative": true,
    "links": [
@@ -624,6 +743,10 @@
    "runtime": "1시간 15분",
    "age": "만 19세 이상",
    "producer": "더블유투컴퍼니",
+   "company": "더블유투컴퍼니, 더블유투컴퍼니",
+   "planner": "더블유투컴퍼니",
+   "host": "더블유투컴퍼니",
+   "supervisor": "더블유투컴퍼니",
    "license": false,
    "creative": true,
    "links": [
@@ -663,6 +786,10 @@
    "runtime": "3시간",
    "age": "만 19세 이상",
    "producer": "",
+   "company": "미쓰잭슨(주)",
+   "planner": "미쓰잭슨(주)",
+   "host": "미쓰잭슨(주)",
+   "supervisor": "",
    "license": true,
    "creative": false,
    "links": [
@@ -709,6 +836,10 @@
    "runtime": "1시간 50분",
    "age": "만 10세 이상",
    "producer": "",
+   "company": "하마컴퍼니",
+   "planner": "하마컴퍼니",
+   "host": "하마컴퍼니",
+   "supervisor": "",
    "license": false,
    "creative": false,
    "links": [
@@ -760,6 +891,10 @@
    "runtime": "1시간 40분",
    "age": "만 7세 이상",
    "producer": "(주)CJ ENM, (주)네오",
+   "company": "(주) 아떼오드, (주)CJ ENM, (주)네오",
+   "planner": "(주) 아떼오드",
+   "host": "(주) 아떼오드",
+   "supervisor": "(주)네오",
    "license": false,
    "creative": true,
    "links": [
@@ -840,6 +975,10 @@
    "runtime": "1시간 55분",
    "age": "만 7세 이상",
    "producer": "300용사, 광야아트미니스트리",
+   "company": "300용사, 광야아트미니스트리, 아티스컴퍼니 (문화동행 아티스)",
+   "planner": "아티스컴퍼니 (문화동행 아티스)",
+   "host": "",
+   "supervisor": "극단 광야",
    "license": false,
    "creative": true,
    "links": [
@@ -879,6 +1018,10 @@
    "runtime": "2시간 45분",
    "age": "만 13세 이상",
    "producer": "(주)씨에이치수박",
+   "company": "(주)씨에이치수박, (주)씨에이치수박",
+   "planner": "(주)씨에이치수박",
+   "host": "(주)씨에이치수박",
+   "supervisor": "",
    "license": false,
    "creative": true,
    "links": [
@@ -918,6 +1061,10 @@
    "runtime": "1시간",
    "age": "만 19세 이상",
    "producer": "",
+   "company": "주식회사 유피웍스",
+   "planner": "주식회사 유피웍스",
+   "host": "주식회사 유피웍스",
+   "supervisor": "",
    "license": false,
    "creative": true,
    "links": [
@@ -957,6 +1104,10 @@
    "runtime": "2시간",
    "age": "전체 관람가",
    "producer": "블랙박스 1357, 엠스테이지",
+   "company": "따숲 하우스(HOUSE), 블랙박스 1357, 엠스테이지",
+   "planner": "따숲 하우스(HOUSE)",
+   "host": "따숲 하우스(HOUSE)",
+   "supervisor": "",
    "license": false,
    "creative": true,
    "links": [
@@ -998,6 +1149,10 @@
    "runtime": "2시간 15분",
    "age": "만 7세 이상",
    "producer": "에스앤코(S&CO)",
+   "company": "에스앤코(S&CO), 클립서비스",
+   "planner": "클립서비스",
+   "host": "롯데컬처웍스, 클립서비스, 프로즌문화산업전문회사",
+   "supervisor": "",
    "license": true,
    "creative": false,
    "links": [
@@ -1061,6 +1216,10 @@
    "runtime": "1시간 10분",
    "age": "만 7세 이상",
    "producer": "",
+   "company": "",
+   "planner": "",
+   "host": "극단 옹알스",
+   "supervisor": "극단 옹알스",
    "license": false,
    "creative": true,
    "links": [
@@ -1096,6 +1255,10 @@
    "runtime": "1시간 40분",
    "age": "만 13세 이상",
    "producer": "(주)신시컴퍼니",
+   "company": "(주)신시컴퍼니, (주)신시컴퍼니",
+   "planner": "(주)신시컴퍼니",
+   "host": "(주)신시컴퍼니",
+   "supervisor": "",
    "license": true,
    "creative": false,
    "links": [
@@ -1144,6 +1307,10 @@
    "runtime": "2시간",
    "age": "만 7세 이상",
    "producer": "프로스랩",
+   "company": "(유)렛미플라이, 프로스랩, 프로스랩",
+   "planner": "(유)렛미플라이, 프로스랩",
+   "host": "(유)렛미플라이, 엔에이치엔링크(주)",
+   "supervisor": "(주)콘텐츠플래닝, SBS",
    "license": false,
    "creative": true,
    "links": [
@@ -1207,6 +1374,10 @@
    "runtime": "40분",
    "age": "만 19세 이상",
    "producer": "(주)파릇",
+   "company": "(주)파릇",
+   "planner": "",
+   "host": "",
+   "supervisor": "",
    "license": false,
    "creative": true,
    "links": [
@@ -1242,6 +1413,10 @@
    "runtime": "1시간 30분",
    "age": "8세 이상",
    "producer": "(주)아이엠웍스, 네버엔딩플레이(N.E.P Contents)",
+   "company": "(주)아이엠웍스, 네버엔딩플레이(N.E.P Contents), 네버엔딩플레이(N.E.P Contents)",
+   "planner": "네버엔딩플레이(N.E.P Contents)",
+   "host": "(주)아이엠웍스, 네버엔딩플레이(N.E.P Contents)",
+   "supervisor": "",
    "license": false,
    "creative": true,
    "links": [
@@ -1293,6 +1468,10 @@
    "runtime": "1시간 40분",
    "age": "14세 이상",
    "producer": "낭만바리케이트",
+   "company": "낭만바리케이트, 낭만바리케이트",
+   "planner": "낭만바리케이트",
+   "host": "",
+   "supervisor": "",
    "license": false,
    "creative": true,
    "links": [
@@ -1347,6 +1526,10 @@
    "runtime": "1시간 35분",
    "age": "만 12세 이상",
    "producer": "",
+   "company": "(주) 엠제이스타피시(MJStarfish)",
+   "planner": "(주) 엠제이스타피시(MJStarfish)",
+   "host": "(주) 엠제이스타피시(MJStarfish)",
+   "supervisor": "",
    "license": false,
    "creative": true,
    "links": [
@@ -1382,6 +1565,10 @@
    "runtime": "1시간 50분",
    "age": "만 13세 이상",
    "producer": "(주)네오프로덕션",
+   "company": "(주)네오프로덕션, (주)네오프로덕션",
+   "planner": "(주)네오프로덕션",
+   "host": "",
+   "supervisor": "",
    "license": false,
    "creative": true,
    "links": [
@@ -1430,6 +1617,10 @@
    "runtime": "1시간 40분",
    "age": "만 7세 이상",
    "producer": "(주)노어스컴퍼니 (knowers company)",
+   "company": "(주)노어스컴퍼니 (knowers company), (주)노어스컴퍼니 (knowers company)",
+   "planner": "(주)노어스컴퍼니 (knowers company)",
+   "host": "(주)노어스컴퍼니 (knowers company)",
+   "supervisor": "",
    "license": false,
    "creative": true,
    "links": [
@@ -1470,6 +1661,10 @@
    "runtime": "2시간 5분",
    "age": "만 7세 이상",
    "producer": "엘피 스토리(LP STORY), 창작공간 스튜디오 블루",
+   "company": "엘피 스토리(LP STORY), 엘피 스토리(LP STORY), 창작공간 스튜디오 블루",
+   "planner": "엘피 스토리(LP STORY)",
+   "host": "엘피 스토리(LP STORY)",
+   "supervisor": "",
    "license": false,
    "creative": true,
    "links": [
@@ -1532,6 +1727,10 @@
    "runtime": "1시간 39분",
    "age": "만 7세 이상",
    "producer": "극단 쇼고(SHOWGO), 극단 신명",
+   "company": "(주) 아츠컴퍼니artz company, 극단 쇼고(SHOWGO), 극단 신명",
+   "planner": "(주) 아츠컴퍼니artz company",
+   "host": "(주) 아츠컴퍼니artz company, 극단 쇼고(SHOWGO)",
+   "supervisor": "극단 쇼고(SHOWGO)",
    "license": false,
    "creative": true,
    "links": [
@@ -1607,6 +1806,10 @@
    "runtime": "1시간 40분",
    "age": "만 13세 이상",
    "producer": "(주)웰컴퍼니",
+   "company": "(주)웰컴퍼니, (주)웰컴퍼니",
+   "planner": "(주)웰컴퍼니",
+   "host": "(주)웰컴퍼니",
+   "supervisor": "",
    "license": false,
    "creative": true,
    "links": [
@@ -1655,6 +1858,10 @@
    "runtime": "2시간 50분",
    "age": "만 7세 이상",
    "producer": "(주)쇼노트",
+   "company": "(주)쇼노트, (주)쇼노트",
+   "planner": "(주)쇼노트",
+   "host": "(주)쇼노트, SBS",
+   "supervisor": "",
    "license": true,
    "creative": false,
    "links": [
@@ -1706,6 +1913,10 @@
    "runtime": "2시간 20분",
    "age": "전체 관람가",
    "producer": "",
+   "company": "엠스테이지",
+   "planner": "엠스테이지",
+   "host": "",
+   "supervisor": "",
    "license": false,
    "creative": true,
    "links": [
@@ -1747,6 +1958,10 @@
    "runtime": "1시간 40분",
    "age": "만 7세 이상",
    "producer": "낭만바리케이트",
+   "company": "낭만바리케이트, 낭만바리케이트",
+   "planner": "낭만바리케이트",
+   "host": "낭만바리케이트",
+   "supervisor": "",
    "license": false,
    "creative": true,
    "links": [
@@ -1794,6 +2009,10 @@
    "runtime": "1시간 40분",
    "age": "만 8세 이상",
    "producer": "조이피플",
+   "company": "조이피플, 조이피플",
+   "planner": "조이피플",
+   "host": "",
+   "supervisor": "",
    "license": false,
    "creative": true,
    "links": [
@@ -1845,6 +2064,10 @@
    "runtime": "2시간 20분",
    "age": "만 15세 이상",
    "producer": "롯데컬처웍스",
+   "company": "롯데컬처웍스, 롯데컬처웍스",
+   "planner": "롯데컬처웍스",
+   "host": "롯데컬처웍스",
+   "supervisor": "롯데컬처웍스",
    "license": false,
    "creative": false,
    "links": [
@@ -1888,6 +2111,10 @@
    "runtime": "2시간 50분",
    "age": "8세 이상",
    "producer": "(주)EMK뮤지컬컴퍼니",
+   "company": "(주)EMK뮤지컬컴퍼니, (주)카카오엔터테인먼트 (구. 카카오엠)",
+   "planner": "(주)카카오엔터테인먼트 (구. 카카오엠)",
+   "host": "(재)중구문화재단(충무아트센터), (주)카카오엔터테인먼트 (구. 카카오엠)",
+   "supervisor": "",
    "license": true,
    "creative": false,
    "links": [
@@ -1935,6 +2162,10 @@
    "runtime": "2시간",
    "age": "만 9세 이상",
    "producer": "(주)연우무대, (주)이즈엔터테인먼트",
+   "company": "(주)연우무대, (주)연우무대, (주)이즈엔터테인먼트",
+   "planner": "(주)연우무대",
+   "host": "",
+   "supervisor": "",
    "license": false,
    "creative": true,
    "links": [
@@ -1978,6 +2209,10 @@
    "runtime": "1시간 50분",
    "age": "만 7세 이상",
    "producer": "",
+   "company": "씨엔티테크(주)",
+   "planner": "씨엔티테크(주)",
+   "host": "씨엔티테크(주)",
+   "supervisor": "(주)에이뉴프로덕션",
    "license": false,
    "creative": true,
    "links": [
@@ -2030,6 +2265,10 @@
    "runtime": "2시간 30분",
    "age": "8세 이상",
    "producer": "",
+   "company": "(주) 위즈덤엔터테인먼트, (주) 피알컴퍼니",
+   "planner": "(주) 위즈덤엔터테인먼트, (주) 피알컴퍼니",
+   "host": "(유)로미오와줄리엣, (주)케이엠엔터프라이즈",
+   "supervisor": "(주) 위즈덤엔터테인먼트, (주) 피알컴퍼니",
    "license": true,
    "creative": false,
    "links": [
@@ -2083,6 +2322,10 @@
    "runtime": "1시간 40분",
    "age": "만 13세 이상",
    "producer": "(주)모먼트메이커",
+   "company": "(주)모먼트메이커, (주)모먼트메이커",
+   "planner": "(주)모먼트메이커",
+   "host": "(주)모먼트메이커",
+   "supervisor": "",
    "license": true,
    "creative": false,
    "links": [
@@ -2138,6 +2381,10 @@
    "runtime": "1시간 40분",
    "age": "만 4세 이상",
    "producer": "",
+   "company": "(재)세종문화회관",
+   "planner": "(재)세종문화회관",
+   "host": "(재)세종문화회관, 서울시뮤지컬단",
+   "supervisor": "",
    "license": false,
    "creative": true,
    "links": [
@@ -2193,6 +2440,10 @@
    "runtime": "2시간 55분",
    "age": "만 7세 이상",
    "producer": "(주)샘컴퍼니, 스튜디오선데이",
+   "company": "(주)샘컴퍼니, (주)샘컴퍼니, 스튜디오선데이, 스튜디오선데이",
+   "planner": "(주)샘컴퍼니, 스튜디오선데이",
+   "host": "(주)샘컴퍼니, 스튜디오선데이",
+   "supervisor": "",
    "license": true,
    "creative": false,
    "links": [
@@ -2243,6 +2494,10 @@
    "runtime": "1시간 30분",
    "age": "만 16세 이상",
    "producer": "",
+   "company": "",
+   "planner": "",
+   "host": "극단 기묘자",
+   "supervisor": "신포아트홀",
    "license": false,
    "creative": false,
    "links": [
@@ -2281,6 +2536,10 @@
    "runtime": "2시간 50분",
    "age": "만 13세 이상",
    "producer": "(주)엔에이치엔티켓링크, (주)오디컴퍼니(ODCOMPANY), TBC, TJB 대전방송, 롯데컬처웍스",
+   "company": "(주)엔에이치엔티켓링크, (주)오디컴퍼니(ODCOMPANY), (주)오디컴퍼니(ODCOMPANY), TBC, TJB 대전방송, 롯데컬처웍스",
+   "planner": "(주)오디컴퍼니(ODCOMPANY)",
+   "host": "SBS",
+   "supervisor": "",
    "license": true,
    "creative": false,
    "links": [
@@ -2324,6 +2583,10 @@
    "runtime": "1시간 15분",
    "age": "만 13세 이상",
    "producer": "곰컴퍼니",
+   "company": "곰컴퍼니, 곰컴퍼니",
+   "planner": "곰컴퍼니",
+   "host": "곰컴퍼니",
+   "supervisor": "",
    "license": false,
    "creative": true,
    "links": [
@@ -2367,6 +2630,10 @@
    "runtime": "2시간 25분",
    "age": "14세 이상",
    "producer": "",
+   "company": "(주)신시컴퍼니",
+   "planner": "(주)신시컴퍼니",
+   "host": "(주)신시컴퍼니, SBS",
+   "supervisor": "",
    "license": true,
    "creative": false,
    "links": [
@@ -2420,6 +2687,10 @@
    "runtime": "1시간 40분",
    "age": "만 9세 이상",
    "producer": "(주)연극열전",
+   "company": "(주)연극열전, (주)연극열전",
+   "planner": "(주)연극열전",
+   "host": "(주)연극열전",
+   "supervisor": "(주)연극열전",
    "license": false,
    "creative": true,
    "links": [
@@ -2471,6 +2742,10 @@
    "runtime": "1시간 30분",
    "age": "만 13세 이상",
    "producer": "(주)콘텐츠플래닝",
+   "company": "(주)콘텐츠플래닝, (주)콘텐츠플래닝",
+   "planner": "(주)콘텐츠플래닝",
+   "host": "(주)콘텐츠플래닝",
+   "supervisor": "",
    "license": false,
    "creative": true,
    "links": [
@@ -2518,6 +2793,10 @@
    "runtime": "2시간 15분",
    "age": "12세 이상",
    "producer": "(주)나인스토리",
+   "company": "(주)나인스토리, (주)나인스토리",
+   "planner": "(주)나인스토리",
+   "host": "",
+   "supervisor": "",
    "license": false,
    "creative": true,
    "links": [
@@ -2566,6 +2845,10 @@
    "runtime": "1시간 50분",
    "age": "만 13세 이상",
    "producer": "(주)랑",
+   "company": "(주)랑, (주)랑",
+   "planner": "(주)랑",
+   "host": "(주)랑",
+   "supervisor": "",
    "license": false,
    "creative": true,
    "links": [
@@ -2619,6 +2902,10 @@
    "runtime": "1시간 40분",
    "age": "만 14세 이상",
    "producer": "(주) 아더스 이니티움 (Arthus Initium)",
+   "company": "(주) 아더스 이니티움 (Arthus Initium), (주) 아더스 이니티움 (Arthus Initium)",
+   "planner": "(주) 아더스 이니티움 (Arthus Initium)",
+   "host": "(주) 아더스 이니티움 (Arthus Initium)",
+   "supervisor": "",
    "license": false,
    "creative": true,
    "links": [
@@ -2662,6 +2949,10 @@
    "runtime": "2시간",
    "age": "만 7세 이상",
    "producer": "극단 공",
+   "company": "극단 공",
+   "planner": "",
+   "host": "(재)인천광역시 부평구문화재단(부평아트센터)",
+   "supervisor": "(재)인천광역시 부평구문화재단(부평아트센터)",
    "license": false,
    "creative": true,
    "links": [
@@ -2703,6 +2994,10 @@
    "runtime": "1시간 50분",
    "age": "14세 이상",
    "producer": "(주) 글림컴퍼니, (주)스토리키",
+   "company": "(주) 글림컴퍼니, (주) 글림컴퍼니, (주)스토리키",
+   "planner": "(주) 글림컴퍼니",
+   "host": "(주)CJ ENM",
+   "supervisor": "",
    "license": false,
    "creative": true,
    "links": [
@@ -2751,6 +3046,10 @@
    "runtime": "1시간 30분",
    "age": "만 11세 이상",
    "producer": "(주)에이더블유콘텐츠(aw contents)",
+   "company": "(주)DPS컴퍼니(DPS Company), (주)에이더블유콘텐츠(aw contents)",
+   "planner": "(주)DPS컴퍼니(DPS Company)",
+   "host": "",
+   "supervisor": "",
    "license": false,
    "creative": true,
    "links": [
@@ -2788,6 +3087,10 @@
    "runtime": "1시간 20분",
    "age": "만 13세 이상",
    "producer": "(주)아이엠컬처",
+   "company": "(주)아이엠컬처, (주)아이엠컬처",
+   "planner": "(주)아이엠컬처",
+   "host": "(주)아이엠컬처",
+   "supervisor": "",
    "license": true,
    "creative": false,
    "links": [
@@ -2835,6 +3138,10 @@
    "runtime": "1시간 30분",
    "age": "만 13세 이상",
    "producer": "(주)뉴프로덕션",
+   "company": "(주)뉴프로덕션, (주)뉴프로덕션",
+   "planner": "(주)뉴프로덕션",
+   "host": "(주)뉴프로덕션",
+   "supervisor": "",
    "license": false,
    "creative": true,
    "links": [
@@ -2874,6 +3181,10 @@
    "runtime": "1시간 40분",
    "age": "12세 이상",
    "producer": "(주)에이치제이컬쳐(HJ컬쳐)",
+   "company": "(주)에이치제이컬쳐(HJ컬쳐), (주)에이치제이컬쳐(HJ컬쳐)",
+   "planner": "(주)에이치제이컬쳐(HJ컬쳐)",
+   "host": "(주)에이치제이컬쳐(HJ컬쳐)",
+   "supervisor": "(주)에이치제이컬쳐(HJ컬쳐)",
    "license": false,
    "creative": true,
    "links": [
@@ -2925,6 +3236,10 @@
    "runtime": "1시간 30분",
    "age": "12세 이상",
    "producer": "",
+   "company": "리앤리컴퍼니",
+   "planner": "리앤리컴퍼니",
+   "host": "(재)예술경영지원센터",
+   "supervisor": "리앤리컴퍼니",
    "license": false,
    "creative": true,
    "links": [
@@ -2960,6 +3275,10 @@
    "runtime": "1시간 30분",
    "age": "10세 이상",
    "producer": "(주)팀플레이예술기획",
+   "company": "(주)팀플레이예술기획, (주)팀플레이예술기획, 극단 휴먼비",
+   "planner": "(주)팀플레이예술기획, 극단 휴먼비",
+   "host": "(주)팀플레이예술기획",
+   "supervisor": "",
    "license": false,
    "creative": true,
    "links": [
@@ -3015,6 +3334,10 @@
    "runtime": "1시간 50분",
    "age": "만 15세 이상",
    "producer": "경복대학교 공연예술과",
+   "company": "경복대학교 공연예술과",
+   "planner": "",
+   "host": "경기문화재단, 수원문화원 빛누리아트홀",
+   "supervisor": "",
    "license": false,
    "creative": true,
    "links": [
@@ -3050,6 +3373,10 @@
    "runtime": "1시간",
    "age": "만 12세 이상",
    "producer": "창작집단 결",
+   "company": "창작집단 결, 창작집단 결",
+   "planner": "창작집단 결",
+   "host": "",
+   "supervisor": "",
    "license": false,
    "creative": true,
    "links": [
@@ -3089,6 +3416,10 @@
    "runtime": "1시간 20분",
    "age": "만 8세 이상",
    "producer": "",
+   "company": "Studio Bamzo(스튜디오 밤조)",
+   "planner": "Studio Bamzo(스튜디오 밤조)",
+   "host": "",
+   "supervisor": "",
    "license": false,
    "creative": true,
    "links": [
@@ -3126,6 +3457,10 @@
    "runtime": "2시간 35분",
    "age": "만 8세 이상",
    "producer": "(주)CJ ENM",
+   "company": "(주)CJ ENM, (주)하늘이엔티",
+   "planner": "(주)하늘이엔티",
+   "host": "(주)하늘이엔티, 인천문화예술회관",
+   "supervisor": "(주)하늘이엔티",
    "license": false,
    "creative": true,
    "links": [
@@ -3173,6 +3508,10 @@
    "runtime": "1시간 30분",
    "age": "만 15세 이상",
    "producer": "",
+   "company": "(주)문화아이콘",
+   "planner": "(주)문화아이콘",
+   "host": "(주)문화아이콘",
+   "supervisor": "플레이그라운드",
    "license": false,
    "creative": true,
    "links": [
@@ -3190,7 +3529,7 @@
     }
    ],
    "registeredAt": "2026-11-16 13:23:19",
-   "updatedAt": "2026-12-01 10:13:02"
+   "updatedAt": "2026-12-16 10:56:45"
   },
   {
    "id": "PF308575",
@@ -3216,6 +3555,10 @@
    "runtime": "1시간 20분",
    "age": "만 6세 이상",
    "producer": "성곽길역사문화연구소, 클래시아",
+   "company": "성곽길역사문화연구소, 성곽길역사문화연구소, 클래시아, 클래시아",
+   "planner": "성곽길역사문화연구소, 클래시아",
+   "host": "",
+   "supervisor": "",
    "license": false,
    "creative": true,
    "links": [
@@ -3256,6 +3599,10 @@
    "runtime": "1시간 40분",
    "age": "만 7세 이상",
    "producer": "바둑이와세리 주식회사",
+   "company": "(재)용인문화재단, 바둑이와세리 주식회사",
+   "planner": "(재)용인문화재단",
+   "host": "",
+   "supervisor": "",
    "license": false,
    "creative": true,
    "links": [
@@ -3291,6 +3638,10 @@
    "runtime": "2시간 45분",
    "age": "만 13세 이상",
    "producer": "(주)씨에이치수박",
+   "company": "(재)평택시문화재단, (주)씨에이치수박",
+   "planner": "(재)평택시문화재단",
+   "host": "(재)평택시문화재단",
+   "supervisor": "(재)평택시문화재단, (주)씨에이치수박",
    "license": false,
    "creative": true,
    "links": [
@@ -3331,6 +3682,10 @@
    "runtime": "1시간 50분",
    "age": "전체 관람가",
    "producer": "",
+   "company": "서초문화예술회관",
+   "planner": "서초문화예술회관",
+   "host": "서초구청",
+   "supervisor": "서초구청",
    "license": false,
    "creative": false,
    "links": [
@@ -3367,6 +3722,10 @@
    "runtime": "1시간 20분",
    "age": "12세 이상",
    "producer": "",
+   "company": "카라마조프 패러다임",
+   "planner": "카라마조프 패러다임",
+   "host": "카라마조프 패러다임",
+   "supervisor": "",
    "license": false,
    "creative": true,
    "links": [
@@ -3404,6 +3763,10 @@
    "runtime": "1시간 30분",
    "age": "14세 이상",
    "producer": "(주) 글림아티스트",
+   "company": "(주) 글림아티스트, (주) 글림아티스트",
+   "planner": "(주) 글림아티스트",
+   "host": "(주) 글림아티스트",
+   "supervisor": "",
    "license": false,
    "creative": true,
    "links": [
@@ -3451,6 +3814,10 @@
    "runtime": "1시간 40분",
    "age": "14세 이상",
    "producer": "",
+   "company": "",
+   "planner": "",
+   "host": "(주) 섬으로간 나비",
+   "supervisor": "(재)예술경영지원센터",
    "license": false,
    "creative": true,
    "links": [
@@ -3490,6 +3857,10 @@
    "runtime": "2시간 15분",
    "age": "만 7세 이상",
    "producer": "대진대학교 연기예술학과",
+   "company": "대진대학교 연기예술학과",
+   "planner": "",
+   "host": "경기문화재단, 수원문화원 빛누리아트홀",
+   "supervisor": "",
    "license": false,
    "creative": true,
    "links": [
@@ -3525,6 +3896,10 @@
    "runtime": "1시간 20분",
    "age": "전체 관람가",
    "producer": "극단 불휘",
+   "company": "극단 불휘, 극단 불휘",
+   "planner": "극단 불휘",
+   "host": "극단 불휘",
+   "supervisor": "극단 불휘",
    "license": false,
    "creative": true,
    "links": [
@@ -3564,6 +3939,10 @@
    "runtime": "1시간 40분",
    "age": "14세 이상",
    "producer": "(주)웰컴퍼니",
+   "company": "(주)웰컴퍼니, (주)웰컴퍼니",
+   "planner": "(주)웰컴퍼니",
+   "host": "(주)웰컴퍼니",
+   "supervisor": "",
    "license": false,
    "creative": false,
    "links": [
@@ -3602,6 +3981,10 @@
    "runtime": "1시간 50분",
    "age": "만 9세 이상",
    "producer": "",
+   "company": "극단 쏠라이트미션",
+   "planner": "극단 쏠라이트미션",
+   "host": "극단 쏠라이트미션",
+   "supervisor": "",
    "license": false,
    "creative": true,
    "links": [
@@ -3640,6 +4023,10 @@
    "runtime": "1시간 40분",
    "age": "만 12세 이상",
    "producer": "(주) 섬으로간 나비",
+   "company": "(주) 섬으로간 나비, (주) 섬으로간 나비",
+   "planner": "(주) 섬으로간 나비",
+   "host": "(주) 섬으로간 나비",
+   "supervisor": "(주) 섬으로간 나비",
    "license": false,
    "creative": true,
    "links": [
@@ -3689,6 +4076,10 @@
    "runtime": "2시간",
    "age": "만 8세 이상",
    "producer": "극단 와이",
+   "company": "극단 와이",
+   "planner": "",
+   "host": "",
+   "supervisor": "",
    "license": false,
    "creative": true,
    "links": [
@@ -3725,6 +4116,10 @@
    "runtime": "2시간 30분",
    "age": "만 7세 이상",
    "producer": "LW ENTERTAINMENT (구. The Really Useful Group(RUG), 에스앤코(S&CO)",
+   "company": "LW ENTERTAINMENT (구. The Really Useful Group(RUG), 에스앤코(S&CO), 클립서비스",
+   "planner": "클립서비스",
+   "host": "오페라의유령문화산업전문회사, 클립서비스",
+   "supervisor": "",
    "license": true,
    "creative": false,
    "links": [
@@ -3776,6 +4171,10 @@
    "runtime": "1시간 40분",
    "age": "15세 이상",
    "producer": "네버엔딩플레이(N.E.P Contents)",
+   "company": "네버엔딩플레이(N.E.P Contents), 네버엔딩플레이(N.E.P Contents)",
+   "planner": "네버엔딩플레이(N.E.P Contents)",
+   "host": "네버엔딩플레이(N.E.P Contents)",
+   "supervisor": "",
    "license": false,
    "creative": true,
    "links": [
@@ -3815,6 +4214,10 @@
    "runtime": "1시간 50분",
    "age": "만 13세 이상",
    "producer": "(주)뷰티풀웨이, 엠에이뮤지컬컴퍼니",
+   "company": "(주)뷰티풀웨이, (주)뷰티풀웨이, 엠에이뮤지컬컴퍼니",
+   "planner": "(주)뷰티풀웨이",
+   "host": "",
+   "supervisor": "",
    "license": false,
    "creative": true,
    "links": [
@@ -3860,6 +4263,10 @@
    "runtime": "1시간 40분",
    "age": "8세 이상",
    "producer": "",
+   "company": "라이브러리컴퍼니",
+   "planner": "라이브러리컴퍼니",
+   "host": "(재)예술경영지원센터",
+   "supervisor": "라이브러리컴퍼니",
    "license": false,
    "creative": true,
    "links": [
@@ -3895,6 +4302,10 @@
    "runtime": "1시간 20분",
    "age": "만 7세 이상",
    "producer": "",
+   "company": "무지크브로이",
+   "planner": "무지크브로이",
+   "host": "무지크브로이",
+   "supervisor": "무지크브로이",
    "license": false,
    "creative": false,
    "links": [
@@ -3932,6 +4343,10 @@
    "runtime": "1시간 20분",
    "age": "7세 이상",
    "producer": "",
+   "company": "",
+   "planner": "",
+   "host": "(사)라하프 (극단 라하프)",
+   "supervisor": "(사)라하프 (극단 라하프)",
    "license": false,
    "creative": true,
    "links": [
@@ -3969,6 +4384,10 @@
    "runtime": "1시간 40분",
    "age": "10세 이상",
    "producer": "달밤엔컴퍼니(달밤N컴퍼니)",
+   "company": "달밤엔컴퍼니(달밤N컴퍼니), 달밤엔컴퍼니(달밤N컴퍼니)",
+   "planner": "달밤엔컴퍼니(달밤N컴퍼니)",
+   "host": "달밤엔씨어터",
+   "supervisor": "달밤엔컴퍼니(달밤N컴퍼니)",
    "license": false,
    "creative": true,
    "links": [
@@ -4008,6 +4427,10 @@
    "runtime": "2시간 45분",
    "age": "만 14세 이상",
    "producer": "(주)씨에이치수박",
+   "company": "(주)라이브컬쳐, (주)씨에이치수박",
+   "planner": "(주)라이브컬쳐",
+   "host": "(재)경기아트센터, (주)라이브컬쳐",
+   "supervisor": "(재)경기아트센터, (주)하늘이엔티",
    "license": false,
    "creative": true,
    "links": [
@@ -4051,6 +4474,10 @@
    "runtime": "1시간 50분",
    "age": "만 7세 이상",
    "producer": "",
+   "company": "(재)하남문화재단",
+   "planner": "(재)하남문화재단",
+   "host": "(재)하남문화재단",
+   "supervisor": "(재)하남문화재단",
    "license": false,
    "creative": false,
    "links": [
@@ -4086,6 +4513,10 @@
    "runtime": "2시간 30분",
    "age": "전체 관람가",
    "producer": "드리미스쿨",
+   "company": "드리미스쿨",
+   "planner": "",
+   "host": "",
+   "supervisor": "",
    "license": false,
    "creative": true,
    "links": [
@@ -4121,6 +4552,10 @@
    "runtime": "1시간 30분",
    "age": "7세 이상",
    "producer": "",
+   "company": "(재) 안양문화예술재단(안양아트센터)",
+   "planner": "(재) 안양문화예술재단(안양아트센터)",
+   "host": "(재) 안양문화예술재단(안양아트센터)",
+   "supervisor": "이유엔터테인먼트",
    "license": false,
    "creative": false,
    "links": [
@@ -4156,6 +4591,10 @@
    "runtime": "2시간",
    "age": "12세 이상",
    "producer": "네버엔딩플레이(N.E.P Contents)",
+   "company": "네버엔딩플레이(N.E.P Contents), 네버엔딩플레이(N.E.P Contents)",
+   "planner": "네버엔딩플레이(N.E.P Contents)",
+   "host": "(재)예술경영지원센터",
+   "supervisor": "네버엔딩플레이(N.E.P Contents)",
    "license": false,
    "creative": true,
    "links": [
@@ -4191,6 +4630,10 @@
    "runtime": "1시간 20분",
    "age": "만 12세 이상",
    "producer": "",
+   "company": "아트앤힐",
+   "planner": "아트앤힐",
+   "host": "극단 창연씨어터, 아트앤힐",
+   "supervisor": "아트앤힐",
    "license": false,
    "creative": true,
    "links": [
@@ -4226,6 +4669,10 @@
    "runtime": "1시간 10분",
    "age": "12개월 이상",
    "producer": "",
+   "company": "(사)라하프 (극단 라하프)",
+   "planner": "(사)라하프 (극단 라하프)",
+   "host": "(사)라하프 (극단 라하프)",
+   "supervisor": "(사)라하프 (극단 라하프)",
    "license": false,
    "creative": true,
    "links": [
@@ -4266,6 +4713,10 @@
    "runtime": "1시간 40분",
    "age": "8세 이상",
    "producer": "",
+   "company": "",
+   "planner": "",
+   "host": "(재)예술경영지원센터",
+   "supervisor": "(주)플래너코리아",
    "license": false,
    "creative": true,
    "links": [
@@ -4301,6 +4752,10 @@
    "runtime": "2시간",
    "age": "만 13세 이상",
    "producer": "",
+   "company": "컬처마인",
+   "planner": "컬처마인",
+   "host": "(재)예술경영지원센터",
+   "supervisor": "컬처마인",
    "license": false,
    "creative": true,
    "links": [
@@ -4337,6 +4792,10 @@
    "runtime": "2시간 35분",
    "age": "만 8세 이상",
    "producer": "(주)CJ ENM",
+   "company": "(주)CJ ENM, (주)하늘이엔티",
+   "planner": "(주)하늘이엔티",
+   "host": "(재)경기아트센터, (주)하늘이엔티",
+   "supervisor": "(주)하늘이엔티",
    "license": false,
    "creative": true,
    "links": [
@@ -4383,6 +4842,10 @@
    "runtime": "1시간 20분",
    "age": "만 7세 이상",
    "producer": "우행시 극단",
+   "company": "우행시 극단, 우행시 극단",
+   "planner": "우행시 극단",
+   "host": "우행시 극단",
+   "supervisor": "우행시 극단",
    "license": false,
    "creative": true,
    "links": [
@@ -4420,6 +4883,10 @@
    "runtime": "2시간 20분",
    "age": "7세 이상",
    "producer": "",
+   "company": "(주)블루아츠컴퍼니(BLUE ARTS COMPANY), TMM(True Music True Mind)",
+   "planner": "(주)블루아츠컴퍼니(BLUE ARTS COMPANY), TMM(True Music True Mind)",
+   "host": "(주)블루아츠컴퍼니(BLUE ARTS COMPANY), TMM(True Music True Mind)",
+   "supervisor": "TMM(True Music True Mind)",
    "license": false,
    "creative": true,
    "links": [
@@ -4476,6 +4943,10 @@
    "runtime": "2시간 50분",
    "age": "8세 이상",
    "producer": "(주)EMK뮤지컬컴퍼니",
+   "company": "(주)EMK뮤지컬컴퍼니, (주)EMK뮤지컬컴퍼니, (주)카카오엔터테인먼트 (구. 카카오엠)",
+   "planner": "(주)EMK뮤지컬컴퍼니, (주)카카오엔터테인먼트 (구. 카카오엠)",
+   "host": "(주)EMK뮤지컬컴퍼니, (주)카카오엔터테인먼트 (구. 카카오엠)",
+   "supervisor": "",
    "license": true,
    "creative": false,
    "links": [
@@ -4520,12 +4991,20 @@
    "runtime": "2시간 40분",
    "age": "8세 이상",
    "producer": "라이브(주), 롯데컬처웍스",
+   "company": "라이브(주), 라이브(주), 롯데컬처웍스, 롯데컬처웍스",
+   "planner": "라이브(주), 롯데컬처웍스",
+   "host": "(재)예술경영지원센터",
+   "supervisor": "라이브(주), 롯데컬처웍스",
    "license": false,
    "creative": true,
    "links": [
     {
      "name": "NHN티켓링크",
      "url": "http://www.ticketlink.co.kr/product/67171"
+    },
+    {
+     "name": "네이버N예약",
+     "url": "https://booking.naver.com/booking/12/bizes/1804763"
     },
     {
      "name": "놀유니버스",
@@ -4541,7 +5020,7 @@
     }
    ],
    "registeredAt": "2026-12-11 10:55:56",
-   "updatedAt": "2026-12-11 15:00:03.039646"
+   "updatedAt": "2026-12-16 13:59:13"
   },
   {
    "id": "PF306119",
@@ -4566,8 +5045,12 @@
    "prices": "VIP석 220,000원, R석 180,000원, S석 140,000원, A석 100,000원, B석 70,000원",
    "times": "화요일 ~ 목요일(19:30), 금요일(14:30,19:30), 토요일 ~ 일요일(14:00,19:00), HOL(14:00,15:00,19:00)",
    "runtime": "2시간 50분",
-   "age": "만 13세 이상",
+   "age": "14세 이상",
    "producer": "에스앤코(S&CO)",
+   "company": "에스앤코(S&CO)",
+   "planner": "",
+   "host": "클립서비스, 해밀턴문화산업전문회사",
+   "supervisor": "",
    "license": false,
    "creative": false,
    "links": [
@@ -4593,7 +5076,94 @@
     }
    ],
    "registeredAt": "2026-11-11 14:47:17",
-   "updatedAt": "2026-11-12 11:22:42"
+   "updatedAt": "2026-12-16 11:33:07"
+  },
+  {
+   "id": "PF309028",
+   "title": "황홀한 그림자 [대학로]",
+   "from": "2027-01-21",
+   "to": "2027-04-04",
+   "openrun": false,
+   "venue": "SH아트홀 (SH아트홀)",
+   "venueId": "FC001384",
+   "hallId": "FC001384-01",
+   "seats": 260,
+   "large": false,
+   "child": "N",
+   "cast": "홍성원, 박주혁, 정지우, 문경초, 임준혁, 이동수, 신주협 등",
+   "images": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF309028_202612161041399580.jpg"
+   ],
+   "area": "서울특별시",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309028_261216_104139.gif",
+   "state": "공연예정",
+   "prices": "R석 66,000원, S석 50,000원",
+   "times": "화요일(20:00), 수요일(16:00,20:00), 목요일 ~ 금요일(20:00), 토요일 ~ 일요일(14:00,18:00), HOL(14:00,18:00)",
+   "runtime": "1시간 40분",
+   "age": "만 13세 이상",
+   "producer": "",
+   "company": "(주)창작하는 공간",
+   "planner": "(주)창작하는 공간",
+   "host": "한국문화예술위원회",
+   "supervisor": "(주)창작하는 공간",
+   "license": false,
+   "creative": true,
+   "links": [
+    {
+     "name": "NHN티켓링크",
+     "url": "http://www.ticketlink.co.kr/product/67669"
+    },
+    {
+     "name": "네이버N예약",
+     "url": "https://booking.naver.com/booking/12/bizes/1804846"
+    },
+    {
+     "name": "놀유니버스",
+     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017658"
+    }
+   ],
+   "registeredAt": "2026-12-16 10:41:40",
+   "updatedAt": "2026-12-16 15:00:03.049872"
+  },
+  {
+   "id": "PF309040",
+   "title": "캣츠 내한공연 (Musical CATS) [평택]",
+   "from": "2027-01-22",
+   "to": "2027-01-24",
+   "openrun": false,
+   "venue": "평택아트센터 (대공연장)",
+   "venueId": "FC004655",
+   "hallId": "FC004655-01",
+   "seats": 1318,
+   "large": true,
+   "child": "N",
+   "cast": "오스틴 치코지, 브리트니 반 로거렌버그, 캐시엘 이톡-위닉, 찰리 팔로우스, 셰-잔 잡, 신디-앤 에이브러햄스, 클리토 반 로이 등",
+   "images": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF309040_202612161114398441.jpg",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF309040_202612161114398360.jpg"
+   ],
+   "area": "경기도",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309040_261216_111439.jpg",
+   "state": "공연예정",
+   "prices": "젤리클석  180,000원, VIP석 180,000원, R석 150,000원, S석 120,000원, A석 80,000원",
+   "times": "금요일(19:30), 토요일 ~ 일요일(14:00,19:00)",
+   "runtime": "2시간 40분",
+   "age": "8세 이상",
+   "producer": "그리핀 윌리엄스 엔터테인먼트(Griffin Williams Entertainment)(구.GWB Entertainment), 에스앤코(S&CO)",
+   "company": "(재) 평택시문화재단(평택아트센터), 그리핀 윌리엄스 엔터테인먼트(Griffin Williams Entertainment)(구.GWB Entertainment), 에스앤코(S&CO)",
+   "planner": "(재) 평택시문화재단(평택아트센터)",
+   "host": "(유)캣츠문화산업전문회사, (재)평택시문화재단",
+   "supervisor": "(재)평택시문화재단",
+   "license": false,
+   "creative": false,
+   "links": [
+    {
+     "name": "예스24",
+     "url": "https://ticket.yes24.com/Perf/61502"
+    }
+   ],
+   "registeredAt": "2026-12-16 11:14:40",
+   "updatedAt": "2026-12-16 15:00:03.049872"
   },
   {
    "id": "PF309019",
@@ -4619,16 +5189,24 @@
    "runtime": "2시간 30분",
    "age": "8세 이상",
    "producer": "(재)서울예술단",
+   "company": "(재)서울예술단, (재)서울예술단",
+   "planner": "(재)서울예술단",
+   "host": "(재)서울예술단",
+   "supervisor": "",
    "license": false,
    "creative": true,
    "links": [
+    {
+     "name": "국립극장",
+     "url": "https://www.ntok.go.kr/ntok/pm/prfmng/performanceDetail.do?mi=21008&perfId=267255"
+    },
     {
      "name": "놀유니버스",
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017564"
     }
    ],
    "registeredAt": "2026-12-15 15:38:57",
-   "updatedAt": "2026-12-15 18:00:03.013742"
+   "updatedAt": "2026-12-16 14:14:17"
   },
   {
    "id": "PF308829",
@@ -4654,6 +5232,10 @@
    "runtime": "2시간 50분",
    "age": "14세 이상",
    "producer": "(주)오디컴퍼니(ODCOMPANY)",
+   "company": "(주)오디컴퍼니(ODCOMPANY), (주)오디컴퍼니(ODCOMPANY)",
+   "planner": "(주)오디컴퍼니(ODCOMPANY)",
+   "host": "",
+   "supervisor": "",
    "license": false,
    "creative": true,
    "links": [
@@ -4700,7 +5282,11 @@
    "times": "금요일(19:30), 토요일 ~ 일요일(14:00,19:00)",
    "runtime": "2시간 40분",
    "age": "만 8세 이상",
-   "producer": "에스앤코(S&CO)",
+   "producer": "그리핀 윌리엄스 엔터테인먼트(Griffin Williams Entertainment)(구.GWB Entertainment), 에스앤코(S&CO)",
+   "company": "(주)타입커뮤니케이션, 그리핀 윌리엄스 엔터테인먼트(Griffin Williams Entertainment)(구.GWB Entertainment), 에스앤코(S&CO)",
+   "planner": "(주)타입커뮤니케이션",
+   "host": "(유)캣츠문화산업전문회사, (주)타입커뮤니케이션",
+   "supervisor": "(주)타입커뮤니케이션",
    "license": false,
    "creative": false,
    "links": [
@@ -4710,7 +5296,7 @@
     }
    ],
    "registeredAt": "2026-12-04 17:01:37",
-   "updatedAt": "2026-12-04 18:00:03.101104"
+   "updatedAt": "2026-12-16 11:12:02"
   },
   {
    "id": "PF308642",
@@ -4736,6 +5322,10 @@
    "runtime": "1시간 50분",
    "age": "8세 이상",
    "producer": "(주)블루스테이지",
+   "company": "(주)블루스테이지, (주)블루스테이지",
+   "planner": "(주)블루스테이지",
+   "host": "(주)블루스테이지",
+   "supervisor": "",
    "license": false,
    "creative": true,
    "links": [

@@ -589,6 +589,19 @@
       ]
     },
     {
+      "mt20id": "PF309040",
+      "title": "캣츠 내한공연 (Musical CATS) [평택]",
+      "checkedAt": "2026-12-16",
+      "status": "blocked",
+      "label": "접근 제한",
+      "sourceIssues": [
+        {
+          "url": "https://ticket.yes24.com/Perf/61502",
+          "status": "blocked"
+        }
+      ]
+    },
+    {
       "mt20id": "PF309019",
       "title": "신과 함께: 저승편 [서울]",
       "checkedAt": "2026-12-16",

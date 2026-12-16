@@ -68,13 +68,6 @@
           "contentType": "image/jpeg"
         },
         {
-          "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/11/2026112713250855.jpg",
-          "pageUrl": "https://tickets.interpark.com/goods/26007416",
-          "sha256": "a8d5281e596dbd75059a41be1d075a8c5bb8ad992e17224385eacaa64e7fac58",
-          "changed": false,
-          "contentType": "image/jpeg"
-        },
-        {
           "url": "http://ticketimage.interpark.com/PlayDictionary/DATA/PlayDic/PlayDicUpload/040004/07/01/0400040701_3738_013105.729.gif",
           "pageUrl": "https://tickets.interpark.com/goods/26007416",
           "sha256": "47e916912b8e069a1e3fafd865ca8e2e2fab93d1d3892eb3f15a71688e902ea4",
@@ -131,6 +124,13 @@
           "contentType": "image/gif"
         },
         {
+          "url": "http://ticketimage.interpark.com/PlayDictionary/DATA/PlayDic/PlayDicUpload/040004/20/02/0400042002_45995_02857.gif",
+          "pageUrl": "https://tickets.interpark.com/goods/26007416",
+          "sha256": "fcc95df9db23caffc3814f337cb9722403504694511b42b38075d40013a41cff",
+          "changed": true,
+          "contentType": "image/gif"
+        },
+        {
           "url": "https://commonfile.clipservice.co.kr/Storage/Management/Editor/2026/10/26/20261026090427f57eeb96f270409b8cc449f26340c5c1.jpg",
           "pageUrl": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79228",
           "sha256": "84a7ca9f696eba59e000d6e5405e9eae915f860b34ddd2c6bad6ba28c162e066",
@@ -159,10 +159,10 @@
           "contentType": "image/jpeg"
         },
         {
-          "url": "https://commonfile.clipservice.co.kr/Storage/Management/Editor/2026/11/30/20261130084740b58580afe4fb4f6cb9c05ba0ee4db54f.jpg",
+          "url": "https://commonfile.clipservice.co.kr/Storage/Management/Editor/2026/12/16/20261216100459524cb08907544114ab85aa897e445291.jpg",
           "pageUrl": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79228",
-          "sha256": "7c9c4f2e6c7320ec157a64b9006fc5a74ce625a3aecefdcf3e75ca53c33135ed",
-          "changed": false,
+          "sha256": "dbe4795a5a842b1bc2134206e6cc9cf46d88ffddd2557533df8b3a6993e6ab24",
+          "changed": true,
           "contentType": "image/jpeg"
         }
       ],
@@ -817,7 +817,7 @@
           "url": "http://ticketimage.interpark.com/260130982026/12/15/0b9bbacc.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26013098",
           "sha256": "1c3bc954ab3eb73e10734f253958f1ab8e935eae430cb8b0b810da50ae3f8f22",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
@@ -1183,7 +1183,7 @@
           "url": "http://ticketimage.interpark.com/PlayDictionary/DATA/PlayDic/PlayDicUpload/040004/08/04/0400040804_8133_021.gif",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014015",
           "sha256": "ab5cbf66a2351cedcd8a6f9a85dcd84b2a6f88ff57d1bef77caee8427129972b",
-          "changed": true,
+          "changed": false,
           "contentType": "image/gif"
         }
       ],
@@ -1713,10 +1713,10 @@
           "contentType": "image/gif"
         },
         {
-          "url": "http://ticketimage.interpark.com/Play/image/etc/26/22006637-11.jpg",
+          "url": "http://ticketimage.interpark.com/Play/image/etc/26/22006637-12.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=22006637",
-          "sha256": "b5dab629103f6c186ea7f8317f09d26f035865d635efc2ac12541b2422225727",
-          "changed": false,
+          "sha256": "07c4442133d2c3ad887a862a9b89d85ed1acdb5626e96afdbfe8175b605a3ae8",
+          "changed": true,
           "contentType": "image/jpeg"
         },
         {
@@ -3362,23 +3362,23 @@
     },
     "PF301746": {
       "title": "마하고니 [대학로]",
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2026-12-16",
       "pages": [
         {
           "url": "https://ticket.yes24.com/Perf/60316",
           "status": "blocked"
         },
         {
-          "url": "https://www.ticketlink.co.kr/help/notice/66652",
+          "url": "https://www.ticketlink.co.kr/help/notice/66808",
           "status": "images_found"
         }
       ],
       "images": [
         {
-          "url": "https://image.toast.com/aaaaab/ticketlink/TKL_1/26_mg_open_1105.jpg",
-          "pageUrl": "https://www.ticketlink.co.kr/help/notice/66652",
-          "sha256": "949cc7b3a2431b114c27f56d92c92f8fbac1c1d2bf3b2110ac96c8eef949b21a",
-          "changed": false,
+          "url": "https://image.toast.com/aaaaab/ticketlink/TKL_8/m_pst1216.jpg",
+          "pageUrl": "https://www.ticketlink.co.kr/help/notice/66808",
+          "sha256": "4a627ae67d36a1eb3024ddede47bf43eebce27764dcff06556ab9ea1dd3b9c68",
+          "changed": true,
           "contentType": "image/jpeg"
         }
       ],
@@ -4858,34 +4858,41 @@
           "url": "https://tkfile.yes24.com/img/ajax/loader.gif",
           "pageUrl": "https://ticket.yes24.com/Notice",
           "sha256": "a8a65bafc3aa795e8c9c75c8d88abfbebf4c0a8c9d05fdbb4854bef3ac93a328",
-          "changed": true,
+          "changed": false,
           "contentType": "image/gif"
         },
         {
           "url": "https://tkfile.yes24.com/upload2/PerfBlog/202611/20261104/20261104-60967.jpg/dims/quality/70/",
           "pageUrl": "https://ticket.yes24.com/Notice",
           "sha256": "07aedb00fc6e3aed3731ae8c8df979c442edeef57d200806c340c75c75e915a7",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "https://tkfile.yes24.com/upload2/PerfBlog/202612/20261211/20261211-61560.jpg/dims/quality/70/",
           "pageUrl": "https://ticket.yes24.com/Notice",
           "sha256": "9be27ba35e5c1a85c73ab03d4821c4700b47b4aca595e53ebaddc6c8cd78be52",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "https://tkfile.yes24.com/upload2/PerfBlog/202612/20261214/20261214-61592.jpg/dims/quality/70/",
           "pageUrl": "https://ticket.yes24.com/Notice",
           "sha256": "709e89e7c436e03cbb5781d2f41a30a0de7547c4e713c22b3954551eb2cb52dd",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "https://tkfile.yes24.com/upload2/PerfBlog/202612/20261209/20261209-61530.jpg/dims/quality/70/",
           "pageUrl": "https://ticket.yes24.com/Notice",
           "sha256": "dd3001c97f81c8cf45560394989d09ca5d5febffb1657cd95a238d721b427ea9",
+          "changed": false,
+          "contentType": "image/jpeg"
+        },
+        {
+          "url": "https://tkfile.yes24.com/upload2/PerfBlog/202612/20261214/20261214-61587.jpg/dims/quality/70/",
+          "pageUrl": "https://ticket.yes24.com/Notice",
+          "sha256": "2806018a18446e77ffabe840e9e57527dc796e4b30efe78b1cffefd36aaceb68",
           "changed": true,
           "contentType": "image/jpeg"
         },
@@ -4893,6 +4900,27 @@
           "url": "https://tkfile.yes24.com/upload2/PerfBlog/202610/20261002/20261002-60484_2.jpg/dims/quality/70/",
           "pageUrl": "https://ticket.yes24.com/Notice",
           "sha256": "236f7f4a3d1fa88a2d489293124db49bd663849015745901002a666916a66b5c",
+          "changed": false,
+          "contentType": "image/jpeg"
+        },
+        {
+          "url": "https://tkfile.yes24.com/upload2/PerfBlog/202612/20261216/20261216-61620_1.jpg/dims/quality/70/",
+          "pageUrl": "https://ticket.yes24.com/Notice",
+          "sha256": "e9bf300dd5676264dbd81179a92cd7dabaf1996059c75ee8dd0b0221068538ec",
+          "changed": true,
+          "contentType": "image/jpeg"
+        },
+        {
+          "url": "https://tkfile.yes24.com/upload2/PerfBlog/202611/20261102/20261102-60940.jpg/dims/quality/70/",
+          "pageUrl": "https://ticket.yes24.com/Notice",
+          "sha256": "1eb2c52ab90322ada547cf70d678c9d0fd8b08f2586ab47433e7162d831dc129",
+          "changed": true,
+          "contentType": "image/jpeg"
+        },
+        {
+          "url": "https://tkfile.yes24.com/upload2/BoardNotice/202612/20261215/20261215-41742bea-46a5-4f85-a4b5-26192d0fb561.jpg/dims/quality/70/",
+          "pageUrl": "https://ticket.yes24.com/Notice",
+          "sha256": "47eb38845f672d12b0d5910b35ee69534997015983ea9941cb9f69eef5a418e5",
           "changed": true,
           "contentType": "image/jpeg"
         },
@@ -4900,22 +4928,15 @@
           "url": "https://tkfile.yes24.com/Upload2/Display/202610/20261028/right_bn_SNS.jpg/dims/quality/70/",
           "pageUrl": "https://ticket.yes24.com/Notice",
           "sha256": "8f3739e2dca01fd94cc7bf719804bbb406e62a5087c37c76d242d86d146a9cb1",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "https://tkfile.yes24.com/Upload2/Display/202001/20200108/right_bn2.png/dims/quality/70/",
           "pageUrl": "https://ticket.yes24.com/Notice",
           "sha256": "f55eebf3c0b76498fc35b3265f8ecc5f6b3481f843a3b67f431e6938098d9701",
-          "changed": true,
+          "changed": false,
           "contentType": "image/png"
-        },
-        {
-          "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/1056776890/?value=0&label=xS_KCLbd8gMQusX09wM&guid=ON&script=0",
-          "pageUrl": "https://ticket.yes24.com/Notice",
-          "sha256": "ef1955ae757c8b966c83248350331bd3a30f658ced11f387f8ebf05ab3368629",
-          "changed": true,
-          "contentType": "image/gif"
         }
       ],
       "status": "images_need_extraction"
@@ -5040,6 +5061,13 @@
           "contentType": "image/jpeg"
         },
         {
+          "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/12/2026121613500278.jpg",
+          "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015424",
+          "sha256": "4cd6db87f19404da8b2071f3ac21c44031de56a20092261158dfe7541c9a5d2a",
+          "changed": true,
+          "contentType": "image/jpeg"
+        },
+        {
           "url": "http://ticketimage.interpark.com/PlayDictionary/DATA/PlayDic/PlayDicUpload/040004/11/12/0400041112_27537_02540.gif",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015424",
           "sha256": "0a84aa4c45b862fe0e8961779a6236e4f89bcef6609aadcf34ba76f27248ace3",
@@ -5089,24 +5117,17 @@
           "contentType": "image/gif"
         },
         {
-          "url": "http://ticketimage.interpark.com/PlayDictionary/DATA/PlayDic/PlayDicUpload/040004/26/04/0400042604_57143_02.gif",
-          "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015424",
-          "sha256": "c0c89ade37a4f077e43c74cd8f25d91553ac61e2c6148fb8928d0d79bc56a368",
-          "changed": false,
-          "contentType": "image/gif"
-        },
-        {
           "url": "https://commonfile.clipservice.co.kr/Storage/Management/Editor/2026/12/11/20261211105521730818193c664a238c268240955bb1e8.jpg",
           "pageUrl": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79623",
           "sha256": "f35bdcddeb4ef08b74d370b3f17f70049d6b6e83d6fbc1070eb0aa818454d038",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "https://commonfile.clipservice.co.kr/Storage/Management/Editor/2026/12/11/202612110204369ed2216510fa4c8c97bdbfe6cf4837b6.jpg",
           "pageUrl": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79623",
           "sha256": "01a21253c3b506b92687c79fa2cb440f01bb956a010cf195be1e192279b0aefc",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         }
       ],
@@ -5197,10 +5218,10 @@
           "contentType": "image/gif"
         },
         {
-          "url": "http://ticketimage.interpark.com/PlayDictionary/DATA/PlayDic/PlayDicUpload/040004/08/02/0400040802_7103_02.gif",
+          "url": "http://ticketimage.interpark.com/PlayDictionary/DATA/PlayDic/PlayDicUpload/040004/08/02/0400040802_7103_02.809.gif",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015443",
-          "sha256": "64ac5e12b66e89547fcc1872ac4dca4c820648e1428c006533d05bf9c9ac231a",
-          "changed": false,
+          "sha256": "cf2e48f856d4f0d10a4924ae41d67f39206fb483dc649d260e1a3137e0d9d4b3",
+          "changed": true,
           "contentType": "image/gif"
         },
         {
@@ -5211,10 +5232,24 @@
           "contentType": "image/gif"
         },
         {
-          "url": "http://ticketimage.interpark.com/Play/image/etc/26/26015443-04.jpg",
+          "url": "http://ticketimage.interpark.com/Play/image/etc/26/26015443-05.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015443",
-          "sha256": "0c2b1150341831986bcb47e3672755637ae9735ce4efda53be238a167c77ad3a",
-          "changed": false,
+          "sha256": "2265c81ce32528dc343b3b5ac620529526aed27f38a6ac51c2d82fda3cbcfb7b",
+          "changed": true,
+          "contentType": "image/jpeg"
+        },
+        {
+          "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/12/2026121413094546.jpg",
+          "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015443",
+          "sha256": "687b1c27d24f71a35bfae33461016f6d63f40fd1af5c9ba6540024482ab6c941",
+          "changed": true,
+          "contentType": "image/jpeg"
+        },
+        {
+          "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/12/2026121413095641.jpg",
+          "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015443",
+          "sha256": "4fc125b9bc4e3d772a4f571f21bba7d7abbb641aa16205648a86c5ac407cfd34",
+          "changed": true,
           "contentType": "image/jpeg"
         }
       ],
@@ -6231,7 +6266,7 @@
           "url": "http://ticketimage.interpark.com/Play/image/etc/26/26017078-05.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017078",
           "sha256": "0023a5997cd41e8420a9bd0edc3b058955effd4a45b9996a214be3988ce5eb74",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         }
       ],
@@ -6370,14 +6405,14 @@
           "url": "https://ticketimage.interpark.com/Play/image/large/26/26017654_p.gif",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017654",
           "sha256": "ea7ac4029ee8fd5c608ff7630054c446890deabe4c10e7be103713cfba0c1107",
-          "changed": true,
+          "changed": false,
           "contentType": "image/gif"
         },
         {
           "url": "http://ticketimage.interpark.com/Play/image/etc/26/26017654-01.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017654",
           "sha256": "4da8b5011a13d77b940d4c817d9b19f0f0ca1d1ffe79a4451918757b84b61658",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         }
       ],
@@ -6397,39 +6432,51 @@
           "url": "https://ticketimage.interpark.com/Play/image/large/26/26017564_p.gif",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017564",
           "sha256": "f3fa28f5045696abed50db8384cc8784bcd1701348f4ab1f1aad586905b2e979",
-          "changed": true,
+          "changed": false,
           "contentType": "image/gif"
         },
         {
           "url": "http://ticketimage.interpark.com/260175642026/12/14/08f40c59.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017564",
           "sha256": "6f657688ec5dee63027ba48c7cd87a02b0bf2e438ce14da0cf65b7b5715a37a3",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "http://ticketimage.interpark.com/Play/image/etc/26/26017564-01.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017564",
           "sha256": "1f324ec628f8120a4d958375b095c6435ab9043a7183669917cda67e752790fa",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "http://ticketimage.interpark.com/Play/image/etc/26/26017564-02.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017564",
           "sha256": "8600b0aa018a1ea40ccc879ab8e9f1bb5fea7fe6900ca5cc243f4bcbce6869dc",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "http://ticketimage.interpark.com/260175642026/12/14/480b301e.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017564",
           "sha256": "47b2a61d22532bb14b2765c0e66e52397b2cf190ca8aa20cb4cdcac426f11e05",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         }
       ],
       "status": "images_need_extraction"
+    },
+    "PF309040": {
+      "title": "캣츠 내한공연 (Musical CATS) [평택]",
+      "checkedAt": "2026-12-16",
+      "pages": [
+        {
+          "url": "https://ticket.yes24.com/Perf/61502",
+          "status": "blocked"
+        }
+      ],
+      "images": [],
+      "status": "blocked"
     }
   }
 }
