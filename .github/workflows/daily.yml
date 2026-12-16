@@ -1,7 +1,7 @@
 name: daily-data
 on:
   schedule:
-    - cron: '0 21 * * *' # 매일 06:00 KST
+    - cron: '17 21 * * *' # 매일 06:17 KST. 정각은 GitHub 예약이 밀리기 쉬워 17분에 둔다.
   workflow_dispatch:
 
 permissions:

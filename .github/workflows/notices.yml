@@ -1,7 +1,7 @@
 name: casting-notices
 on:
   schedule:
-    - cron: '0 1,4,7,10,13 * * *' # 10·13·16·19·22시 KST. 최신 10개만 보이므로 하루 여러 번 확인한다.
+    - cron: '17 1,4,7,10,13 * * *' # 10·13·16·19·22시 17분 KST(정각은 밀리기 쉬움). 최신 10개만 보이므로 하루 여러 번 확인한다.
   workflow_dispatch:
 
 permissions:
