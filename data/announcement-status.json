@@ -1,18 +1,6 @@
 {
- "checkedAt": "2026-12-16T09:08:57.582Z",
+ "checkedAt": "2026-12-16T19:56:28.827Z",
  "sources": [
-  {
-   "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18972",
-   "status": "verified"
-  },
-  {
-   "url": "https://www.ticketlink.co.kr/help/notice/66759",
-   "status": "verified"
-  },
-  {
-   "url": "https://www.ticketlink.co.kr/help/notice/66738",
-   "status": "verified"
-  },
   {
    "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18983",
    "status": "verified"
@@ -77,19 +65,19 @@
    "source": "네이버 블로그",
    "query": "뮤지컬 티켓 오픈",
    "status": "checked",
-   "matches": 12
+   "matches": 10
   },
   {
    "source": "네이버 블로그",
    "query": "뮤지컬 캐스팅 스케줄",
    "status": "checked",
-   "matches": 14
+   "matches": 15
   },
   {
    "source": "네이버 웹문서",
    "query": "뮤지컬 티켓 오픈",
    "status": "checked",
-   "matches": 7
+   "matches": 6
   },
   {
    "source": "네이버 웹문서",
@@ -111,7 +99,7 @@
   },
   {
    "url": "https://ticket.yes24.com/Notice",
-   "status": "verified"
+   "status": "review_needed"
   },
   {
    "url": "https://www.ticketlink.co.kr/help/notice/55839",
@@ -122,15 +110,7 @@
    "status": "verified"
   },
   {
-   "url": "https://www.ticketlink.co.kr/help/notice/65741",
-   "status": "verified"
-  },
-  {
    "url": "https://ent.sbs.co.kr/news/article.do?article_id=E10010325981&plink=ORI&cooper=NAVER",
-   "status": "review_needed"
-  },
-  {
-   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3782641",
    "status": "review_needed"
   },
   {
@@ -138,11 +118,15 @@
    "status": "review_needed"
   },
   {
-   "url": "http://www.joynews24.com/view/2037395",
+   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3782641",
    "status": "review_needed"
   },
   {
    "url": "https://www.getnews.co.kr/news/articleView.html?idxno=890719",
+   "status": "review_needed"
+  },
+  {
+   "url": "http://www.joynews24.com/view/2037395",
    "status": "review_needed"
   },
   {
@@ -160,6 +144,22 @@
   {
    "url": "https://www.bntnews.co.kr/article/view/bnt202612150103",
    "status": "fetch_failed"
+  },
+  {
+   "url": "https://www.slist.kr/news/articleView.html?idxno=789833",
+   "status": "review_needed"
+  },
+  {
+   "url": "https://www.sportsseoul.com/news/read/1656458?ref=naver",
+   "status": "review_needed"
+  },
+  {
+   "url": "https://sports.donga.com/life/article/all/20261214/135195260/1",
+   "status": "review_needed"
+  },
+  {
+   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3780878",
+   "status": "review_needed"
   }
  ]
 }
