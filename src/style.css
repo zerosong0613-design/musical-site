@@ -226,6 +226,7 @@ footer p { margin: 2px 0; }
 .casting-gap .link { margin-left: 6px; white-space: nowrap; }
 
 /* 캐스팅 공지: 날짜는 한 번만 쓰고 그날 공지를 아래에 모은다 */
+.note + .notice-days { margin-top: 24px; }
 .notice-day + .notice-day, .more-notices { margin-top: 24px; }
 .day-head { font-size: .93rem; font-weight: 600; margin: 0 0 4px; font-variant-numeric: tabular-nums; }
 .day-head .day { margin-left: 4px; }
