@@ -17,16 +17,14 @@ export function castingGap(show, casting, today) {
 }
 
 const MESSAGES = {
-  none: () => '이 작품은 아직 회차별 캐스팅표를 모으지 못했어요. 네이버 검색의 캐스팅 일정에서 먼저 확인해 보세요.',
-  expired: g => `${md(g.last)}까지 모은 캐스팅표는 모두 지난 회차예요. 이후 회차는 네이버 캐스팅 일정에서 확인해 보세요.`,
-  partial: g => `여기엔 ${md(g.last)}까지의 캐스팅만 있어요. 그 뒤 회차가 공개됐는지는 네이버 캐스팅 일정에서 확인해 보세요.`,
+  none: () => '아직 회차별 캐스팅표를 모으지 못했어요.',
+  expired: g => `${md(g.last)}까지 모은 캐스팅표는 모두 지난 회차예요.`,
+  partial: g => `여기엔 ${md(g.last)}까지의 캐스팅만 있어요.`,
 };
 
 // esc는 호출하는 쪽의 HTML 이스케이프 함수를 받는다.
 export function castingGapHtml(show, gap, esc) {
   if (!gap) return '';
-  return `<div class="casting-gap casting-gap-${gap.kind}" role="note">
-      <p>${esc(MESSAGES[gap.kind](gap))}</p>
-      <a class="btn" href="${esc(naverCastingUrl(show))}" target="_blank" rel="noopener">네이버에서 캐스팅 일정 보기 ↗</a>
-    </div>`;
+  return `<p class="note casting-gap casting-gap-${gap.kind}" role="note">${esc(MESSAGES[gap.kind](gap))}
+      <a class="link" href="${esc(naverCastingUrl(show))}" target="_blank" rel="noopener">네이버에서 캐스팅 일정 보기 ↗</a></p>`;
 }

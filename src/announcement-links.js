@@ -43,3 +43,31 @@ export function castingLink(opening,index) {
  return `/show/${opening.mt20id}${from&&to?'?from='+from+'&to='+to:''}`;
 }
 
+
+// 같은 작품·같은 시각의 오픈은 예매처가 달라도 한 줄로 묶는다. 작품 번호가 없으면 제목의 괄호 속 이름으로 맞춘다.
+const openingName = title => {
+ const t = String(title ?? '').normalize('NFKC');
+ const inside = t.match(/[〈<\[［「『](.+?)[〉>\]］」』]/)?.[1] ?? t.replace(/뮤지컬|티켓\s*오픈|안내|\d+차|마지막/g, '');
+ return inside.replace(/[^\p{L}\p{N}]/gu, '');
+};
+export function groupOpenings(list) {
+ const groups = new Map();
+ for (const o of list) {
+  const key = `${o.mt20id || openingName(o.title)}|${o.at}|${!!o.presale}`;
+  if (!groups.has(key)) groups.set(key, []);
+  groups.get(key).push(o);
+ }
+ return [...groups.values()].map(items => {
+  const first = items[0];
+  const pick = field => items.find(o => o[field])?.[field];
+  return {
+   ...first,
+   mt20id: pick('mt20id') ?? first.mt20id,
+   items,
+   vendors: [...new Set(items.map(o => o.vendor).filter(Boolean))],
+   round: [...new Set(items.map(o => o.round).filter(Boolean))].join('·'),
+   performanceFrom: pick('performanceFrom'), performanceTo: pick('performanceTo'),
+   exclusive: items.length === 1 && !!first.exclusive,
+  };
+ });
+}

@@ -1,6 +1,6 @@
 import { initialActorPicks, sameActor } from './actor-search.js?v=20261104-1';
 // 캐스팅 조합 검색: 배역마다 한 명씩 골라, 모두 함께 서는 회차만 남긴다.
-import { mobileVendorUrl } from './announcement-links.js?v=20261104-1';
+import { mobileVendorUrl } from './announcement-links.js?v=20261216-1';
 const DAYS = ['일', '월', '화', '수', '목', '금', '토'];
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
@@ -47,9 +47,10 @@ export function mountCasting(el, casting, show, range = {}) {
         </div>`).join('')}
       </div>
       <div class="filters">
-        <div class="chips">
+        <div class="chips times">
           ${chip('data-time="day"', '낮 공연', state.time === 'day')}${chip('data-time="night"', '밤 공연', state.time === 'night')}
-          <span class="sep"></span>
+        </div>
+        <div class="chips days" role="group" aria-label="요일">
           ${[1, 2, 3, 4, 5, 6, 0].map(d => chip(`data-day="${d}"`, DAYS[d], state.days.has(d))).join('')}
         </div>
         <label class="check"><input type="checkbox" data-past ${state.includePast ? 'checked' : ''}> 지난 회차 포함</label>
@@ -58,13 +59,13 @@ export function mountCasting(el, casting, show, range = {}) {
       <p class="count"><strong>${list.length}</strong>회차${picked.length ? ` · ${picked.map(esc).join(' + ')}` : ''}
         ${picked.length || state.days.size || state.time ? '<button type="button" class="link" data-reset>조건 지우기</button>' : ''}</p>
       ${list.length ? `<div class="tablewrap"><table class="casttable">
-        <thead><tr><th>일시</th>${casting.roles.map(r => `<th>${esc(r)}</th>`).join('')}</tr></thead>
+        <thead><tr><th>일시</th>${casting.roles.map((r, i) => `<th class="${state.pick[i] ? 'col-on' : ''}">${esc(r)}</th>`).join('')}</tr></thead>
         <tbody>${list.map(s => {
         const [, m, d] = s.date.split('-').map(Number);
         const day = showDay(s);
         return `<tr class="${showTime(s) < now ? 'past' : ''}">
           <td class="when"><b>${m}/${d}</b> <span class="day d${day}">${DAYS[day]}</span><span class="time">${s.time}</span></td>
-          ${s.cast.map((n, i) => `<td data-label="${esc(casting.roles[i])}" class="${state.pick[i] === n ? 'hit' : ''}">${esc(n)}${
+          ${s.cast.map((n, i) => `<td data-label="${esc(casting.roles[i])}" class="${[state.pick[i] && 'col-on', state.pick[i] === n && 'hit'].filter(Boolean).join(' ')}">${esc(n)}${
             firstOf[n] === key(s) ? '<em class="tag first">첫공</em>' : ''}${lastOf[n] === key(s) ? '<em class="tag last">막공</em>' : ''}</td>`).join('')}
         </tr>`;
       }).join('')}</tbody></table></div>` : '<p class="empty">조건에 맞는 회차가 없습니다.</p>'}

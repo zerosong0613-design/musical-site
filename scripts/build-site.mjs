@@ -6,7 +6,8 @@ import { fileURLToPath } from 'node:url';
 import { isEligibleShow } from '../src/show-filter.js';
 import { resolveShows, canonicalId } from '../src/manual-shows.js';
 import { castingGap, castingGapHtml, naverCastingUrl } from '../src/casting-gap.js';
-import { mergeOpenings, castingLink } from '../src/announcement-links.js';
+import { mergeOpenings, castingLink, groupOpenings } from '../src/announcement-links.js';
+import { venueName } from '../src/venue.js';
 import { cleanMarkupText, isProductPage, sourceLinkLabel } from '../src/source-content.js';
 import { eventPerformers } from '../src/event-performers.js';
 
@@ -49,7 +50,8 @@ const openingsAll = mergeOpenings((await read('data/openings.json', [])).map(wit
 const noticesRaw = (await read('data/notices.json', [])).map(withId);
 const events = (await read('data/casting/events.json', [])).map(withId);
 
-const shows = merged.map(s => ({ ...s, poster: safeUrl(s.poster) || safeUrl(posters[s.id]?.url) }));
+// 화면·설명·구조화 데이터 모두 겹친 괄호를 뺀 공연장 이름을 쓴다.
+const shows = merged.map(s => ({ ...s, venue: venueName(s.venue), poster: safeUrl(s.poster) || safeUrl(posters[s.id]?.url) }));
 // 캐스팅은 작품 번호로 찾는다. KOPIS 번호 파일이 있으면 그쪽을, 없으면 임시 번호 파일을 쓴다.
 const byKopisFirst = [...castingIndex].sort((a, b) => aliases.has(a.mt20id) - aliases.has(b.mt20id));
 const castingMap = new Map();
@@ -89,21 +91,21 @@ const posterBox = (s, eager = false) => `<div class="poster" data-initial="${esc
 
 function openingItems(list) {
   const now = Date.now();
-  return `<ol class="openings">${list.map(o => {
+  return `<ol class="openings">${groupOpenings(list).map(o => {
     const at = new Date(`${o.at.replace(' ', 'T')}:00+09:00`);
     const k = new Date(at.getTime() + 9 * 3600e3);
     const show = shows.find(s => s.id === o.mt20id);
-    const url = safeUrl(o.url);
-    const schedule = castingLink(o, castingMap);
-    return `<li class="${at < now ? 'past' : ''}">
-      <div class="when"><b>${k.getUTCMonth() + 1}/${k.getUTCDate()}</b> <span class="day d${k.getUTCDay()}">${DAYS[k.getUTCDay()]}</span> <span class="time">${esc(o.at.slice(11))}</span></div>
+    const isToday = o.at.slice(0, 10) === today && at >= now;
+    const schedule = o.items.map(i => castingLink({ ...i, mt20id: o.mt20id }, castingMap)).find(Boolean);
+    const sources = o.items.map(i => ({ vendor: i.vendor, url: safeUrl(i.url) })).filter(i => i.url);
+    return `<li class="${at < now ? 'past' : isToday ? 'today' : ''}">
+      <div class="when"><b>${k.getUTCMonth() + 1}/${k.getUTCDate()}</b> <span class="day d${k.getUTCDay()}">${DAYS[k.getUTCDay()]}</span> <span class="time">${esc(o.at.slice(11))}</span>${isToday ? ' <span class="today-mark">오늘</span>' : ''}</div>
       <div class="what">
         <strong>${show ? `<a href="${showPath(show.id)}">${esc(o.title)}</a>` : esc(o.title)}</strong>
-        <span class="muted">${[o.vendor, o.round].filter(Boolean).map(esc).join(' · ')}</span>
+        <span class="muted">${[o.vendors.join(' · '), o.round].filter(Boolean).map(esc).join(' · ')}</span>
         ${o.performanceFrom && o.performanceTo ? `<span class="excerpt">판매 공연기간: ${esc(dot(o.performanceFrom))} ~ ${esc(dot(o.performanceTo))}</span>` : ''}
-        ${schedule ? `<a class="link" href="${esc(schedule)}">${o.performanceFrom ? '해당 기간 캐스팅 보기' : '캐스팅 보기'}</a>` : ''}
         ${o.exclusive ? '<em class="tag">단독</em>' : ''}${o.presale ? '<em class="tag">선예매</em>' : ''}
-        ${url ? `<a class="link" href="${esc(url)}" target="_blank" rel="noopener">${sourceLinkLabel(url)}</a>` : ''}
+        <span class="links-row">${schedule ? `<a class="link" href="${esc(schedule)}">${o.performanceFrom ? '해당 기간 캐스팅 보기' : '캐스팅 보기'}</a>` : ''}${sources.map(i => `<a class="link" href="${esc(i.url)}" target="_blank" rel="noopener">${sources.length > 1 ? esc(i.vendor) + ' ' : ''}${sourceLinkLabel(i.url)}</a>`).join('')}</span>
       </div>
     </li>`;
   }).join('')}</ol>`;
@@ -175,7 +177,7 @@ const now = listed.filter(s => s.from <= today).sort((a, b) => a.to.localeCompar
 const soon = listed.filter(s => s.from > today).sort((a, b) => a.from.localeCompare(b.from));
 const card = (s, i) => `<li><a class="card" href="${showPath(s.id)}">${posterBox(s, i === 0 ? 'high' : i < 4)}<div class="info">
   <h3>${esc(s.title)}</h3><p>${period(s)}</p><p class="muted">${esc(s.venue)}</p>
-  ${castingMap.has(s.id) ? '<span class="badge">캐스팅 검색</span>' : ''}</div></a></li>`;
+  ${castingMap.has(s.id) ? '<span class="badge">캐스팅표 있음</span>' : ''}</div></a></li>`;
 
 // 1) 첫 화면
 await emit('index.html', page({
@@ -277,12 +279,12 @@ for (const s of shows) {
     <section class="detail">${posterBox(s, 'high')}<div>
       <h1>${esc(s.title)}</h1>
       <dl>${rows.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}</dl>
-      <div class="links">${links.map(l => `<a class="btn" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.name)} 예매</a>`).join('')}
-        <a class="btn ghost" href="${naver}" target="_blank" rel="noopener">네이버에서 캐스팅 일정 보기</a></div>
+      <div class="links">${links.map(l => `<a class="btn" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.name)} 예매</a>`).join('')}</div>
+      <a class="link naver-link" href="${naver}" target="_blank" rel="noopener">네이버에서 캐스팅 일정 보기 ↗</a>
     </div></section>
+    <section><h2>캐스팅 스케줄</h2>${castingHtml}</section>
     ${openings.length ? `<section><h2>티켓 오픈</h2>${openingItems(openings)}</section>` : ''}
-    ${showNotices.length ? `<section><h2>캐스팅 공지</h2>${noticeItems(showNotices)}</section>` : ''}
-    <section><h2>캐스팅 스케줄</h2>${castingHtml}</section>`,
+    ${showNotices.length ? `<section><h2>캐스팅 공지</h2>${noticeItems(showNotices)}</section>` : ''}`,
   }));
 }
 

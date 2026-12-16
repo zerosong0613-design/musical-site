@@ -3,11 +3,12 @@ import {validPeriod,overlapsPeriod,periodSessions,showFilterLink} from './date-f
 import {cleanMarkupText,isProductPage,sourceLinkLabel} from './source-content.js?v=20261104-1';
 import { actorMatch } from './actor-search.js?v=20261104-1';
 import { isEligibleShow, readLargeOnly, saveLargeOnly } from './show-filter.js?v=20261104-1';
-import { mountCasting } from './casting.js?v=20261104-1';
-import { mergeOpenings, castingLink, mobileVendorUrl } from './announcement-links.js?v=20261104-1';
+import { mountCasting } from './casting.js?v=20261216-1';
+import { mergeOpenings, castingLink, mobileVendorUrl, groupOpenings } from './announcement-links.js?v=20261216-1';
 import { readFavorites, saveFavorites, favoritesFirst } from './favorites.js?v=20261104-1';
 import { resolveShows, canonicalId } from './manual-shows.js?v=20261104-2';
-import { castingGap, castingGapHtml, naverCastingUrl } from './casting-gap.js?v=20261104-3';
+import { castingGap, castingGapHtml, naverCastingUrl } from './casting-gap.js?v=20261216-1';
+import { venueName } from './venue.js?v=20261216-1';
 let storage; try { storage = window.localStorage; } catch {}
 const favorites = readFavorites(storage);
 let favoritesSaved = true;
@@ -15,7 +16,10 @@ function toggleFavorite(id) {
   favorites.has(id) ? favorites.delete(id) : favorites.add(id);
   favoritesSaved = saveFavorites(storage, favorites);
 }
-const favoriteButton = s => `<button type="button" class="favorite-btn" data-favorite="${esc(s.id)}" aria-pressed="${favorites.has(s.id)}" aria-label="${esc(s.title)} 즐겨찾기 ${favorites.has(s.id) ? '해제' : '추가'}">${favorites.has(s.id) ? '★ 즐겨찾기' : '☆ 즐겨찾기'}</button>`;
+// 별 아이콘 하나를 선(빈 별)과 채움(즐겨찾기 됨)으로 같이 쓴다. 색은 글자색을 따른다.
+const STAR = '<svg class="star" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 3.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>';
+const favoriteLabel = on => `${STAR}<span>${on ? '즐겨찾기 됨' : '즐겨찾기'}</span>`;
+const favoriteButton = s => `<button type="button" class="favorite-btn" data-favorite="${esc(s.id)}" aria-pressed="${favorites.has(s.id)}" aria-label="${esc(s.title)} 즐겨찾기 ${favorites.has(s.id) ? '해제' : '추가'}">${favoriteLabel(favorites.has(s.id))}</button>`;
 
 const app = document.getElementById('app');
 const DAYS = ['일', '월', '화', '수', '목', '금', '토'];
@@ -81,7 +85,7 @@ async function load() {
 
 // 첫 화면에 바로 보이는 포스터(목록 앞 몇 장, 상세 포스터)는 늦게 불러오지 않는다.
 const poster = (s, showFavorite = false, eager = false) => `<div class="poster" data-initial="${esc(s.title.slice(0, 1))}">${
-  safeUrl(s.poster) ? `<img src="${esc(s.poster)}" alt="" ${eager === 'high' ? 'fetchpriority="high"' : eager ? '' : 'loading="lazy"'} onerror="this.remove()">` : ''}${showFavorite && favorites.has(s.id) ? '<span class="favorite-mark" role="img" aria-label="즐겨찾기">★</span>' : ''}</div>`;
+  safeUrl(s.poster) ? `<img src="${esc(s.poster)}" alt="" ${eager === 'high' ? 'fetchpriority="high"' : eager ? '' : 'loading="lazy"'} onerror="this.remove()">` : ''}${showFavorite && favorites.has(s.id) ? `<span class="favorite-mark" role="img" aria-label="즐겨찾기">${STAR}</span>` : ''}</div>`;
 
 function renderList() {
   const t = today();
@@ -98,6 +102,7 @@ function renderList() {
   const list = view.actor || view.from || view.query ? [...now, ...soon] : view.tab === 'now' ? now : soon;
 
   app.innerHTML = `
+    <h1 class="home-title">수도권 뮤지컬 캐스팅 스케줄·티켓 오픈 모아보기</h1>
     <form class="actor-search" aria-label="공연 극장 배우 검색">
       <input type="search" name="query" aria-label="공연명 또는 극장명" placeholder="공연명·극장명으로 검색" maxlength="100" value="${esc(view.query)}">
       <input type="search" name="actor" aria-label="배우 이름" placeholder="배우 이름으로 출연 작품 찾기" maxlength="80" value="${esc(view.actor)}">
@@ -131,9 +136,9 @@ function renderList() {
         <div class="info">
           <h2>${esc(s.title)}</h2>
           <p>${dot(s.from)} ~ ${s.openrun ? '오픈런' : dot(s.to)}</p>
-          <p class="muted">${esc(s.venue)}</p>
+          <p class="muted">${esc(venueName(s.venue))}</p>
           ${view.from ? `<span class="badge">${view.periodLoading ? '회차 확인 중…' : periodSessions(data.castingFiles.get(s.id),view.from,view.to,view.actor)===null ? '공연기간 기준 · 회차 미확보' : '선택 기간 확보된 ' + (view.actor ? '출연 ' : '') + periodSessions(data.castingFiles.get(s.id),view.from,view.to,view.actor) + '회차'}</span>` : ''}
-          ${!view.from && view.actor ? `<span class="badge">${matches.get(s.id).count ? '남은 출연 ' + matches.get(s.id).count + '회차' : matches.get(s.id).hasSchedule ? '확보한 표에 남은 출연 회차 없음' : '출연진 확인 · 회차 미확보'}</span>` : !view.from && data.casting.has(s.id) ? '<span class="badge">캐스팅 검색</span>' : ''}
+          ${!view.from && view.actor ? `<span class="badge">${matches.get(s.id).count ? '남은 출연 ' + matches.get(s.id).count + '회차' : matches.get(s.id).hasSchedule ? '확보한 표에 남은 출연 회차 없음' : '출연진 확인 · 회차 미확보'}</span>` : !view.from && data.casting.has(s.id) ? '<span class="badge">캐스팅표 있음</span>' : ''}
         </div>
       </a></li>`).join('')}</ul>` : `<p class="empty">${view.actorLoading ? '캐스팅표를 확인하는 중입니다…' : view.actor ? '확보한 정보에서 일치하는 배우를 찾지 못했습니다. 배우 이름 전체를 입력해 주세요.' : '해당하는 작품이 없습니다.'}</p>`}`;
 
@@ -178,21 +183,23 @@ const vendorUrl = url => mobileVendorUrl(url, isPhone);
 
 function openingItems(list) {
   const now = Date.now();
-  return `<ol class="openings">${list.map(o => {
+  const t = today();
+  return `<ol class="openings">${groupOpenings(list).map(o => {
     const at = new Date(`${o.at.replace(' ', 'T')}:00+09:00`);
     const k = new Date(at.getTime() + 9 * 3600e3);
     const show = data.shows.find(s => s.id === o.mt20id);
-    const url = vendorUrl(safeUrl(o.url));
-    const schedule = castingLink(o, data.casting);
-    return `<li class="${at < now ? 'past' : ''}">
-      <div class="when"><b>${k.getUTCMonth() + 1}/${k.getUTCDate()}</b> <span class="day d${k.getUTCDay()}">${DAYS[k.getUTCDay()]}</span> <span class="time">${esc(o.at.slice(11))}</span></div>
+    const isToday = o.at.slice(0, 10) === t && at >= now;
+    const schedule = o.items.map(i => castingLink({ ...i, mt20id: o.mt20id }, data.casting)).find(Boolean);
+    // 한 줄에 예매처가 여럿이면 링크마다 예매처 이름을 붙인다.
+    const sources = o.items.map(i => ({ vendor: i.vendor, url: vendorUrl(safeUrl(i.url)) })).filter(i => i.url);
+    return `<li class="${at < now ? 'past' : isToday ? 'today' : ''}">
+      <div class="when"><b>${k.getUTCMonth() + 1}/${k.getUTCDate()}</b> <span class="day d${k.getUTCDay()}">${DAYS[k.getUTCDay()]}</span> <span class="time">${esc(o.at.slice(11))}</span>${isToday ? ' <span class="today-mark">오늘</span>' : ''}</div>
       <div class="what">
         <strong>${show ? `<a href="/show/${esc(show.id)}">${esc(o.title)}</a>` : esc(o.title)}</strong>
-        <span class="muted">${[o.vendor, o.round].filter(Boolean).map(esc).join(' · ')}</span>
+        <span class="muted">${[o.vendors.join(' · '), o.round].filter(Boolean).map(esc).join(' · ')}</span>
         ${o.performanceFrom && o.performanceTo ? `<span class="excerpt">판매 공연기간: ${esc(dot(o.performanceFrom))} ~ ${esc(dot(o.performanceTo))}</span>` : ''}
-        ${schedule ? `<a class="link" href="${esc(schedule)}">${o.performanceFrom ? '해당 기간 캐스팅 보기' : '캐스팅 보기'}</a>` : ''}
         ${o.exclusive ? '<em class="tag">단독</em>' : ''}${o.presale ? '<em class="tag">선예매</em>' : ''}
-        ${url ? `<a class="link" href="${esc(url)}" target="_blank" rel="noopener">${sourceLinkLabel(url)}</a>` : ''}
+        <span class="links-row">${schedule ? `<a class="link" href="${esc(schedule)}">${o.performanceFrom ? '해당 기간 캐스팅 보기' : '캐스팅 보기'}</a>` : ''}${sources.map(i => `<a class="link" href="${esc(i.url)}" target="_blank" rel="noopener">${sources.length > 1 ? esc(i.vendor) + ' ' : ''}${sourceLinkLabel(i.url)}</a>`).join('')}</span>
       </div>
     </li>`;
   }).join('')}</ol>`;
@@ -244,7 +251,7 @@ async function renderShow(id, range = {}) {
   document.title = `${s.title} ${data.casting.get(id)?.to >= today() ? '캐스팅 스케줄·티켓 오픈' : '공연 일정·티켓 오픈·출연진'} | 뮤지컬 모아보기`;
   const rows = [
     ['기간', `${dot(s.from)} ~ ${s.openrun ? '오픈런' : dot(s.to)}`],
-    ['공연장', s.venue + (s.seats ? ` · ${s.seats.toLocaleString()}석` : '')],
+    ['공연장', venueName(s.venue) + (s.seats ? ` · ${s.seats.toLocaleString()}석` : '')],
     ['출연진', s.cast], ['공연 시간', s.times], ['가격', s.prices], ['러닝타임', s.runtime], ['관람 연령', s.age], ['제작', s.producer],
   ].filter(r => r[1]);
   const naver = naverCastingUrl(s);
@@ -261,19 +268,19 @@ async function renderShow(id, range = {}) {
         <dl>${rows.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}</dl>
         <div class="links">
           ${s.links.filter(l => safeUrl(l.url)).map(l => `<a class="btn" href="${esc(vendorUrl(l.url))}" target="_blank" rel="noopener">${esc(l.name)} 예매</a>`).join('')}
-          <a class="btn ghost" href="${naver}" target="_blank" rel="noopener">네이버에서 캐스팅 일정 보기</a>
         </div>
+        <a class="link naver-link" href="${naver}" target="_blank" rel="noopener">네이버에서 캐스팅 일정 보기 ↗</a>
       </div>
     </section>
+    <section><h2>캐스팅 검색</h2><div id="casting"></div></section>
     ${openings.length ? `<section><h2>티켓 오픈</h2>${openingItems(openings)}</section>` : ''}
-    ${notices.length ? `<section><h2>캐스팅 공지</h2>${noticeItems(notices)}</section>` : ''}
-    <section><h2>캐스팅 검색</h2><div id="casting"></div></section>`;
+    ${notices.length ? `<section><h2>캐스팅 공지</h2>${noticeItems(notices)}</section>` : ''}`;
 
   app.querySelector('[data-favorite]').addEventListener('click', e => {
     toggleFavorite(id); const button = e.currentTarget;
     button.setAttribute('aria-pressed', String(favorites.has(id)));
     button.setAttribute('aria-label', `${s.title} 즐겨찾기 ${favorites.has(id) ? '해제' : '추가'}`);
-    button.textContent = favorites.has(id) ? '★ 즐겨찾기' : '☆ 즐겨찾기';
+    button.innerHTML = favoriteLabel(favorites.has(id));
   });
   const box = app.querySelector('#casting');
   // 표가 없거나 일부 구간만 있으면 네이버 캐스팅 일정으로 안내한다(긁어 오지 않고 링크만).
