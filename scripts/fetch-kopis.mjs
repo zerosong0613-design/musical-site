@@ -137,7 +137,11 @@ for (const id of ids) {
     times: tag(db, 'dtguidance'),
     runtime: tag(db, 'prfruntime'),
     age: tag(db, 'prfage'),
-    producer: tag(db, 'entrpsnmP'),
+    producer: tag(db, 'entrpsnmP'), // 제작사
+    company: tag(db, 'entrpsnm'), // 기획제작사
+    planner: tag(db, 'entrpsnmA'), // 기획사
+    host: tag(db, 'entrpsnmH'), // 주최
+    supervisor: tag(db, 'entrpsnmS'), // 주관
     license: tag(db, 'musicallicense') === 'Y',
     creative: tag(db, 'musicalcreate') === 'Y',
     links: blocks(db, 'relate').map(r => ({ name: tag(r, 'relatenm'), url: tag(r, 'relateurl') })).filter(l => /^https?:\/\//.test(l.url)),
