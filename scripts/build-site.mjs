@@ -11,6 +11,7 @@ import { venueName } from '../src/venue.js';
 import { cleanMarkupText, isProductPage, sourceLinkLabel } from '../src/source-content.js';
 import { eventPerformers } from '../src/event-performers.js';
 import { eventOrganizer } from '../src/event-organizer.js';
+import { offerTiming } from '../src/event-offer.js';
 import { noticeSource, noticeExcerpt, noticeFallbackTitle, groupNoticesByDay, splitRecentNoticeGroups, noticeDayLabel } from '../src/notice-view.js';
 
 const ROOT = new URL('../', import.meta.url);
@@ -276,6 +277,7 @@ for (const s of shows) {
     ...(organizer ? { organizer } : {}),
     ...(links.length ? { offers: {
       '@type': 'AggregateOffer', url: links[0].url, priceCurrency: 'KRW', offerCount: links.length,
+      ...offerTiming(openings),
       ...(prices.length ? { lowPrice: Math.min(...prices), highPrice: Math.max(...prices) } : {}),
     } } : {}),
   };
