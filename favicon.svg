@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- 캐스팅 표 3칸×2줄 중 고른 배우 칸 하나만 강조색 -->
+  <style>
+    .c { fill: #beb8af } .on { fill: #0c6b7a }
+    @media (prefers-color-scheme: dark) { .c { fill: #5c5c5c } .on { fill: #4fb8c9 } }
+  </style>
+  <rect class="c" x="2" y="5" width="8" height="10" rx="2"/>
+  <rect class="c" x="12" y="5" width="8" height="10" rx="2"/>
+  <rect class="c" x="22" y="5" width="8" height="10" rx="2"/>
+  <rect class="c" x="2" y="17" width="8" height="10" rx="2"/>
+  <rect class="on" x="12" y="17" width="8" height="10" rx="2"/>
+  <rect class="c" x="22" y="17" width="8" height="10" rx="2"/>
+</svg>

@@ -31,6 +31,9 @@ section { margin-top: 40px; }
 
 .top { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; padding-top: 16px; padding-bottom: 16px; border-bottom: 1px solid var(--line); }
 .brand { font-weight: 600; font-size: 1.15rem; text-decoration: none; letter-spacing: -0.01em; }
+/* 로고 마크: 캐스팅 표 칸 중 고른 배우 칸 하나만 강조색 */
+.brand-mark { width: 20px; height: 20px; margin-right: 8px; vertical-align: -3px; fill: color-mix(in srgb, var(--text) 24%, transparent); }
+.brand-mark .on { fill: var(--accent); }
 .brand-row { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex: 1; }
 .today-basis { color: var(--muted); font-size: .75rem; font-weight: 400; white-space: nowrap; font-variant-numeric: tabular-nums; }
 .top nav { display: flex; gap: 20px; }
