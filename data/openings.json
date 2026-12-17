@@ -545,6 +545,21 @@
   ]
  },
  {
+  "id": "ticketlink-66828",
+  "at": "2026-12-24 11:00",
+  "title": "뮤지컬 <미세스 다웃파이어> 마지막 티켓오픈 안내",
+  "vendor": "티켓링크",
+  "round": "마지막",
+  "exclusive": false,
+  "presale": false,
+  "url": "https://www.ticketlink.co.kr/help/notice/66828",
+  "mt20id": "PF302677",
+  "auto": "announcement",
+  "announcementIds": [
+   "announcement-0a6eb5e5476bae3d2b78"
+  ]
+ },
+ {
   "id": "nol-26013995",
   "at": "2026-12-24 14:00",
   "title": "뮤지컬 〈오페라의 유령〉 40주년 스페셜 시즌 (Phantom of The Opera) 티켓오픈",
