@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-17T07:15:10.389Z",
+ "checkedAt": "2026-12-17T14:22:16.774Z",
  "sources": [
   {
    "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18983",
@@ -38,15 +38,15 @@
    "status": "review_needed"
   },
   {
+   "url": "https://gall.dcinside.com/mini/board/view/?id=theatergoing&no=128115&page=1",
+   "status": "review_needed"
+  },
+  {
    "url": "https://gall.dcinside.com/mini/board/view/?id=theatergoing&no=128098&page=1",
    "status": "review_needed"
   },
   {
    "url": "https://gall.dcinside.com/mini/board/view/?id=theatergoing&no=128061&page=1",
-   "status": "review_needed"
-  },
-  {
-   "url": "https://gall.dcinside.com/mini/board/view/?id=theatergoing&no=128053&page=1",
    "status": "review_needed"
   },
   {
@@ -75,7 +75,7 @@
    "source": "네이버 블로그",
    "query": "뮤지컬 캐스팅 스케줄",
    "status": "checked",
-   "matches": 14
+   "matches": 20
   },
   {
    "source": "네이버 웹문서",
@@ -103,7 +103,7 @@
   },
   {
    "url": "https://ticket.yes24.com/Notice",
-   "status": "review_needed"
+   "status": "verified"
   },
   {
    "url": "https://www.ticketlink.co.kr/help/notice/55839",
