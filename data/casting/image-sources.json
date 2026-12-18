@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-17",
+  "checkedAt": "2026-12-18",
   "shows": {
     "PF272938": {
       "title": "더 맨 얼라이브: 초이스",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "pages": [
         {
           "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=25014107",
@@ -30,7 +30,7 @@
     },
     "PF292160": {
       "title": "겨울왕국 [서울]",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "pages": [
         {
           "url": "https://tickets.interpark.com/goods/26007416",
@@ -790,7 +790,7 @@
     },
     "PF300974": {
       "title": "두 도시 이야기",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "pages": [
         {
           "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26013098",
@@ -799,10 +799,6 @@
         {
           "url": "https://ticket.yes24.com/Perf/60128",
           "status": "blocked"
-        },
-        {
-          "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13447",
-          "status": "images_found"
         }
       ],
       "images": [
@@ -889,20 +885,13 @@
           "sha256": "faa7f8dd8b3c6164e482d3533b02bad7a7ed0d7e85b0cc3f256d3e006b5b6ea0",
           "changed": false,
           "contentType": "image/gif"
-        },
-        {
-          "url": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/202612031841431248716c-0143-43d3-bfea-081c7d5efc0f.jpg/melon/resize/130x184/strip/true",
-          "pageUrl": "https://ticket.melon.com/csoon/detail.htm?csoonId=13447",
-          "sha256": "ac5578262eacbcbfa4cc9fb83fcde5d24bf6f642ad5118da4a784d03b3e9fc72",
-          "changed": false,
-          "contentType": "image/jpeg"
         }
       ],
       "status": "images_need_extraction"
     },
     "PF302516": {
       "title": "레베카 [서울]",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "pages": [
         {
           "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26013993",
@@ -920,13 +909,6 @@
           "sha256": "03c72637231225eae9d2ac46c4a383ff9c2b4b6eb23aadcff06287480bb6f276",
           "changed": false,
           "contentType": "image/gif"
-        },
-        {
-          "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/12/2026120919025163.jpg",
-          "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26013993",
-          "sha256": "b8748ee082da163db19673b87057c924ef7d1e7d5e31a4771e6725d534f1cc7f",
-          "changed": false,
-          "contentType": "image/jpeg"
         },
         {
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/12/2026121111234698.jpg",
@@ -999,6 +981,13 @@
           "contentType": "image/gif"
         },
         {
+          "url": "http://ticketimage.interpark.com/PlayDictionary/DATA/PlayDic/PlayDicUpload/040004/22/02/0400042202_48995_02.610.gif",
+          "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26013993",
+          "sha256": "9309489557ea0a786f2bb961c0ae848c8188caa698c6017c9574635d5404ec0d",
+          "changed": true,
+          "contentType": "image/gif"
+        },
+        {
           "url": "https://cdnticket.melon.co.kr/resource/image/upload/ticketopen/2026/12/20261207165014e271bc98-61fe-4afe-ae36-116c23ddea28.jpg/melon/resize/130x184/strip/true",
           "pageUrl": "https://ticket.melon.com/csoon/detail.htm?csoonId=13459",
           "sha256": "6803dcc7fd61300be118ea2d26355259dc7bedf1986d28b62dc1afe23bed7154",
@@ -1010,7 +999,7 @@
     },
     "PF282162": {
       "title": "서울시뮤지컬단, 크리스마스 캐럴",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "pages": [
         {
           "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=P0004481",
@@ -1094,7 +1083,7 @@
     },
     "PF302677": {
       "title": "미세스 다웃파이어 [서울]",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "pages": [
         {
           "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014015",
@@ -1194,7 +1183,7 @@
           "url": "https://image.toast.com/aaaaab/ticketlink/TKL_6/2026_MD_open_1217.jpg",
           "pageUrl": "https://www.ticketlink.co.kr/help/notice/66828",
           "sha256": "e80fc9ad79a5b0bfd61be4cca8b231c90043c16ba64d604991deec2e71fb5f75",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         }
       ],
@@ -1202,7 +1191,7 @@
     },
     "PF302744": {
       "title": "식스 더 뮤지컬 (SIX THE MUSICAL)",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "pages": [
         {
           "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016751",
@@ -1357,7 +1346,7 @@
     },
     "PF299684": {
       "title": "빨래 [수원]",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "pages": [
         {
           "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26012526",
@@ -1583,7 +1572,7 @@
     },
     "PF301439": {
       "title": "광화문 연가 [인천]",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "pages": [
         {
           "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26013050",
@@ -1680,7 +1669,7 @@
     },
     "PF235543": {
       "title": "난타 [명동]",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "pages": [
         {
           "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=22006637",
@@ -1763,7 +1752,7 @@
     },
     "PF236349": {
       "title": "난타 [홍대]",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "pages": [
         {
           "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=23012005",
@@ -1839,7 +1828,7 @@
     },
     "PF242666": {
       "title": "페인터즈 [서대문전용관]",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "pages": [
         {
           "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=25005146",
@@ -1894,7 +1883,7 @@
     },
     "PF247938": {
       "title": "점프 JUMP",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "pages": [
         {
           "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=24015236",
@@ -2739,7 +2728,7 @@
     },
     "PF296104": {
       "title": "콰이어 오브 맨 [대학로]",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "pages": [
         {
           "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26009193",
@@ -3373,7 +3362,7 @@
     },
     "PF301746": {
       "title": "마하고니 [대학로]",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "pages": [
         {
           "url": "https://ticket.yes24.com/Perf/60316",
@@ -3431,7 +3420,7 @@
     },
     "PF302842": {
       "title": "오페라의 유령 40주년 스페셜 시즌",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "pages": [
         {
           "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26013995",
@@ -3453,6 +3442,13 @@
           "sha256": "8d05f40b9da7af584b4197b80bae15c83b4cdebcbe7e0257231792a954a4caf3",
           "changed": false,
           "contentType": "image/gif"
+        },
+        {
+          "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/12/2026121712011101.jpg",
+          "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26013995",
+          "sha256": "7059894452facdbd826eefd5bd26c2f98e7582d11a037669abdc65784f137786",
+          "changed": true,
+          "contentType": "image/jpeg"
         },
         {
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/10/2026100619505822.jpg",
@@ -3525,11 +3521,11 @@
           "contentType": "image/gif"
         },
         {
-          "url": "http://ticketimage.interpark.com/PlayDictionary/DATA/PlayDic/PlayDicUpload/040004/23/01/0400042301_51056_02.022.gif",
-          "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26013995",
-          "sha256": "cd101b3814fe960a59601dafd94fa41448da8630b37e3bb117cd50ebdebf481f",
-          "changed": false,
-          "contentType": "image/gif"
+          "url": "https://commonfile.clipservice.co.kr/Storage/Management/Editor/2026/12/17/20261217121859c431a59133b846e1bf4997760af0772f.jpg",
+          "pageUrl": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79473",
+          "sha256": "12a35ba8d1364509378f19f58f8d9d04c6f5587b9afd28c22fa9ee410bfb7053",
+          "changed": true,
+          "contentType": "image/jpeg"
         },
         {
           "url": "https://commonfile.clipservice.co.kr/Storage/Management/Editor/2026/10/7/20261007090341b5d3c973e8ac4b3dbefd30fcddd967c4.jpg",
@@ -3553,10 +3549,10 @@
           "contentType": "image/jpeg"
         },
         {
-          "url": "https://commonfile.clipservice.co.kr/Storage/Management/Editor/2026/11/4/20261104092153839c4cecbff448cb869558370aa74771.jpg",
+          "url": "https://commonfile.clipservice.co.kr/Storage/Management/Editor/2026/12/17/202612171219369bd4ce9759e242cb966d520dd1482546.jpg",
           "pageUrl": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79473",
-          "sha256": "f56dac41aba002b3ba497f975a33cb4d08a5ddf206ad002a1ec96959ff3676c5",
-          "changed": false,
+          "sha256": "d592cad990b53a16a8f3f3cb26c24330a1f1993defda8d64876dcd472ab7d046",
+          "changed": true,
           "contentType": "image/jpeg"
         },
         {
@@ -3585,7 +3581,7 @@
     },
     "PF301001": {
       "title": "광화문 연가 [수원]",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "pages": [
         {
           "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26013007",
@@ -3834,7 +3830,7 @@
     },
     "PF303043": {
       "title": "스위니토드 (SWEENEY TODD)",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "pages": [
         {
           "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014509",
@@ -4029,7 +4025,7 @@
     },
     "PF303673": {
       "title": "여신님이 보고 계셔 [대학로]",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "pages": [
         {
           "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014511",
@@ -4219,7 +4215,7 @@
     },
     "PF304068": {
       "title": "앨런 튜링 [대학로]",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "pages": [
         {
           "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014988",
@@ -4748,7 +4744,7 @@
     },
     "PF305507": {
       "title": "아가사 AGATHA [대학로]",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "pages": [
         {
           "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015729",
@@ -4757,6 +4753,10 @@
         {
           "url": "https://ticket.yes24.com/Perf/60940",
           "status": "blocked"
+        },
+        {
+          "url": "https://ticket.yes24.com/Notice",
+          "status": "images_found"
         }
       ],
       "images": [
@@ -4842,6 +4842,69 @@
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015729",
           "sha256": "c078dee2f1130e1298c904279f1a9df0a657362c490c943107ecad290bdcf2b5",
           "changed": false,
+          "contentType": "image/gif"
+        },
+        {
+          "url": "https://tkfile.yes24.com/img/ajax/loader.gif",
+          "pageUrl": "https://ticket.yes24.com/Notice",
+          "sha256": "a8a65bafc3aa795e8c9c75c8d88abfbebf4c0a8c9d05fdbb4854bef3ac93a328",
+          "changed": true,
+          "contentType": "image/gif"
+        },
+        {
+          "url": "https://tkfile.yes24.com/upload2/PerfBlog/202611/20261102/20261102-60940.jpg/dims/quality/70/",
+          "pageUrl": "https://ticket.yes24.com/Notice",
+          "sha256": "1eb2c52ab90322ada547cf70d678c9d0fd8b08f2586ab47433e7162d831dc129",
+          "changed": true,
+          "contentType": "image/jpeg"
+        },
+        {
+          "url": "https://tkfile.yes24.com/upload2/PerfBlog/202610/20261022/20261022-60772.jpg/dims/quality/70/",
+          "pageUrl": "https://ticket.yes24.com/Notice",
+          "sha256": "19f3da93839c0d2a893a01c059898e2988d354c7d0b68e79f6967c50c8a00695",
+          "changed": true,
+          "contentType": "image/jpeg"
+        },
+        {
+          "url": "https://tkfile.yes24.com/upload2/BoardNotice/202612/20261216/20261216-c26ba86a-18bb-408e-b8d1-240e9a55f97f.jpg/dims/quality/70/",
+          "pageUrl": "https://ticket.yes24.com/Notice",
+          "sha256": "d88800b55b321fb0b99cd385df2ca616dc60ae41c136f821447d805c9b082aea",
+          "changed": true,
+          "contentType": "image/jpeg"
+        },
+        {
+          "url": "https://tkfile.yes24.com/upload2/PerfBlog/202610/20261019/20261019-60658.jpg/dims/quality/70/",
+          "pageUrl": "https://ticket.yes24.com/Notice",
+          "sha256": "351b69c8b5e0cfa37b375ec60be704628c3c6c721652d02514f3c24fc53a94f2",
+          "changed": true,
+          "contentType": "image/jpeg"
+        },
+        {
+          "url": "https://tkfile.yes24.com/upload2/PerfBlog/202612/20261214/20261214-61587.jpg/dims/quality/70/",
+          "pageUrl": "https://ticket.yes24.com/Notice",
+          "sha256": "2806018a18446e77ffabe840e9e57527dc796e4b30efe78b1cffefd36aaceb68",
+          "changed": true,
+          "contentType": "image/jpeg"
+        },
+        {
+          "url": "https://tkfile.yes24.com/Upload2/Display/202610/20261028/right_bn_SNS.jpg/dims/quality/70/",
+          "pageUrl": "https://ticket.yes24.com/Notice",
+          "sha256": "8f3739e2dca01fd94cc7bf719804bbb406e62a5087c37c76d242d86d146a9cb1",
+          "changed": true,
+          "contentType": "image/jpeg"
+        },
+        {
+          "url": "https://tkfile.yes24.com/Upload2/Display/202001/20200108/right_bn2.png/dims/quality/70/",
+          "pageUrl": "https://ticket.yes24.com/Notice",
+          "sha256": "f55eebf3c0b76498fc35b3265f8ecc5f6b3481f843a3b67f431e6938098d9701",
+          "changed": true,
+          "contentType": "image/png"
+        },
+        {
+          "url": "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/1056776890/?value=0&label=xS_KCLbd8gMQusX09wM&guid=ON&script=0",
+          "pageUrl": "https://ticket.yes24.com/Notice",
+          "sha256": "ef1955ae757c8b966c83248350331bd3a30f658ced11f387f8ebf05ab3368629",
+          "changed": true,
           "contentType": "image/gif"
         }
       ],
@@ -4981,7 +5044,7 @@
     },
     "PF304911": {
       "title": "당신만이 [부평]",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "pages": [
         {
           "url": "https://nol.yanolja.com/ticket/products/26015567",
@@ -5027,7 +5090,7 @@
     },
     "PF305670": {
       "title": "로미오와 줄리엣",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "pages": [
         {
           "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015424",
@@ -5187,7 +5250,7 @@
     },
     "PF305920": {
       "title": "빨래 [평택 남부]",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "pages": [
         {
           "url": "https://ticket.yes24.com/Perf/60974",
@@ -5199,7 +5262,7 @@
     },
     "PF305737": {
       "title": "송년음악회 Ⅱ, 가장 완벽한 엔딩 [하남]",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "pages": [
         {
           "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015443",
@@ -5295,7 +5358,7 @@
     },
     "PF306119": {
       "title": "해밀턴 내한공연 (Musical HAMILTON) [서울]",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "pages": [
         {
           "url": "https://nol.yanolja.com/ticket/products/26015650",
@@ -5343,7 +5406,7 @@
           "url": "http://ticketimage.interpark.com/Play/image/etc/26/26015650-09.jpg",
           "pageUrl": "https://nol.yanolja.com/ticket/products/26015650",
           "sha256": "c426767b079f1d8eede570dd64ba240791c5e66bad820aadc544422cc3e42633",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
@@ -5399,7 +5462,7 @@
           "url": "https://commonfile.clipservice.co.kr/Storage/Management/Editor/2026/12/17/202612170907205853813860de45fab1c2d1b52baed8f4.jpg",
           "pageUrl": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79530",
           "sha256": "af402a669abf70bfe0c0653303f48511ca26954f00330d8b9c1f552233b223c6",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
@@ -5470,7 +5533,7 @@
     },
     "PF306459": {
       "title": "다이스 낭독공연",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "pages": [
         {
           "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016063",
@@ -5622,7 +5685,7 @@
     },
     "PF307325": {
       "title": "드리머스",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "pages": [
         {
           "url": "https://ticket.yes24.com/Perf/61208",
@@ -5648,14 +5711,14 @@
     },
     "PF307975": {
       "title": "새벽의 서곡",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "pages": [],
       "images": [],
       "status": "no_sources"
     },
     "PF307792": {
       "title": "소현, 새벽을 연 자",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "pages": [
         {
           "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017095",
@@ -5818,7 +5881,7 @@
     },
     "PF308266": {
       "title": "The Mission: K 새벽을 연 사람들",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "pages": [
         {
           "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=P0004950",
@@ -5916,7 +5979,7 @@
     },
     "PF308269": {
       "title": "캣츠 내한공연 (Musical CATS) [성남]",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "pages": [
         {
           "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017105",
@@ -5978,7 +6041,7 @@
     },
     "PF308371": {
       "title": "서초 송년음악회: 크리스마스 in 서초",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "pages": [
         {
           "url": "https://ticket.yes24.com/Perf/61456",
@@ -6108,14 +6171,14 @@
     },
     "PF308669": {
       "title": "보더랜드: 만주 1919 낭독공연 [고양]",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "pages": [],
       "images": [],
       "status": "no_sources"
     },
     "PF308540": {
       "title": "현혹 낭독공연",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "pages": [
         {
           "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017502",
@@ -6191,14 +6254,14 @@
     },
     "PF308666": {
       "title": "범도 쇼케이스",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "pages": [],
       "images": [],
       "status": "no_sources"
     },
     "PF308634": {
       "title": "모차르트!",
-      "checkedAt": "2026-12-16",
+      "checkedAt": "2026-12-18",
       "pages": [
         {
           "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017078",
@@ -6299,7 +6362,7 @@
     },
     "PF308733": {
       "title": "이상한 변호사 우영우",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "pages": [
         {
           "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017428",
@@ -6411,14 +6474,14 @@
     },
     "PF308902": {
       "title": "제3회 경기 대학생 뮤지컬 페스티벌, 내 마음의 풍금 (대진대학교 (수원③ ) )",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "pages": [],
       "images": [],
       "status": "no_sources"
     },
     "PF308995": {
       "title": "뮤지컬 배우 민우혁 & 유리아 & 조형균과 함께하는 송년음악회: 겨울의 여운 [안양]",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "pages": [
         {
           "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017654",
@@ -6445,7 +6508,7 @@
     },
     "PF309019": {
       "title": "신과 함께: 저승편 [서울]",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "pages": [
         {
           "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017564",
@@ -6493,7 +6556,7 @@
     },
     "PF309040": {
       "title": "캣츠 내한공연 (Musical CATS) [평택]",
-      "checkedAt": "2026-12-17",
+      "checkedAt": "2026-12-18",
       "pages": [
         {
           "url": "https://ticket.yes24.com/Perf/61502",
@@ -6502,6 +6565,20 @@
       ],
       "images": [],
       "status": "blocked"
+    },
+    "PF309112": {
+      "title": "제3회 경기 대학생 뮤지컬 페스티벌, 산초: 가디언 오브 드림즈 (청강문화산업대학 (연천②) )",
+      "checkedAt": "2026-12-18",
+      "pages": [],
+      "images": [],
+      "status": "no_sources"
+    },
+    "PF309153": {
+      "title": "클래식",
+      "checkedAt": "2026-12-18",
+      "pages": [],
+      "images": [],
+      "status": "no_sources"
     }
   }
 }

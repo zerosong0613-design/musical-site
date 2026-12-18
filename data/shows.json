@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T01:51:49.072Z",
+ "generatedAt": "2026-12-18T00:46:45.120Z",
  "source": "(재)예술경영지원센터 공연예술통합전산망(www.kopis.or.kr)",
  "criteria": {
   "regions": [
@@ -251,7 +251,7 @@
    "id": "PF237479",
    "title": "페인터즈 [경향아트힐]",
    "from": "2024-03-25",
-   "to": "2026-12-31",
+   "to": "2027-01-31",
    "openrun": true,
    "venue": "경향아트힐 (1관)",
    "venueId": "FC000198",
@@ -320,7 +320,7 @@
     }
    ],
    "registeredAt": "2024-03-15 13:36:20",
-   "updatedAt": "2026-11-30 15:57:12"
+   "updatedAt": "2026-12-17 16:03:09"
   },
   {
    "id": "PF236349",
@@ -795,7 +795,7 @@
    "links": [
     {
      "name": "NHN티켓링크",
-     "url": "https://www.ticketlink.co.kr/product/66992"
+     "url": "https://www.ticketlink.co.kr/product/67180"
     },
     {
      "name": "네이버N예약",
@@ -807,7 +807,7 @@
     }
    ],
    "registeredAt": "2025-06-13 10:36:11",
-   "updatedAt": "2026-11-26 16:00:16"
+   "updatedAt": "2026-12-17 13:52:57"
   },
   {
    "id": "PF273014",
@@ -948,7 +948,7 @@
     }
    ],
    "registeredAt": "2026-03-06 17:39:31",
-   "updatedAt": "2026-12-15 13:29:26"
+   "updatedAt": "2026-12-17 13:55:30"
   },
   {
    "id": "PF285591",
@@ -1831,7 +1831,7 @@
     }
    ],
    "registeredAt": "2026-09-15 10:43:52",
-   "updatedAt": "2026-11-27 15:22:18"
+   "updatedAt": "2026-12-17 13:40:15"
   },
   {
    "id": "PF300974",
@@ -2180,10 +2180,14 @@
     {
      "name": "클립서비스주식회사",
      "url": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79496"
+    },
+    {
+     "name": "타임티켓",
+     "url": "https://timeticket.co.kr/product/7654"
     }
    ],
    "registeredAt": "2026-10-19 10:47:05",
-   "updatedAt": "2026-11-11 17:30:43"
+   "updatedAt": "2026-12-17 15:49:00"
   },
   {
    "id": "PF304086",
@@ -3217,45 +3221,6 @@
    "updatedAt": "2026-12-01 10:34:00"
   },
   {
-   "id": "PF308301",
-   "title": "뮤지컬 리딩 쇼케이스, 향란",
-   "from": "2026-12-17",
-   "to": "2026-12-17",
-   "openrun": false,
-   "venue": "XSCALA(엑스칼라) (공연장)",
-   "venueId": "FC004693",
-   "hallId": "FC004693-01",
-   "seats": 637,
-   "large": true,
-   "child": "N",
-   "cast": "이효은, 정동화, 홍주찬, 안세하, 박상준, 김한빈, 신진경 등",
-   "images": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308301_202612071221512660.jpg"
-   ],
-   "area": "서울특별시",
-   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308301_261207_122151.png",
-   "state": "공연중",
-   "prices": "1층석 22,000원, 2층석 15,000원",
-   "times": "목요일(20:00)",
-   "runtime": "1시간 30분",
-   "age": "12세 이상",
-   "producer": "",
-   "company": "리앤리컴퍼니",
-   "planner": "리앤리컴퍼니",
-   "host": "(재)예술경영지원센터",
-   "supervisor": "리앤리컴퍼니",
-   "license": false,
-   "creative": true,
-   "links": [
-    {
-     "name": "NHN티켓링크",
-     "url": "http://www.ticketlink.co.kr/product/67486"
-    }
-   ],
-   "registeredAt": "2026-12-07 12:21:51",
-   "updatedAt": "2026-12-07 15:00:03.077844"
-  },
-  {
    "id": "PF307103",
    "title": "비도크 [대학로]",
    "from": "2026-12-17",
@@ -3313,45 +3278,6 @@
    ],
    "registeredAt": "2026-11-20 14:27:35",
    "updatedAt": "2026-12-04 16:31:32"
-  },
-  {
-   "id": "PF308791",
-   "title": "제3회 경기 대학생 뮤지컬 페스티벌, 록키호러쇼 (경복대학교 (수원②) )",
-   "from": "2026-12-17",
-   "to": "2026-12-17",
-   "openrun": false,
-   "venue": "수원문화원 (빛누리아트홀) (수원문화원 (빛누리아트홀) )",
-   "venueId": "FC004065",
-   "hallId": "FC004065-01",
-   "seats": 499,
-   "large": false,
-   "child": "N",
-   "cast": "장예성, 김서담, 김려원, 윤진서, 최연진, 주민혁, 이슬비 등",
-   "images": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308791_202612110356003880.png"
-   ],
-   "area": "경기도",
-   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308791_261211_155600.jpg",
-   "state": "공연중",
-   "prices": "전석무료",
-   "times": "목요일(17:00)",
-   "runtime": "1시간 50분",
-   "age": "만 15세 이상",
-   "producer": "경복대학교 공연예술과",
-   "company": "경복대학교 공연예술과",
-   "planner": "",
-   "host": "경기문화재단, 수원문화원 빛누리아트홀",
-   "supervisor": "",
-   "license": false,
-   "creative": true,
-   "links": [
-    {
-     "name": "언스픽",
-     "url": "https://unspick.com/shows/2c9ba671-7f61-4610-b9bc-f3b0e159e069"
-    }
-   ],
-   "registeredAt": "2026-12-11 15:56:00",
-   "updatedAt": "2026-12-12 15:00:03.084676"
   },
   {
    "id": "PF306608",
@@ -3414,7 +3340,7 @@
    ],
    "area": "서울특별시",
    "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308520_261208_152221.png",
-   "state": "공연예정",
+   "state": "공연중",
    "prices": "전석 15,000원",
    "times": "금요일(20:00)",
    "runtime": "1시간 20분",
@@ -4242,6 +4168,49 @@
    "updatedAt": "2026-11-10 18:00:03.035831"
   },
   {
+   "id": "PF309112",
+   "title": "제3회 경기 대학생 뮤지컬 페스티벌, 산초: 가디언 오브 드림즈 (청강문화산업대학 (연천②) )",
+   "from": "2026-12-23",
+   "to": "2026-12-23",
+   "openrun": false,
+   "venue": "연천수레울아트홀 (대공연장)",
+   "venueId": "FC000142",
+   "hallId": "FC000142-02",
+   "seats": 550,
+   "large": true,
+   "child": "N",
+   "cast": "김기욱, 홍선우, 유채원, 임가현, 김주희, 김우진, 이원영",
+   "images": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF309112_202612171108530824.png",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF309112_202612171108530793.png",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF309112_202612171108530582.png",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF309112_202612171108530531.png",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF309112_202612171108530490.png"
+   ],
+   "area": "경기도",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309112_261217_110853.jpg",
+   "state": "공연예정",
+   "prices": "전석무료",
+   "times": "수요일(15:00)",
+   "runtime": "1시간 45분",
+   "age": "만 7세 이상",
+   "producer": "청강문화산업대학교 공연예술스쿨",
+   "company": "청강문화산업대학교 공연예술스쿨",
+   "planner": "",
+   "host": "경기문화재단, 연천수레울아트홀",
+   "supervisor": "",
+   "license": false,
+   "creative": true,
+   "links": [
+    {
+     "name": "언스픽",
+     "url": "https://unspick.com/shows/cc0e81ba-4d1d-4def-a25c-7c48ff77bea4"
+    }
+   ],
+   "registeredAt": "2026-12-17 11:08:53",
+   "updatedAt": "2026-12-17 15:00:03.100782"
+  },
+  {
    "id": "PF308540",
    "title": "현혹 낭독공연",
    "from": "2026-12-23",
@@ -4921,6 +4890,48 @@
    ],
    "registeredAt": "2026-12-04 16:45:27",
    "updatedAt": "2026-12-04 18:00:03.101104"
+  },
+  {
+   "id": "PF309153",
+   "title": "클래식",
+   "from": "2027-01-15",
+   "to": "2027-02-03",
+   "openrun": false,
+   "venue": "이화여자대학교 삼성홀 (이화여자대학교 삼성홀)",
+   "venueId": "FC001799",
+   "hallId": "FC001799-01",
+   "seats": 702,
+   "large": true,
+   "child": "N",
+   "cast": "이찬동, 나현우, 이상아, 김지연, 신동우, 한승윤, 고상호 등",
+   "images": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF309153_202612170208276053.jpg",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF309153_202612170208275802.jpg",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF309153_202612170208275601.jpg",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF309153_202612170208275540.jpg"
+   ],
+   "area": "서울특별시",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309153_261217_140827.jpg",
+   "state": "공연예정",
+   "prices": "VIP석 99,000원, R석 77,000원",
+   "times": "화요일 ~ 금요일(19:30), 토요일 ~ 일요일(14:00,19:00), HOL(14:00,19:00)",
+   "runtime": "2시간 30분",
+   "age": "10세 이상",
+   "producer": "(주)연우무대",
+   "company": "(주)연우무대, (주)연우무대",
+   "planner": "(주)연우무대",
+   "host": "(재)예술경영지원센터",
+   "supervisor": "",
+   "license": false,
+   "creative": true,
+   "links": [
+    {
+     "name": "NHN티켓링크",
+     "url": "http://www.ticketlink.co.kr/product/67596"
+    }
+   ],
+   "registeredAt": "2026-12-17 14:08:28",
+   "updatedAt": "2026-12-17 15:00:03.100782"
   },
   {
    "id": "PF308634",
