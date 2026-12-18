@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-18T00:50:14.939Z",
+ "checkedAt": "2026-12-18T13:50:48.557Z",
  "sources": [
   {
    "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18992",
@@ -11,7 +11,7 @@
   },
   {
    "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18994",
-   "status": "review_needed"
+   "status": "verified"
   },
   {
    "url": "https://www.ticketlink.co.kr/help/notice/66808",
@@ -19,7 +19,7 @@
   },
   {
    "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18988",
-   "status": "review_needed"
+   "status": "verified"
   },
   {
    "url": "https://www.ticketlink.co.kr/help/notice/66828",
@@ -35,10 +35,6 @@
   },
   {
    "url": "https://gall.dcinside.com/mini/board/view/?id=theatergoing&no=128098&page=1",
-   "status": "review_needed"
-  },
-  {
-   "url": "https://gall.dcinside.com/mini/board/view/?id=theatergoing&no=128061&page=1",
    "status": "review_needed"
   },
   {
@@ -61,13 +57,13 @@
    "source": "네이버 블로그",
    "query": "뮤지컬 티켓 오픈",
    "status": "checked",
-   "matches": 10
+   "matches": 9
   },
   {
    "source": "네이버 블로그",
    "query": "뮤지컬 캐스팅 스케줄",
    "status": "checked",
-   "matches": 23
+   "matches": 20
   },
   {
    "source": "네이버 웹문서",
@@ -79,7 +75,7 @@
    "source": "네이버 웹문서",
    "query": "뮤지컬 캐스팅 스케줄",
    "status": "checked",
-   "matches": 6
+   "matches": 5
   },
   {
    "url": "https://www.ticketlink.co.kr/help/notice/59492",
@@ -126,11 +122,11 @@
    "status": "review_needed"
   },
   {
-   "url": "https://www.getnews.co.kr/news/articleView.html?idxno=890719",
+   "url": "http://www.joynews24.com/view/2037395",
    "status": "review_needed"
   },
   {
-   "url": "http://www.joynews24.com/view/2037395",
+   "url": "https://www.getnews.co.kr/news/articleView.html?idxno=890719",
    "status": "review_needed"
   },
   {
@@ -159,6 +155,10 @@
   },
   {
    "url": "https://sports.donga.com/life/article/all/20261214/135195260/1",
+   "status": "review_needed"
+  },
+  {
+   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3780878",
    "status": "review_needed"
   }
  ]
