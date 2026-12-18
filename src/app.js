@@ -4,7 +4,7 @@ import {cleanMarkupText,isProductPage,sourceLinkLabel} from './source-content.js
 import { actorMatch } from './actor-search.js?v=20261104-1';
 import { isEligibleShow, readLargeOnly, saveLargeOnly } from './show-filter.js?v=20261104-1';
 import { mountCasting } from './casting.js?v=20261216-1';
-import { mergeOpenings, castingLink, mobileVendorUrl, groupOpenings } from './announcement-links.js?v=20261216-1';
+import { mergeOpenings, castingLink, mobileVendorUrl, groupOpenings } from './announcement-links.js?v=20261218-1';
 import { readFavorites, saveFavorites, favoritesFirst } from './favorites.js?v=20261104-1';
 import { resolveShows, canonicalId } from './manual-shows.js?v=20261104-2';
 import { castingGap, castingGapHtml, naverCastingUrl } from './casting-gap.js?v=20261216-1';

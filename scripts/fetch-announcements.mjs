@@ -1,11 +1,11 @@
 import {searchNaver,searchSources,searchCandidate} from './lib/naver-news.mjs';
 import {isProductPage} from '../src/source-content.js';
 import { isEligibleShow } from '../src/show-filter.js';
-import { isFamilyOpening } from '../src/announcement-links.js';
+import { isFamilyOpening, unlinkIncheonOpening } from '../src/announcement-links.js';
 // 공지 하나를 예매오픈/캐스팅 양쪽으로 분배한다. 비공식 글은 원문 발견·검토용이다.
 import {readFile,writeFile} from 'node:fs/promises';
 import {hash,extractImages,isBlocked} from './lib/source-images.mjs';
-import {plain,relevant,matchShow,officialUrl,linksIn,makeAnnouncement,applyAnnouncements,sectionByClass} from './lib/announcements.mjs';
+import {plain,relevant,matchShow,officialUrl,linksIn,makeAnnouncement,normalizeAnnouncementShow,applyAnnouncements,sectionByClass} from './lib/announcements.mjs';
 import { resolveShows } from '../src/manual-shows.js';
 const ROOT=new URL('../',import.meta.url);
 const read=async(p,f)=>readFile(new URL(p,ROOT),'utf8').then(JSON.parse,()=>f);
@@ -15,7 +15,7 @@ const master=(await read('data/shows.json',{})).shows??[];
 const manualShows=await read('data/shows.manual.json',[]);
 const shows=resolveShows(master,manualShows,await read('data/show-aliases.json',{})).shows.filter(s=>isEligibleShow(s)&&s.to>=new Date(Date.now()+9*3600e3).toISOString().slice(0,10));
 const prior=await read('data/announcements.json',[]);const records=new Map(prior.map(a=>[a.id,a]));
-const openings=(await read('data/openings.json',[])).filter(o=>!isFamilyOpening(o)),notices=await read('data/notices.json',[]);
+const openings=(await read('data/openings.json',[])).map(unlinkIncheonOpening).filter(o=>!isFamilyOpening(o)),notices=await read('data/notices.json',[]);
 const statuses=[];let pageCount=0;
 const maxPages=config.announcements?.maxPagesPerRun??30;
 const today=new Date(Date.now()+9*3600e3).toISOString().slice(0,10);
@@ -27,7 +27,7 @@ function register(input) {
  let a=makeAnnouncement(input,show,config);const old=records.get(a.id);
  if(input.stub&&old) a={...old,openings:a.openings,mt20id:a.mt20id??old.mt20id};
  if(old?.contentHash===a.contentHash) {a.at=old.at;a.performanceFrom??=old.performanceFrom;a.performanceTo??=old.performanceTo;}
- records.set(a.id,a);return a;
+ a=normalizeAnnouncementShow(a);records.set(a.id,a);return a;
 }
 async function get(url,headers={}) {
  await new Promise(r=>setTimeout(r,700));
@@ -115,7 +115,7 @@ if(!process.env.ANNOUNCEMENT_TARGET_ID&&process.env.NAVER_CLIENT_ID&&process.env
 // 이전 버전이 일반 상품페이지에서 잘못 만든 캐스팅 공지를 공개하지 않는다.
 const rejected=new Set();
 for(const a of records.values())if(isProductPage(a.url)&&(a.hasCasting||a.status==='product_page')&&/상품상세|가격 할인정보|취소 및 환불규정/.test(a.excerpt??'')){a.status='product_page';a.hasCasting=false;a.hasSchedule=false;a.excerpt='';rejected.add(a.id);}
-const announcements=[...records.values()].slice(-500);
+const announcements=[...records.values()].map(normalizeAnnouncementShow).slice(-500);
 const result=applyAnnouncements(announcements,openings,notices.filter(n=>!rejected.has(n.announcementId)),await read('data/openings.manual.json',[]));
 // 기존 예매처 공급원이 이후 갱신해도 이 단계가 메타데이터/스케줄 연결을 복원한다.
 const cutoff=new Date(Date.now()+9*3600e3-7*86400e3).toISOString().slice(0,16).replace('T',' ');

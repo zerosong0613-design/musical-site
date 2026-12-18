@@ -1,5 +1,5 @@
 import { isEligibleShow } from '../src/show-filter.js';
-import { isFamilyOpening } from '../src/announcement-links.js';
+import { isFamilyOpening, unlinkIncheonOpening } from '../src/announcement-links.js';
 // 예매처 티켓 오픈 공지 → data/openings.json
 // 멜론티켓·예스24·티켓링크의 공지 목록에서 일시·제목·링크만 가져온다(본문은 가져오지 않는다).
 // KOPIS에 아직 등록되지 않은 작품도 티켓 오픈은 먼저 공지되므로, 작품을 못 맞춰도 목록에는 남긴다.
@@ -115,13 +115,14 @@ function classify(vendor, item) {
   if ((config.excludeKeywords ?? []).some(k => t.includes(k)) || /가족|성탄|산타|인형극/.test(t)) return null;
   if (OTHER_REGIONS.test(t)) return null;
   const name = letters(t);
-  const show = shows.filter(s => bare(s.title).length >= 2 && name.includes(bare(s.title))).sort((a, b) => bare(b.title).length - bare(a.title).length)[0];
-  if (show && !isEligibleShow(show)) return null; // 300석 미만 등 대상 밖으로 확인된 작품
+  const candidate = shows.filter(s => bare(s.title).length >= 2 && name.includes(bare(s.title))).sort((a, b) => bare(b.title).length - bare(a.title).length)[0];
+  const { mt20id } = unlinkIncheonOpening({ ...item, mt20id: candidate?.id ?? null });
+  if (mt20id && !isEligibleShow(candidate)) return null; // 300석 미만 등 대상 밖으로 확인된 작품
   return {
     id: item.id, at: item.at, title: t.replace(/^\[단독판매\]\s*/, ''), vendor,
     round: t.match(/(\d+\s*차|마지막|라스트|추가)\s*티켓\s*오픈/)?.[1].replace(/\s/g, '') ?? '',
     exclusive: /단독/.test(t), presale: /선예매/.test(t),
-    url: item.url, mt20id: show?.id ?? null,
+    url: item.url, mt20id,
   };
 }
 
@@ -143,7 +144,7 @@ for (const [vendor, load] of Object.entries(SOURCES)) {
   }
 }
 
-const openings = [...merged.values()].filter(o => o.at >= cutoff && !isFamilyOpening(o)).sort((a, b) => a.at.localeCompare(b.at) || a.title.localeCompare(b.title, 'ko'));
+const openings = [...merged.values()].map(unlinkIncheonOpening).filter(o => o.at >= cutoff && !isFamilyOpening(o)).sort((a, b) => a.at.localeCompare(b.at) || a.title.localeCompare(b.title, 'ko'));
 await writeFile(new URL('data/openings.json', ROOT), JSON.stringify(openings, null, 1) + '\n');
 console.log(`티켓 오픈 ${openings.length}건 저장`);
 if (failed === Object.keys(SOURCES).length) process.exit(1);

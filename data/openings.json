@@ -378,7 +378,7 @@
   "exclusive": false,
   "presale": false,
   "url": "https://www.ticketlink.co.kr/help/notice/66813",
-  "mt20id": "PF300974",
+  "mt20id": null,
   "auto": "announcement",
   "announcementIds": [
    "announcement-7baecfe5b7a1852c48c5"

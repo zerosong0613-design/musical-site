@@ -1,5 +1,6 @@
 import {cleanMarkupText as plain,isProductPage} from '../../src/source-content.js';
 import { hash } from './source-images.mjs';
+import { unlinkIncheonOpening } from '../../src/announcement-links.js';
 export const relevant = s => /티켓\s*오픈|예매\s*오픈|캐스팅|캐슷|캐스트|스케줄|캐변|casting\s*schedule/i.test(s);
 export {cleanMarkupText as plain} from '../../src/source-content.js';
 const letters=s=>s.replace(/[^\p{L}\p{N}]/gu,'');
@@ -48,9 +49,13 @@ export function makeAnnouncement(input,show,config={}) {
  const supplied=validStamp(input.openingAt)?[{at:input.openingAt,presale:!!input.presale}]:[];
  return {id:input.id??'announcement-'+hash(input.url).slice(0,20),url:input.url,title:input.title??show?.title??'',source:input.source??'',at:input.at??new Date().toISOString(),mt20id:show?.id??null,excerpt:((change||schedule||roster)?available.slice(Math.max(0,available.search(/캐스팅|캐스트|출연진|casting/i))):text).slice(0,140),contentHash:hash(text),status:productOnly?'product_page':trusted&&show?'verified':'review_needed',kind:change?'change':schedule?'schedule':roster?'roster':'opening',hasCasting:change||schedule||roster,hasSchedule:schedule,openings:[...new Map([...details.openings,...supplied].map(o=>[o.at+':'+o.presale,o])).values()],performanceFrom:details.performanceFrom,performanceTo:details.performanceTo,round:input.round??text.match(/(\d+차|마지막|추가|라스트)\s*티켓\s*오픈/)?.[1]??'',vendor,images:input.images??[],officialLinks:input.officialLinks??[]};
 }
+export function normalizeAnnouncementShow(announcement) {
+ const corrected = unlinkIncheonOpening(announcement);
+ return corrected === announcement ? corrected : { ...corrected, status: 'review_needed' };
+}
 export function applyAnnouncements(announcements,previous,notices,manual=[]) {
- const openings=new Map(previous.map(o=>[o.id,{...o}]));const cast=new Map(notices.map(n=>[n.id,n]));
- for(const a of announcements.filter(a=>a.status==='verified')) {
+ const openings=new Map(previous.map(unlinkIncheonOpening).map(o=>[o.id,{...o}]));const cast=new Map(notices.map(n=>[n.id,n]));
+ for(const a of announcements.map(normalizeAnnouncementShow).filter(a=>a.status==='verified'&&a.mt20id)) {
   for(const item of a.openings) {
    // 동일 작품·시각·예매처·선예매만 합친다. 별도의 예매처/선예매는 보존한다.
    const matches=[...openings.values()].filter(o=>o.mt20id===a.mt20id&&o.at===item.at&&o.vendor===a.vendor&&!!o.presale===item.presale);

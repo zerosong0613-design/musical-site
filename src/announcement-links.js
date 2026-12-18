@@ -34,7 +34,17 @@ export function isFamilyOpening({ id, title }) {
   || FAMILY_PRODUCTIONS.some(known => name.includes(known));
 }
 
+// 인천 티켓링크 공지를 서울 광림아트센터 공연(PF300974)에 연결하지 않는다.
+export function unlinkIncheonOpening(record) {
+ if (record.mt20id !== 'PF300974') return record;
+ const id = record.id ?? '';
+ const known = id === 'ticketlink-66813' || id === 'announcement-7baecfe5b7a1852c48c5'
+  || /^https:\/\/(?:[\w-]+\.)?ticketlink\.co\.kr\/help\/notice\/66813\/?(?:[?#]|$)/.test(record.url ?? '');
+ return known ? { ...record, mt20id: null } : record;
+}
+
 export function mergeOpenings(auto,manual) {
+ auto=auto.map(unlinkIncheonOpening);manual=manual.map(unlinkIncheonOpening);
  const key=o=>`${o.mt20id??o.id}|${o.at}|${o.vendor}|${!!o.presale}`;
  const result=new Map(auto.map(o=>[key(o),o]));for(const o of manual)result.set(key(o),o);
  return [...result.values()].filter(o=>!isFamilyOpening(o)).sort((a,b)=>a.at.localeCompare(b.at));
