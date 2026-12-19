@@ -351,7 +351,7 @@
  "https://ticket.yes24.com/Notice": {
   "checkedAt": "2026-12-19",
   "status": "verified",
-  "contentHash": "63d3caeaeda7a8b5a9f7ba3162268f32d5aa2f897dff4478d6f34b85ef453189"
+  "contentHash": "0b2808b448fe4d758da088350b94a2478368b925c2b25464b2556aba1a58ca02"
  },
  "https://blog.naver.com/musiiiical/224443206779": {
   "checkedAt": "2026-10-18",
@@ -4574,32 +4574,32 @@
  "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18988": {
   "checkedAt": "2026-12-19",
   "status": "verified",
-  "contentHash": "d1eb4ead9a822624e5428c041a4b6532c9456b0aab9afa12ad2f37e09eb2bd79"
+  "contentHash": "7c2d11ea43edf78b6e83e6602bb05095bf80320a7ce036f14b5a052df5ffde4f"
  },
  "https://www.sportsseoul.com/news/read/1656458?ref=naver": {
   "checkedAt": "2026-12-19",
   "status": "review_needed",
-  "contentHash": "735478f8487db9db288a13bc78a9e9a56018505cb968b109466417946cff44b3"
+  "contentHash": "81082220c47c853cc398073a274e3219d7c24b256034591395506849806cee07"
  },
  "https://sports.donga.com/life/article/all/20261214/135195260/1": {
   "checkedAt": "2026-12-19",
   "status": "review_needed",
-  "contentHash": "2a0b6347761b9c4e0d87239617c1278fd624dd969fd755fe2f6fd9f13788b595"
+  "contentHash": "e98b749a4a61bfca466b48d37b45045051b400e0d5eefeca08dbcfbd10868187"
  },
  "https://www.gukjenews.com/news/articleView.html?idxno=3780878": {
   "checkedAt": "2026-12-19",
   "status": "review_needed",
-  "contentHash": "ab94904961a97e962957ab0c27ca7c2867d66a646284a9e1bd4083955a262a7b"
+  "contentHash": "e94296bd3f1cdcd5f03e91596a5a8ada6d794ccf1523cf9379c3892c8b338b9b"
  },
  "https://www.gukjenews.com/news/articleView.html?idxno=3780870": {
   "checkedAt": "2026-12-19",
   "status": "review_needed",
-  "contentHash": "68f5287585dc1b4775f84ba99fc773b95ea0b76ea25e9665a74229833ddd3c3b"
+  "contentHash": "d18538c09da6a0f886b197078657f59410a225fa948190819a6daa16e10d428c"
  },
  "http://www.stoo.com/article.php?aid=110355438675": {
   "checkedAt": "2026-12-19",
   "status": "review_needed",
-  "contentHash": "2e287c33d652e591ffdf1ea1b165130a51f18986e6224cf9216d0356011d93f8"
+  "contentHash": "0350741d467971ab9c073ca3dece1dc8d975aa4b2f121864d2b7854fad286c41"
  },
  "https://www.bntnews.co.kr/article/view/bnt202612140123": {
   "checkedAt": "2026-12-15",
@@ -4634,7 +4634,7 @@
  "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18991": {
   "checkedAt": "2026-12-19",
   "status": "review_needed",
-  "contentHash": "ee1bdd672b211d25ae04240ddad5828d16efcfad58806e1f1bcb4268205e8eaa"
+  "contentHash": "362eabceae690d895404141ff899a01145ee5924d83cd3317c29477821138674"
  },
  "https://gall.dcinside.com/mini/board/view/?id=theatergoing&no=128098&page=1": {
   "checkedAt": "2026-12-19",
@@ -4649,17 +4649,17 @@
  "https://www.gukjenews.com/news/articleView.html?idxno=3782644": {
   "checkedAt": "2026-12-19",
   "status": "review_needed",
-  "contentHash": "8121440f6f1e13906b0c8480a61d219b0d699385d5e7fe87b472358c31e883b9"
+  "contentHash": "822bf959f0aa7234c73204549436dfbd9ae66ca7426870a8f1c2c5fb3d936d7d"
  },
  "https://www.gukjenews.com/news/articleView.html?idxno=3782641": {
   "checkedAt": "2026-12-19",
   "status": "review_needed",
-  "contentHash": "e6813c3b4683ac65e2c113b2798a1944dfe6ad46e628c8b8d76df56d3129328b"
+  "contentHash": "7ccfdf6fcb4de5e5a6f9bbfaa72f69b3ea4876cbdf1f6501d7c6438fb89d3a96"
  },
  "https://www.getnews.co.kr/news/articleView.html?idxno=890719": {
   "checkedAt": "2026-12-19",
   "status": "review_needed",
-  "contentHash": "5897bd26f2bcdc109d997b014d960994e9fd6456981bec403e4980cddb6db7ae"
+  "contentHash": "6eab75aefb1953768e7c468791282a6f0b35e015ad79883b303c63df31852bd8"
  },
  "http://www.joynews24.com/view/2037395": {
   "checkedAt": "2026-12-19",
@@ -4679,7 +4679,7 @@
  "https://www.slist.kr/news/articleView.html?idxno=789855": {
   "checkedAt": "2026-12-19",
   "status": "review_needed",
-  "contentHash": "890a8252eee5338cb59abfba1a481231ab29f8e2fb317ec04bf64b052d666d0c"
+  "contentHash": "fb48a3c55a9299b031df47cadf67848d9dd113d5aeedd40070c806f4890fb10d"
  },
  "https://www.bntnews.co.kr/article/view/bnt202612150103": {
   "checkedAt": "2026-12-19",
@@ -4689,7 +4689,7 @@
  "https://www.slist.kr/news/articleView.html?idxno=789833": {
   "checkedAt": "2026-12-19",
   "status": "review_needed",
-  "contentHash": "9646d57e2af9312cebdb6de7bac1ff4206b105c401fd11f878eb182795e23ae4"
+  "contentHash": "46da7e664e1e9e040da2143a0496a3740e0f7027f584d1f2b124259329bc3542"
  },
  "https://www.ticketlink.co.kr/help/notice/66813": {
   "checkedAt": "2026-12-17",
@@ -4699,7 +4699,7 @@
  "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18994": {
   "checkedAt": "2026-12-19",
   "status": "verified",
-  "contentHash": "a19f5aee3b8a9f08364c6d45852e31ad4c6a2249ff9aace6199018c4d91fe6ed"
+  "contentHash": "2ea7ef68f445b9269280190d0687e332a0e2933747e385ae689b57460fd82ce0"
  },
  "https://www.ticketlink.co.kr/help/notice/66808": {
   "checkedAt": "2026-12-19",
