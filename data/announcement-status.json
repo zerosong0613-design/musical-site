@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-19T06:10:47.024Z",
+ "checkedAt": "2026-12-19T13:14:22.980Z",
  "sources": [
   {
    "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18994",
@@ -49,13 +49,13 @@
    "source": "네이버 블로그",
    "query": "뮤지컬 티켓 오픈",
    "status": "checked",
-   "matches": 7
+   "matches": 4
   },
   {
    "source": "네이버 블로그",
    "query": "뮤지컬 캐스팅 스케줄",
    "status": "checked",
-   "matches": 22
+   "matches": 20
   },
   {
    "source": "네이버 웹문서",
@@ -106,19 +106,19 @@
    "status": "review_needed"
   },
   {
-   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3782641",
-   "status": "review_needed"
-  },
-  {
    "url": "https://www.gukjenews.com/news/articleView.html?idxno=3782644",
    "status": "review_needed"
   },
   {
-   "url": "https://www.getnews.co.kr/news/articleView.html?idxno=890719",
+   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3782641",
    "status": "review_needed"
   },
   {
    "url": "http://www.joynews24.com/view/2037395",
+   "status": "review_needed"
+  },
+  {
+   "url": "https://www.getnews.co.kr/news/articleView.html?idxno=890719",
    "status": "review_needed"
   },
   {
