@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T00:46:45.120Z",
+ "generatedAt": "2026-12-19T00:41:34.856Z",
  "source": "(재)예술경영지원센터 공연예술통합전산망(www.kopis.or.kr)",
  "criteria": {
   "regions": [
@@ -80,11 +80,11 @@
     },
     {
      "name": "타임티켓",
-     "url": "https://www.timeticket.co.kr/index.php?number=4352"
+     "url": "https://timeticket.co.kr/product/4352"
     }
    ],
    "registeredAt": "2021-04-23 10:52:47",
-   "updatedAt": "2026-12-16 13:16:14"
+   "updatedAt": "2026-12-18 14:36:43"
   },
   {
    "id": "PF235543",
@@ -491,7 +491,7 @@
    "id": "PF251017",
    "title": "터치 파이브 (TOUCH FIVE)",
    "from": "2024-11-08",
-   "to": "2026-12-31",
+   "to": "2027-02-28",
    "openrun": true,
    "venue": "TOUCH FIVE 전용관 (TOUCH FIVE 전용관)",
    "venueId": "FC004129",
@@ -540,7 +540,7 @@
     }
    ],
    "registeredAt": "2024-10-11 10:20:00",
-   "updatedAt": "2026-11-19 15:18:52"
+   "updatedAt": "2026-12-18 13:29:50"
   },
   {
    "id": "PF259779",
@@ -766,7 +766,7 @@
    "id": "PF267104",
    "title": "슬립노모어 서울",
    "from": "2025-07-24",
-   "to": "2026-12-31",
+   "to": "2027-01-31",
    "openrun": true,
    "venue": "매키탄 호텔 (공연장)",
    "venueId": "FC004391",
@@ -807,7 +807,7 @@
     }
    ],
    "registeredAt": "2025-06-13 10:36:11",
-   "updatedAt": "2026-12-17 13:52:57"
+   "updatedAt": "2026-12-18 10:59:16"
   },
   {
    "id": "PF273014",
@@ -3323,45 +3323,6 @@
    "updatedAt": "2026-12-03 14:00:53"
   },
   {
-   "id": "PF308520",
-   "title": "녹녹 (KNOCK KNOCK)",
-   "from": "2026-12-18",
-   "to": "2026-12-18",
-   "openrun": false,
-   "venue": "서울대학교 (인문소극장)",
-   "venueId": "FC002611",
-   "hallId": "FC002611-04",
-   "seats": 115,
-   "large": false,
-   "child": "N",
-   "cast": "박세은, 김시안, 박소민, 김한휘",
-   "images": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308520_202612080322217460.png"
-   ],
-   "area": "서울특별시",
-   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308520_261208_152221.png",
-   "state": "공연중",
-   "prices": "전석 15,000원",
-   "times": "금요일(20:00)",
-   "runtime": "1시간 20분",
-   "age": "만 8세 이상",
-   "producer": "",
-   "company": "Studio Bamzo(스튜디오 밤조)",
-   "planner": "Studio Bamzo(스튜디오 밤조)",
-   "host": "",
-   "supervisor": "",
-   "license": false,
-   "creative": true,
-   "links": [
-    {
-     "name": "네이버N예약",
-     "url": "https://booking.naver.com/booking/5/bizes/1791541"
-    }
-   ],
-   "registeredAt": "2026-12-08 15:22:22",
-   "updatedAt": "2026-12-09 18:00:03.075104"
-  },
-  {
    "id": "PF301439",
    "title": "광화문 연가 [인천]",
    "from": "2026-12-19",
@@ -3381,7 +3342,7 @@
    ],
    "area": "인천광역시",
    "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF301439_260921_143643.gif",
-   "state": "공연예정",
+   "state": "공연중",
    "prices": "VIP석 158,000원, R석 138,000원, S석 110,000원, A석 88,000원",
    "times": "토요일 ~ 일요일(14:00,18:30)",
    "runtime": "2시간 35분",
@@ -3432,7 +3393,7 @@
    ],
    "area": "서울특별시",
    "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306492_261116_132318.jpg",
-   "state": "공연예정",
+   "state": "공연중",
    "prices": "VIP석 70,000원, R석 50,000원",
    "times": "화요일 ~ 금요일(19:30), 토요일(15:00,19:00), 일요일(14:00,18:00)",
    "runtime": "1시간 30분",
@@ -3479,7 +3440,7 @@
    ],
    "area": "서울특별시",
    "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308575_261209_133546.gif",
-   "state": "공연예정",
+   "state": "공연중",
    "prices": "전석 30,000원",
    "times": "토요일(14:00,18:00), 일요일(16:00)",
    "runtime": "1시간 20분",
@@ -3523,7 +3484,7 @@
    ],
    "area": "경기도",
    "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305395_261104_105402.gif",
-   "state": "공연예정",
+   "state": "공연중",
    "prices": "전석 20,000원",
    "times": "토요일(15:00,18:00)",
    "runtime": "1시간 40분",
@@ -3562,7 +3523,7 @@
    ],
    "area": "경기도",
    "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305920_261110_103251.jpg",
-   "state": "공연예정",
+   "state": "공연중",
    "prices": "전석 30,000원",
    "times": "토요일(14:00,18:30)",
    "runtime": "2시간 45분",
@@ -3606,7 +3567,7 @@
    ],
    "area": "서울특별시",
    "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308371_261207_150331.jpg",
-   "state": "공연예정",
+   "state": "공연중",
    "prices": "전석 5,000원",
    "times": "토요일(16:00)",
    "runtime": "1시간 50분",
@@ -3646,7 +3607,7 @@
    ],
    "area": "서울특별시",
    "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307109_261120_144613.gif",
-   "state": "공연예정",
+   "state": "공연중",
    "prices": "전석 40,000원",
    "times": "화요일 ~ 금요일(20:00), 토요일(15:00,19:00), 일요일(14:00,18:00), HOL(14:00,18:00)",
    "runtime": "1시간 20분",
@@ -3687,7 +3648,7 @@
    ],
    "area": "서울특별시",
    "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306851_261118_152353.jpg",
-   "state": "공연예정",
+   "state": "공연중",
    "prices": "R석 70,000원, S석 50,000원",
    "times": "화요일(20:00), 수요일(16:00,20:00), 목요일 ~ 금요일(20:00), 토요일(15:00,19:00), 일요일(14:00,18:00), HOL(14:00,18:00)",
    "runtime": "1시간 30분",
@@ -3718,7 +3679,7 @@
     }
    ],
    "registeredAt": "2026-11-18 15:23:53",
-   "updatedAt": "2026-12-03 11:28:01"
+   "updatedAt": "2026-12-18 09:52:38"
   },
   {
    "id": "PF308669",
@@ -4461,6 +4422,45 @@
    ],
    "registeredAt": "2026-11-09 12:38:10",
    "updatedAt": "2026-11-09 15:00:03.078038"
+  },
+  {
+   "id": "PF309230",
+   "title": "필로우맨",
+   "from": "2026-12-26",
+   "to": "2026-12-27",
+   "openrun": false,
+   "venue": "남산예술센터 드라마센터 (남산예술센터 드라마센터)",
+   "venueId": "FC003448",
+   "hallId": "FC003448-01",
+   "seats": 473,
+   "large": false,
+   "child": "N",
+   "cast": "박정윤, 김예린, 이세중, 손승우, 최하영, 남다현, 신현우",
+   "images": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF309230_202612181139021450.jpg"
+   ],
+   "area": "서울특별시",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309230_261218_113902.png",
+   "state": "공연예정",
+   "prices": "전석무료",
+   "times": "토요일(19:00), 일요일(13:00,19:00)",
+   "runtime": "2시간 45분",
+   "age": "15세 이상",
+   "producer": "(주)EMK뮤지컬컴퍼니",
+   "company": "(주)EMK뮤지컬컴퍼니, 서울예술대학교 공연학부",
+   "planner": "서울예술대학교 공연학부",
+   "host": "서울예술대학교 공연학부",
+   "supervisor": "서울예술대학교 공연학부",
+   "license": false,
+   "creative": true,
+   "links": [
+    {
+     "name": "NHN티켓링크",
+     "url": "http://www.ticketlink.co.kr/product/67561"
+    }
+   ],
+   "registeredAt": "2026-12-18 11:39:02",
+   "updatedAt": "2026-12-18 15:00:03.142522"
   },
   {
    "id": "PF307975",
