@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T00:41:34.856Z",
+ "generatedAt": "2026-12-19T23:57:37.998Z",
  "source": "(재)예술경영지원센터 공연예술통합전산망(www.kopis.or.kr)",
  "criteria": {
   "regions": [
@@ -949,50 +949,6 @@
    ],
    "registeredAt": "2026-03-06 17:39:31",
    "updatedAt": "2026-12-17 13:55:30"
-  },
-  {
-   "id": "PF285591",
-   "title": "저항: 찬송이 된 사람들",
-   "from": "2026-04-10",
-   "to": "2026-12-19",
-   "openrun": false,
-   "venue": "광야아트센터 (광야아트센터)",
-   "venueId": "FC002226",
-   "hallId": "FC002226-01",
-   "seats": 216,
-   "large": false,
-   "child": "N",
-   "cast": "홍금단, 이재경, 박효정, 최예림, 이하은, 김소리, 장선아 등",
-   "images": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF285591_202604030427243810.jpg",
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF285591_202604030428571390.jpg"
-   ],
-   "area": "서울특별시",
-   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF285591_260403_162724.jpg",
-   "state": "공연중",
-   "prices": "일반석 50,000원, 발코니석 35,000원, 시야제한석 35,000원",
-   "times": "월요일 ~ 화요일(19:30), 수요일(14:00), 금요일(19:30), 토요일(14:00,18:00), HOL(14:00,18:00)",
-   "runtime": "1시간 55분",
-   "age": "만 7세 이상",
-   "producer": "300용사, 광야아트미니스트리",
-   "company": "300용사, 광야아트미니스트리, 아티스컴퍼니 (문화동행 아티스)",
-   "planner": "아티스컴퍼니 (문화동행 아티스)",
-   "host": "",
-   "supervisor": "극단 광야",
-   "license": false,
-   "creative": true,
-   "links": [
-    {
-     "name": "광야아트센터",
-     "url": "http://stgwangya.moonhwain.kr/rsvc/rsv_pm.html?b_id=stgwangya&p_idx=1065"
-    },
-    {
-     "name": "나눔티켓",
-     "url": "https://www.nanumticket.or.kr/pe/detail.html?p_marking=&p_new=&start2=0&page_no2=1&p_idx=13818"
-    }
-   ],
-   "registeredAt": "2026-02-23 14:52:10",
-   "updatedAt": "2026-09-28 14:03:11"
   },
   {
    "id": "PF291533",
@@ -3466,129 +3422,6 @@
    "updatedAt": "2026-12-10 11:14:15"
   },
   {
-   "id": "PF305395",
-   "title": "바둑이와 세리 [용인]",
-   "from": "2026-12-19",
-   "to": "2026-12-19",
-   "openrun": false,
-   "venue": "용인문화예술원 (마루홀)",
-   "venueId": "FC000664",
-   "hallId": "FC000664-01",
-   "seats": 290,
-   "large": false,
-   "child": "N",
-   "cast": "신성하, 여정윤, 조재령, 성석현, 정애연, 구현소, 류창우 등",
-   "images": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF305395_202611041051385861.jpg",
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF305395_202611041051385790.jpg"
-   ],
-   "area": "경기도",
-   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305395_261104_105402.gif",
-   "state": "공연중",
-   "prices": "전석 20,000원",
-   "times": "토요일(15:00,18:00)",
-   "runtime": "1시간 40분",
-   "age": "만 7세 이상",
-   "producer": "바둑이와세리 주식회사",
-   "company": "(재)용인문화재단, 바둑이와세리 주식회사",
-   "planner": "(재)용인문화재단",
-   "host": "",
-   "supervisor": "",
-   "license": false,
-   "creative": true,
-   "links": [
-    {
-     "name": "놀유니버스",
-     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015603"
-    }
-   ],
-   "registeredAt": "2026-11-04 10:51:39",
-   "updatedAt": "2026-11-04 15:00:03.081636"
-  },
-  {
-   "id": "PF305920",
-   "title": "빨래 [평택 남부]",
-   "from": "2026-12-19",
-   "to": "2026-12-19",
-   "openrun": false,
-   "venue": "평택시남부문예회관 (대공연장)",
-   "venueId": "FC000934",
-   "hallId": "FC000934-01",
-   "seats": 606,
-   "large": true,
-   "child": "N",
-   "cast": "장혜민, 류석호, 강나리, 백지예, 김영환, 박준성, 박존정민 등",
-   "images": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF305920_202611101032515150.jpg"
-   ],
-   "area": "경기도",
-   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305920_261110_103251.jpg",
-   "state": "공연중",
-   "prices": "전석 30,000원",
-   "times": "토요일(14:00,18:30)",
-   "runtime": "2시간 45분",
-   "age": "만 13세 이상",
-   "producer": "(주)씨에이치수박",
-   "company": "(재)평택시문화재단, (주)씨에이치수박",
-   "planner": "(재)평택시문화재단",
-   "host": "(재)평택시문화재단",
-   "supervisor": "(재)평택시문화재단, (주)씨에이치수박",
-   "license": false,
-   "creative": true,
-   "links": [
-    {
-     "name": "네이버N예약",
-     "url": "https://booking.naver.com/booking/12/bizes/1775204"
-    },
-    {
-     "name": "예스24",
-     "url": "https://ticket.yes24.com/Perf/60974"
-    }
-   ],
-   "registeredAt": "2026-11-10 10:32:52",
-   "updatedAt": "2026-11-11 12:38:13"
-  },
-  {
-   "id": "PF308371",
-   "title": "서초 송년음악회: 크리스마스 in 서초",
-   "from": "2026-12-19",
-   "to": "2026-12-19",
-   "openrun": false,
-   "venue": "서초문화예술회관(구. 서초구민회관) (아트홀(대강당))",
-   "venueId": "FC001485",
-   "hallId": "FC001485-01",
-   "seats": 690,
-   "large": true,
-   "child": "N",
-   "cast": "마이클 리, 백형훈, 임정모, 윤형렬, 박혜민 등",
-   "images": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308371_202612070303319531.jpg",
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308371_202612070303319320.jpg"
-   ],
-   "area": "서울특별시",
-   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308371_261207_150331.jpg",
-   "state": "공연중",
-   "prices": "전석 5,000원",
-   "times": "토요일(16:00)",
-   "runtime": "1시간 50분",
-   "age": "전체 관람가",
-   "producer": "",
-   "company": "서초문화예술회관",
-   "planner": "서초문화예술회관",
-   "host": "서초구청",
-   "supervisor": "서초구청",
-   "license": false,
-   "creative": false,
-   "links": [
-    {
-     "name": "예스24",
-     "url": "https://ticket.yes24.com/Perf/61456"
-    }
-   ],
-   "registeredAt": "2026-12-07 15:03:32",
-   "updatedAt": "2026-12-07 18:00:03.049566"
-  },
-  {
    "id": "PF307109",
    "title": "카라마조프 패러다임",
    "from": "2026-12-19",
@@ -3699,7 +3532,7 @@
    ],
    "area": "경기도",
    "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308669_261210_132832.jpg",
-   "state": "공연예정",
+   "state": "공연중",
    "prices": "전석 20,000원",
    "times": "일요일(15:00)",
    "runtime": "1시간 40분",
@@ -3742,7 +3575,7 @@
    ],
    "area": "경기도",
    "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308902_261214_144904.jpg",
-   "state": "공연예정",
+   "state": "공연중",
    "prices": "전석무료",
    "times": "일요일(17:00)",
    "runtime": "2시간 15분",
