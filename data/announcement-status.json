@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-21T00:33:47.063Z",
+ "checkedAt": "2026-12-21T07:15:25.566Z",
  "sources": [
   {
    "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18994",
@@ -14,11 +14,27 @@
    "status": "verified"
   },
   {
+   "url": "https://www.ticketlink.co.kr/help/notice/66855",
+   "status": "verified"
+  },
+  {
+   "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=19013",
+   "status": "review_needed"
+  },
+  {
    "url": "https://www.ticketlink.co.kr/help/notice/66828",
    "status": "verified"
   },
   {
    "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18991",
+   "status": "review_needed"
+  },
+  {
+   "url": "https://www.ticketlink.co.kr/help/notice/66860",
+   "status": "verified"
+  },
+  {
+   "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=19016",
    "status": "review_needed"
   },
   {
@@ -37,7 +53,7 @@
    "source": "네이버 뉴스",
    "query": "뮤지컬 티켓 오픈",
    "status": "checked",
-   "matches": 18
+   "matches": 10
   },
   {
    "source": "네이버 뉴스",
@@ -49,13 +65,13 @@
    "source": "네이버 블로그",
    "query": "뮤지컬 티켓 오픈",
    "status": "checked",
-   "matches": 6
+   "matches": 4
   },
   {
    "source": "네이버 블로그",
    "query": "뮤지컬 캐스팅 스케줄",
    "status": "checked",
-   "matches": 16
+   "matches": 14
   },
   {
    "source": "네이버 웹문서",
@@ -138,28 +154,12 @@
    "status": "review_needed"
   },
   {
-   "url": "https://www.sportsseoul.com/news/read/1656458?ref=naver",
-   "status": "review_needed"
-  },
-  {
-   "url": "https://sports.donga.com/life/article/all/20261214/135195260/1",
-   "status": "review_needed"
-  },
-  {
-   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3780878",
-   "status": "review_needed"
-  },
-  {
-   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3780870",
-   "status": "review_needed"
-  },
-  {
-   "url": "http://www.stoo.com/article.php?aid=110355438675",
+   "url": "https://mhnse.com/news/articleView.html?idxno=1740195",
    "status": "fetch_failed"
   },
   {
-   "url": "https://www.bntnews.co.kr/article/view/bnt202612140123",
-   "status": "fetch_failed"
+   "url": "http://www.stoo.com/article.php?aid=110399333580",
+   "status": "review_needed"
   }
  ]
 }
