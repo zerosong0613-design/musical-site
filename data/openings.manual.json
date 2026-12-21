@@ -50,5 +50,52 @@
     "presale": false,
     "url": "https://www.ticketlink.co.kr/help/notice/66726",
     "mt20id": "PF308269"
+  },
+  {
+    "id": "frozen-mon-20261222",
+    "at": "2026-12-22 12:00",
+    "title": "뮤지컬 〈겨울왕국〉 마지막 MON 뉴스레터 회원 선예매",
+    "vendor": "제작사 공식",
+    "round": "마지막",
+    "exclusive": false,
+    "presale": true,
+    "url": "https://www.frozenthemusical.co.kr/Tickets/Seoul",
+    "mt20id": "PF292160",
+    "performanceFrom": "2027-02-02",
+    "performanceTo": "2027-03-01"
+  },
+  {
+    "id": "nol-26007416",
+    "at": "2026-12-23 14:00",
+    "title": "뮤지컬 〈겨울왕국〉 한국 초연 (FROZEN The Musical) 마지막 티켓오픈",
+    "vendor": "NOL 티켓",
+    "round": "마지막",
+    "exclusive": false,
+    "presale": false,
+    "url": "https://nol.yanolja.com/ticket/products/26007416",
+    "mt20id": "PF292160",
+    "auto": "announcement",
+    "announcementIds": [
+      "announcement-c1970e10d6cd64c8c11e"
+    ],
+    "performanceFrom": "2027-02-02",
+    "performanceTo": "2027-03-01"
+  },
+  {
+    "id": "yes24-18988",
+    "at": "2026-12-23 14:00",
+    "title": "뮤지컬 <겨울왕국> 한국 초연-마지막 티켓오픈 안내",
+    "vendor": "예스24",
+    "round": "마지막",
+    "exclusive": false,
+    "presale": false,
+    "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18988",
+    "mt20id": "PF292160",
+    "auto": "announcement",
+    "announcementIds": [
+      "announcement-9e9404904e58968dd6b9"
+    ],
+    "performanceFrom": "2027-02-02",
+    "performanceTo": "2027-03-01"
   }
 ]
