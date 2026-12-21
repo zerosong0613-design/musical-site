@@ -538,5 +538,16 @@
   "presale": false,
   "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=19014",
   "mt20id": null
+ },
+ {
+  "id": "nol-26017969",
+  "at": "2027-01-06 15:00",
+  "title": "뮤지컬 〈브라더스 까라마조프〉 티켓오픈",
+  "vendor": "NOL 티켓",
+  "round": "",
+  "exclusive": false,
+  "presale": false,
+  "url": "https://nol.yanolja.com/ticket/products/26017969",
+  "mt20id": null
  }
 ]
