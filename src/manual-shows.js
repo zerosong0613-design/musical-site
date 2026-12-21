@@ -3,7 +3,7 @@
 // 한쪽은 KOPIS 번호, 다른 쪽은 임시 번호로 같은 작품을 가리키게 되기 때문이다.
 
 // 괄호·기호·공백을 빼고 글자만 비교한다.
-const letters = s => String(s ?? '').replace(/[^\p{L}\p{N}]/gu, '');
+export const letters = s => String(s ?? '').replace(/[^\p{L}\p{N}]/gu, '');
 const overlaps = (a, b) => !a.from || !a.to || !b.from || !b.to || (a.from <= b.to && b.from <= a.to);
 
 // 직접 넣은 작품에 해당하는 KOPIS 작품. 제목이 같고, 여러 편이면 기간이 겹치는 쪽을 고른다.

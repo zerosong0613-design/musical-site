@@ -4,7 +4,7 @@
 import { readFile, writeFile, mkdir, rm, cp, readdir } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { isEligibleShow } from '../src/show-filter.js';
-import { resolveShows, canonicalId } from '../src/manual-shows.js';
+import { resolveShows, canonicalId, letters } from '../src/manual-shows.js';
 import { castingGap, castingGapHtml, naverCastingUrl } from '../src/casting-gap.js';
 import { mergeOpenings, castingLink, groupOpenings } from '../src/announcement-links.js';
 import { venueName } from '../src/venue.js';
@@ -360,13 +360,49 @@ await emit('about.html', page({
   </article>`,
 }));
 
+// 끝난 공연은 기존 주소로만 접근할 수 있는 기록으로 둔다.
+const archived = new Map((await read('data/ended-shows.json', { shows: [] })).shows.map(s => [s.id, s]));
+const redirectSources = new Map([...Object.entries(knownAliases), ...aliases]);
+const activeIds = new Set(shows.map(s => s.id));
+const showNameKey = title => letters(String(title ?? '').normalize('NFKC').replace(/\[[^\]]*\]/g, ''));
+for (const [id, record] of archived) {
+  if (!/^PF\d+$/.test(id) || activeIds.has(id)
+      || (redirectSources.has(id) && (activeIds.has(redirectSources.get(id)) || archived.has(redirectSources.get(id))))) continue;
+  const s = { ...record, venue: venueName(record.venue), poster: safeUrl(record.poster) || safeUrl(posters[id]?.url) };
+  const key = showNameKey(s.title);
+  const replacement = key && [...now, ...soon].find(candidate => showNameKey(candidate.title) === key);
+  const ended = `이 공연은 ${dot(s.to)}에 끝났어요.`;
+  const rows = [
+    ['기간', `${dot(s.from)} ~ ${dot(s.to)}`],
+    ['공연장', s.venue + (s.seats ? ` · ${Number(s.seats).toLocaleString()}석` : '')],
+    ['출연진', s.cast], ['공연 시간', s.times], ['가격', s.prices],
+    ['러닝타임', s.runtime], ['관람 연령', s.age], ['제작', s.producer || s.company],
+  ].filter(([, value]) => value);
+  await emit(`show/${id}.html`, page({
+    path: showPath(id), title: `${s.title} 공연 정보 | ${SITE_NAME}`,
+    description: `${s.title}. ${ended} ${s.venue} 공연 기록.`, image: s.poster || undefined,
+    ld: [{ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: [
+      { '@type': 'ListItem', position: 1, name: SITE_NAME, item: SITE + '/' },
+      { '@type': 'ListItem', position: 2, name: s.title, item: SITE + showPath(id) },
+    ] }],
+    body: `<article data-ended-show="${id}">
+    <div class="note"><strong>${esc(ended)}</strong>
+      ${replacement ? `<p><a href="${showPath(replacement.id)}">지금 공연 중인 ${esc(replacement.title)} 보기 →</a></p>` : ''}
+    </div>
+    <section class="detail">${posterBox(s, 'high')}<div><h1>${esc(s.title)}</h1>
+      <dl>${rows.map(([label, value]) => `<dt>${label}</dt><dd>${esc(value)}</dd>`).join('')}</dl>
+    </div></section>
+    <p><a class="back" href="/">← 지금 공연 중인 작품 보기</a></p></article>`,
+  }));
+}
+
 // 4) 없는 주소: 앱이 "작품을 찾을 수 없습니다"를 보여 주되 검색엔진에는 올리지 않는다
 await emit('404.html', page({ path: '/404', title: `페이지를 찾을 수 없습니다 | ${SITE_NAME}`, description: '요청한 페이지가 없습니다.', noindex: true,
-  body: '<p class="empty">페이지를 찾을 수 없습니다. 공연이 끝나 목록에서 빠졌을 수 있습니다. <a href="/">작품 목록으로</a></p>' }));
+  body: '<p class="empty" data-show-not-found>페이지를 찾을 수 없습니다. 공연이 끝나 목록에서 빠졌을 수 있습니다. <a href="/">작품 목록으로</a></p>' }));
 
 // 4-1) 예전 임시 번호 주소(/show/PFX…)는 KOPIS 작품 페이지로 보낸다. 공유된 링크가 끊기지 않게 한다.
-for (const [from, to] of new Map([...Object.entries(knownAliases), ...aliases])) {
-  const target = shows.find(s => s.id === to);
+for (const [from, to] of redirectSources) {
+  const target = shows.find(s => s.id === to) ?? archived.get(to);
   if (!target || shows.some(s => s.id === from)) continue;
   const url = SITE + showPath(to);
   await emit(`show/${from}.html`, `<!doctype html><html lang="ko"><head><meta charset="utf-8"><title>${esc(target.title)} | ${SITE_NAME}</title>

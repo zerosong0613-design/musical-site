@@ -3,6 +3,7 @@
 // 실패하면 아무것도 쓰지 않고 종료한다(이전 JSON 유지).
 import { readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
+import { reconcileEndedShows } from '../src/ended-shows.js';
 
 const ROOT = new URL('../', import.meta.url);
 try { process.loadEnvFile(fileURLToPath(new URL('.env', ROOT))); } catch {}
@@ -158,7 +159,29 @@ const out = {
   criteria: { regions: config.regions, minSeats: config.minSeats, excludeChildren: true },
   shows,
 };
+// API 조회가 모두 성공한 뒤에만 이전 목록과 보관 데이터를 옮긴다.
+async function readSnapshot(path) {
+  try {
+    const snapshot = JSON.parse(await readFile(new URL(path, ROOT), 'utf8'));
+    if (!Array.isArray(snapshot.shows)) throw new Error(`잘못된 공연 스냅샷: ${path}`);
+    return snapshot.shows;
+  } catch (error) {
+    if (error.code === 'ENOENT') return [];
+    throw error;
+  }
+}
+const previous = await readSnapshot('data/shows.json');
+const archived = await readSnapshot('data/ended-shows.json');
+const today = new Date(Date.parse(out.generatedAt) + 9 * 3600e3).toISOString().slice(0, 10);
+const archive = reconcileEndedShows({ archived, previous, current: shows, seenIds: ids, today });
+for (const s of archive.missingUnfinished)
+  console.warn(`[보관 제외] 아직 종료가 확인되지 않은 공연이 목록에서 빠짐: ${s.id} ${s.title} (${s.to})`);
 await writeFile(new URL('data/venues.json', ROOT), JSON.stringify(venues, null, 2) + '\n');
+if (JSON.stringify(archived) !== JSON.stringify(archive.shows)) {
+  await writeFile(new URL('data/ended-shows.json', ROOT),
+    JSON.stringify({ generatedAt: out.generatedAt, shows: archive.shows }, null, 1) + '\n');
+}
+
 await writeFile(new URL('data/shows.json', ROOT), JSON.stringify(out, null, 1) + '\n');
 
 const large = shows.filter(s => s.large);

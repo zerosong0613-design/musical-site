@@ -312,6 +312,9 @@ function renderOpenings() {
 const STATIC_PAGES = new Set(['/about']);
 const TITLES = { shows: '뮤지컬 모아보기 · 수도권 뮤지컬 캐스팅 스케줄·티켓 오픈', notices: '뮤지컬 캐스팅 공지 | 뮤지컬 모아보기', openings: '뮤지컬 티켓 오픈 일정 | 뮤지컬 모아보기' };
 
+const documentPath = location.pathname.replace(/\/+$/, '') || '/';
+const documentWasEnded = Boolean(app.querySelector('[data-ended-show]'));
+
 function route() {
   const basis = document.querySelector('#today-basis');
   const date = today();
@@ -321,6 +324,13 @@ function route() {
   // 소개 같은 글 페이지는 빌드 때 만든 HTML을 그대로 둔다. 뒤로가기로 돌아왔으면 다시 불러온다.
   if (STATIC_PAGES.has(path)) { if (!app.querySelector('[data-static-page]')) location.reload(); return; }
   const show = path.match(/^\/show\/(\w+)$/);
+  if (show && app.querySelector(`[data-ended-show="${show[1]}"]`)) return;
+  if (show && !data.aliases.has(show[1]) && !data.shows.some(s => s.id === show[1])) {
+    // SPA 이동은 서버 HTML을 요청한다. 실제 404의 직접 방문은 다시 로드하지 않는다.
+    if (path !== documentPath || documentWasEnded) location.reload();
+    else if (!app.querySelector('[data-show-not-found]')) renderShow(show[1]);
+    return;
+  }
   const nav = { '/openings': 'openings', '/notices': 'notices' }[path] ?? 'shows';
   document.querySelectorAll('[data-nav]').forEach(a => a.toggleAttribute('aria-current', a.dataset.nav === nav));
   document.title = TITLES[nav];
@@ -351,7 +361,7 @@ try {
   window.addEventListener('popstate', route);
   route();
 } catch {
-  app.innerHTML = '<p class="empty">데이터를 불러오지 못했습니다. 잠시 뒤 새로고침해 주세요.</p>';
+  if (!app.querySelector('[data-ended-show], [data-show-not-found]')) app.innerHTML = '<p class="empty">데이터를 불러오지 못했습니다. 잠시 뒤 새로고침해 주세요.</p>';
 }
 
 
