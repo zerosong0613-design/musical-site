@@ -1,49 +1,5 @@
 [
  {
-  "id": "ticketlink-66665",
-  "at": "2026-12-15 14:00",
-  "title": "2027 뮤지컬 <클래식> 티켓오픈 안내",
-  "vendor": "티켓링크",
-  "round": "",
-  "exclusive": false,
-  "presale": false,
-  "url": "https://www.ticketlink.co.kr/help/notice/66665",
-  "mt20id": null
- },
- {
-  "id": "nol-26017434",
-  "at": "2026-12-15 14:00",
-  "title": "뮤지컬 〈장수탕 선녀님〉 티켓오픈",
-  "vendor": "NOL 티켓",
-  "round": "",
-  "exclusive": false,
-  "presale": false,
-  "url": "https://nol.yanolja.com/ticket/products/26017434",
-  "mt20id": null
- },
- {
-  "id": "nol-26017658",
-  "at": "2026-12-15 14:00",
-  "title": "뮤지컬 〈황홀한 그림자〉 티켓오픈",
-  "vendor": "NOL 티켓",
-  "round": "",
-  "exclusive": false,
-  "presale": false,
-  "url": "https://nol.yanolja.com/ticket/products/26017658",
-  "mt20id": null
- },
- {
-  "id": "ticketlink-66760",
-  "at": "2026-12-15 14:00",
-  "title": "뮤지컬 <황홀한 그림자> 1차 티켓오픈 안내",
-  "vendor": "티켓링크",
-  "round": "1차",
-  "exclusive": false,
-  "presale": false,
-  "url": "https://www.ticketlink.co.kr/help/notice/66760",
-  "mt20id": null
- },
- {
   "id": "yes24-18962",
   "at": "2026-12-16 09:00",
   "title": "2027 베스트셀러 뮤지컬<괜찮아, 안데르센> - 성남 티켓오픈 안내",
@@ -381,9 +337,9 @@
  {
   "id": "nol-26014015",
   "at": "2026-12-24 11:00",
-  "title": "뮤지컬 〈미세스 다웃파이어〉 티켓오픈",
+  "title": "뮤지컬 〈미세스 다웃파이어〉 마지막 티켓오픈",
   "vendor": "NOL 티켓",
-  "round": "",
+  "round": "마지막",
   "exclusive": false,
   "presale": false,
   "url": "https://nol.yanolja.com/ticket/products/26014015",
@@ -496,6 +452,21 @@
   "auto": "announcement",
   "announcementIds": [
    "announcement-49dc853d2e4a59d8d8ac"
+  ]
+ },
+ {
+  "id": "ticketlink-66868",
+  "at": "2026-12-29 14:00",
+  "title": "뮤지컬 스위니토드(SWEENEY TODD) – 10주년 4차 티켓오픈 안내",
+  "vendor": "티켓링크",
+  "round": "4차",
+  "exclusive": false,
+  "presale": false,
+  "url": "https://www.ticketlink.co.kr/help/notice/66868",
+  "mt20id": "PF303043",
+  "auto": "announcement",
+  "announcementIds": [
+   "announcement-f88758b7688656a340a2"
   ]
  },
  {
