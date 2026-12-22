@@ -1,6 +1,5 @@
 {
- "note": "2026-10-27~12-21 사이 KOPIS 매일 수집에서 빠진(공연 종료) 작품의 마지막 기록. git 기록 data/shows.json에서 복원.",
- "generatedAt": "2026-12-21T14:24:38Z",
+ "generatedAt": "2026-12-22T02:45:35.404Z",
  "shows": [
   {
    "id": "PF229985",
@@ -4828,6 +4827,46 @@
    "registeredAt": "2026-12-11 15:56:00",
    "updatedAt": "2026-12-12 15:00:03.084676",
    "droppedAt": "2026-12-18"
+  },
+  {
+   "id": "PF308860",
+   "title": "웰컴크리스마스 [대학로]",
+   "from": "2026-12-21",
+   "to": "2026-12-21",
+   "openrun": false,
+   "venue": "예그린씨어터 (예그린씨어터)",
+   "venueId": "FC001212",
+   "hallId": "FC001212-01",
+   "seats": 202,
+   "large": false,
+   "child": "N",
+   "cast": "이경수, 도은우, 김석주, 김담현",
+   "images": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308860_202612140108582190.jpg"
+   ],
+   "area": "서울특별시",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308860_261214_130858.png",
+   "state": "공연중",
+   "prices": "전석 77,000원",
+   "times": "월요일(16:00,20:00)",
+   "runtime": "1시간 40분",
+   "age": "14세 이상",
+   "producer": "(주)웰컴퍼니",
+   "company": "(주)웰컴퍼니, (주)웰컴퍼니",
+   "planner": "(주)웰컴퍼니",
+   "host": "(주)웰컴퍼니",
+   "supervisor": "",
+   "license": false,
+   "creative": false,
+   "links": [
+    {
+     "name": "NHN티켓링크",
+     "url": "http://www.ticketlink.co.kr/product/67542"
+    }
+   ],
+   "registeredAt": "2026-12-14 13:08:58",
+   "updatedAt": "2026-12-14 15:00:03.211331",
+   "droppedAt": "2026-12-22"
   },
   {
    "id": "PF308902",

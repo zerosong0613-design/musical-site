@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T00:30:09.714Z",
+ "generatedAt": "2026-12-22T02:45:35.404Z",
  "source": "(재)예술경영지원센터 공연예술통합전산망(www.kopis.or.kr)",
  "criteria": {
   "regions": [
@@ -546,7 +546,7 @@
    "id": "PF259779",
    "title": "써니텐 [대학로]",
    "from": "2025-01-01",
-   "to": "2026-12-31",
+   "to": "2027-01-10",
    "openrun": true,
    "venue": "JTN 아트홀(구. 대학로예술마당) (1관)",
    "venueId": "FC000139",
@@ -564,7 +564,7 @@
    "prices": "전석 66,000원",
    "times": "화요일 ~ 금요일(19:30), 토요일(14:00,16:30), 일요일(14:00)",
    "runtime": "1시간 40분",
-   "age": "만 9세 이상",
+   "age": "10세 이상",
    "producer": "하마컴퍼니",
    "company": "더바이블앤컬쳐, 하마컴퍼니",
    "planner": "더바이블앤컬쳐",
@@ -603,7 +603,7 @@
     }
    ],
    "registeredAt": "2025-02-25 11:43:46",
-   "updatedAt": "2026-11-10 14:36:08"
+   "updatedAt": "2026-12-21 15:50:48"
   },
   {
    "id": "PF272938",
@@ -1025,6 +1025,10 @@
    "creative": true,
    "links": [
     {
+     "name": "NHN티켓링크",
+     "url": "http://www.ticketlink.co.kr/product/67728"
+    },
+    {
      "name": "네이버N예약",
      "url": "https://booking.naver.com/booking/12/bizes/1658989"
     },
@@ -1034,7 +1038,7 @@
     }
    ],
    "registeredAt": "2026-06-30 13:49:11",
-   "updatedAt": "2026-11-20 13:41:13"
+   "updatedAt": "2026-12-22 10:36:57"
   },
   {
    "id": "PF295172",
@@ -1736,7 +1740,7 @@
     }
    ],
    "registeredAt": "2026-09-14 12:12:07",
-   "updatedAt": "2026-12-14 15:17:16"
+   "updatedAt": "2026-12-21 15:08:09"
   },
   {
    "id": "PF300941",
@@ -1791,7 +1795,7 @@
   },
   {
    "id": "PF300974",
-   "title": "두 도시 이야기",
+   "title": "두 도시 이야기 [서울]",
    "from": "2026-11-11",
    "to": "2027-02-08",
    "openrun": false,
@@ -1843,7 +1847,7 @@
     }
    ],
    "registeredAt": "2026-09-15 13:24:02",
-   "updatedAt": "2026-12-09 13:54:00"
+   "updatedAt": "2026-12-21 11:06:11"
   },
   {
    "id": "PF305735",
@@ -3333,45 +3337,6 @@
    "updatedAt": "2026-12-09 15:00:03.172044"
   },
   {
-   "id": "PF308860",
-   "title": "웰컴크리스마스 [대학로]",
-   "from": "2026-12-21",
-   "to": "2026-12-21",
-   "openrun": false,
-   "venue": "예그린씨어터 (예그린씨어터)",
-   "venueId": "FC001212",
-   "hallId": "FC001212-01",
-   "seats": 202,
-   "large": false,
-   "child": "N",
-   "cast": "이경수, 도은우, 김석주, 김담현",
-   "images": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308860_202612140108582190.jpg"
-   ],
-   "area": "서울특별시",
-   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308860_261214_130858.png",
-   "state": "공연중",
-   "prices": "전석 77,000원",
-   "times": "월요일(16:00,20:00)",
-   "runtime": "1시간 40분",
-   "age": "14세 이상",
-   "producer": "(주)웰컴퍼니",
-   "company": "(주)웰컴퍼니, (주)웰컴퍼니",
-   "planner": "(주)웰컴퍼니",
-   "host": "(주)웰컴퍼니",
-   "supervisor": "",
-   "license": false,
-   "creative": false,
-   "links": [
-    {
-     "name": "NHN티켓링크",
-     "url": "http://www.ticketlink.co.kr/product/67542"
-    }
-   ],
-   "registeredAt": "2026-12-14 13:08:58",
-   "updatedAt": "2026-12-14 15:00:03.211331"
-  },
-  {
    "id": "PF308941",
    "title": "윈디시티",
    "from": "2026-12-21",
@@ -3434,7 +3399,7 @@
    ],
    "area": "서울특별시",
    "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306985_261119_142956.jpg",
-   "state": "공연예정",
+   "state": "공연중",
    "prices": "R석 70,000원, S석 50,000원, A석 40,000원",
    "times": "화요일(20:00), 수요일(16:00,20:00), 목요일 ~ 금요일(20:00), 토요일(15:00,19:00), 일요일(14:00,18:00), HOL(14:00,18:00)",
    "runtime": "1시간 40분",
@@ -3487,7 +3452,7 @@
    ],
    "area": "서울특별시",
    "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306722_261117_144154.jpg",
-   "state": "공연예정",
+   "state": "공연중",
    "prices": "전석 50,000원",
    "times": "월요일 ~ 금요일(19:30), 토요일 ~ 일요일(15:00,19:30), HOL(19:30)",
    "runtime": "2시간",
@@ -3527,7 +3492,7 @@
    ],
    "area": "서울특별시",
    "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF302842_261008_143949.jpg",
-   "state": "공연예정",
+   "state": "공연중",
    "prices": "VIP석 190,000원, R석 160,000원, S석 130,000원, A석 90,000원",
    "times": "화요일 ~ 금요일(19:30), 토요일(14:00,19:00), 일요일(15:00), HOL(14:00,19:00)",
    "runtime": "2시간 30분",
@@ -4315,6 +4280,45 @@
    "updatedAt": "2026-10-14 13:10:52"
   },
   {
+   "id": "PF309301",
+   "title": "실비아, 살다",
+   "from": "2027-01-02",
+   "to": "2027-01-02",
+   "openrun": false,
+   "venue": "예림당아트홀 (예림당아트홀)",
+   "venueId": "FC000168",
+   "hallId": "FC000168-01",
+   "seats": 468,
+   "large": false,
+   "child": "N",
+   "cast": "주예리, 한유란, 김성현, 김나연, 김새하, 김수정, 서요한 등",
+   "images": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF309301_202612211114356350.png"
+   ],
+   "area": "서울특별시",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309301_261221_111435.png",
+   "state": "공연예정",
+   "prices": "전석 20,000원",
+   "times": "토요일(15:00,19:00)",
+   "runtime": "2시간",
+   "age": "14세 이상",
+   "producer": "공연제작소 작작 (창작집단 작작)",
+   "company": "공연제작소 작작 (창작집단 작작), 공연제작소 작작 (창작집단 작작)",
+   "planner": "공연제작소 작작 (창작집단 작작)",
+   "host": "(재)예술경영지원센터, 공연제작소 작작 (창작집단 작작)",
+   "supervisor": "공연제작소 작작 (창작집단 작작)",
+   "license": false,
+   "creative": true,
+   "links": [
+    {
+     "name": "NHN티켓링크",
+     "url": "http://www.ticketlink.co.kr/product/67733"
+    }
+   ],
+   "registeredAt": "2026-12-21 11:14:36",
+   "updatedAt": "2026-12-21 15:00:03.075361"
+  },
+  {
    "id": "PF308222",
    "title": "어느 겨울의 광장 [대학로]",
    "from": "2027-01-05",
@@ -4416,6 +4420,49 @@
    ],
    "registeredAt": "2026-12-04 16:45:27",
    "updatedAt": "2026-12-04 18:00:03.101104"
+  },
+  {
+   "id": "PF309292",
+   "title": "오셀로와 이아고 [대학로]",
+   "from": "2027-01-14",
+   "to": "2027-04-04",
+   "openrun": false,
+   "venue": "NOL 씨어터 대학로 (구. 대학로뮤지컬센터) (우리투자증권홀(구.중극장))",
+   "venueId": "FC001213",
+   "hallId": "FC001213-02",
+   "seats": 490,
+   "large": false,
+   "child": "N",
+   "cast": "고훈정, 박규원, 박정원, 김지온, 양지원, 최석진, 홍승안 등",
+   "images": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF309292_202612211051549170.jpg"
+   ],
+   "area": "서울특별시",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309292_261221_105154.gif",
+   "state": "공연예정",
+   "prices": "R석 88,000원, S석 77,000원, A석 66,000원",
+   "times": "화요일(20:00), 수요일(16:00,20:00), 목요일 ~ 금요일(20:00), 토요일 ~ 일요일(14:00,18:00), HOL(14:00,18:00)",
+   "runtime": "1시간 30분",
+   "age": "14세 이상",
+   "producer": "(주)뉴프로덕션",
+   "company": "(주)뉴프로덕션, (주)뉴프로덕션",
+   "planner": "(주)뉴프로덕션",
+   "host": "(주)뉴프로덕션",
+   "supervisor": "",
+   "license": false,
+   "creative": true,
+   "links": [
+    {
+     "name": "NHN티켓링크",
+     "url": "http://www.ticketlink.co.kr/product/67711"
+    },
+    {
+     "name": "놀유니버스",
+     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017782"
+    }
+   ],
+   "registeredAt": "2026-12-21 10:51:55",
+   "updatedAt": "2026-12-21 15:00:03.075361"
   },
   {
    "id": "PF309153",
@@ -4564,6 +4611,47 @@
    "updatedAt": "2026-12-16 13:59:13"
   },
   {
+   "id": "PF309358",
+   "title": "B사감: 악당의 러브레터",
+   "from": "2027-01-19",
+   "to": "2027-04-04",
+   "openrun": false,
+   "venue": "링크아트센터드림 (드림 3관)",
+   "venueId": "FC001528",
+   "hallId": "FC001528-03",
+   "seats": 211,
+   "large": false,
+   "child": "N",
+   "cast": "임찬민, 정의, 박세연, 김경민, 임예진, 이지연, 김서연",
+   "images": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF309358_202612210247398882.jpg",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF309358_202612210247398661.jpg",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF309358_202612210247398600.jpg"
+   ],
+   "area": "서울특별시",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309358_261221_144739.jpg",
+   "state": "공연예정",
+   "prices": "전석 66,000원",
+   "times": "화요일(20:00), 수요일(16:00,20:00), 목요일(20:00), 금요일(16:00,20:00), 토요일(15:00,19:00), 일요일(14:00,18:00), HOL(14:00,18:00)",
+   "runtime": "1시간 40분",
+   "age": "14세 이상",
+   "producer": "(주)엠비제트컴퍼니",
+   "company": "(주)엠비제트컴퍼니, (주)엠비제트컴퍼니",
+   "planner": "(주)엠비제트컴퍼니",
+   "host": "",
+   "supervisor": "",
+   "license": false,
+   "creative": true,
+   "links": [
+    {
+     "name": "NHN티켓링크",
+     "url": "http://www.ticketlink.co.kr/product/67734"
+    }
+   ],
+   "registeredAt": "2026-12-21 14:47:40",
+   "updatedAt": "2026-12-21 18:00:03.043787"
+  },
+  {
    "id": "PF306119",
    "title": "해밀턴 내한공연 (Musical HAMILTON) [서울]",
    "from": "2027-01-21",
@@ -4699,12 +4787,16 @@
    "creative": false,
    "links": [
     {
+     "name": "네이버N예약",
+     "url": "https://booking.naver.com/booking/12/bizes/1807256"
+    },
+    {
      "name": "예스24",
      "url": "https://ticket.yes24.com/Perf/61502"
     }
    ],
    "registeredAt": "2026-12-16 11:14:40",
-   "updatedAt": "2026-12-16 15:00:03.049872"
+   "updatedAt": "2026-12-21 16:29:33"
   },
   {
    "id": "PF309019",
@@ -4889,6 +4981,58 @@
    ],
    "registeredAt": "2026-12-10 10:34:45",
    "updatedAt": "2026-12-11 15:00:03.039646"
+  },
+  {
+   "id": "PF309359",
+   "title": "두 도시 이야기 [인천]",
+   "from": "2027-02-20",
+   "to": "2027-02-21",
+   "openrun": false,
+   "venue": "인천문화예술회관 (대공연장)",
+   "venueId": "FC000013",
+   "hallId": "FC000013-02",
+   "seats": 1310,
+   "large": true,
+   "child": "N",
+   "cast": "정기열, 신성록, 고은성, 백형훈, 진태화, 노윤, 이선민 등",
+   "images": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF309359_202612210248405991.jpg",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF309359_202612210248405940.jpg"
+   ],
+   "area": "인천광역시",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309359_261221_144840.gif",
+   "state": "공연예정",
+   "prices": "VIP석 160,000원, R석 140,000원, S석 110,000원, A석 80,000원",
+   "times": "토요일(14:00,19:00), 일요일(14:00)",
+   "runtime": "2시간 50분",
+   "age": "8세 이상",
+   "producer": "(주)쇼노트",
+   "company": "(주)쇼노트, (주)쇼노트, (주)창라이프",
+   "planner": "(주)쇼노트, (주)창라이프",
+   "host": "(주)창라이프, 인천문화예술회관",
+   "supervisor": "(주)공연마루",
+   "license": true,
+   "creative": false,
+   "links": [
+    {
+     "name": "NHN티켓링크",
+     "url": "http://www.ticketlink.co.kr/product/67721"
+    },
+    {
+     "name": "네이버N예약",
+     "url": "https://booking.naver.com/booking/12/bizes/1807967"
+    },
+    {
+     "name": "놀유니버스",
+     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017779"
+    },
+    {
+     "name": "인천문화예술회관",
+     "url": "https://incheon9.moonhwain.net/rsvc/rsv_pm.html?b_id=incheon&p_idx=1028"
+    }
+   ],
+   "registeredAt": "2026-12-21 14:48:41",
+   "updatedAt": "2026-12-21 18:00:03.043787"
   }
  ]
 }
