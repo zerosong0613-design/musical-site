@@ -1,16 +1,5 @@
 [
  {
-  "id": "yes24-18962",
-  "at": "2026-12-16 09:00",
-  "title": "2027 베스트셀러 뮤지컬<괜찮아, 안데르센> - 성남 티켓오픈 안내",
-  "vendor": "예스24",
-  "round": "",
-  "exclusive": false,
-  "presale": false,
-  "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18962",
-  "mt20id": null
- },
- {
   "id": "yes24-18972",
   "at": "2026-12-16 11:00",
   "title": "뮤지컬 [풍월주] 2차 티켓오픈 안내",
@@ -452,6 +441,21 @@
   "auto": "announcement",
   "announcementIds": [
    "announcement-49dc853d2e4a59d8d8ac"
+  ]
+ },
+ {
+  "id": "nol-26014509",
+  "at": "2026-12-29 14:00",
+  "title": "뮤지컬 스위니토드(SWEENEY TODD) - 10주년 티켓오픈",
+  "vendor": "NOL 티켓",
+  "round": "",
+  "exclusive": false,
+  "presale": false,
+  "url": "https://nol.yanolja.com/ticket/products/26014509",
+  "mt20id": "PF303043",
+  "auto": "announcement",
+  "announcementIds": [
+   "announcement-6bc0032494a31f488d3d"
   ]
  },
  {

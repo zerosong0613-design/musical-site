@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-22T17:33:56.536Z",
+ "checkedAt": "2026-12-23T01:34:36.203Z",
  "sources": [
   {
    "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18988",
@@ -53,7 +53,7 @@
    "source": "네이버 뉴스",
    "query": "뮤지컬 티켓 오픈",
    "status": "checked",
-   "matches": 8
+   "matches": 7
   },
   {
    "source": "네이버 뉴스",
@@ -65,13 +65,13 @@
    "source": "네이버 블로그",
    "query": "뮤지컬 티켓 오픈",
    "status": "checked",
-   "matches": 11
+   "matches": 7
   },
   {
    "source": "네이버 블로그",
    "query": "뮤지컬 캐스팅 스케줄",
    "status": "checked",
-   "matches": 14
+   "matches": 19
   },
   {
    "source": "네이버 웹문서",
@@ -83,7 +83,7 @@
    "source": "네이버 웹문서",
    "query": "뮤지컬 캐스팅 스케줄",
    "status": "checked",
-   "matches": 7
+   "matches": 8
   },
   {
    "url": "https://www.ticketlink.co.kr/help/notice/59492",
@@ -134,10 +134,6 @@
    "status": "review_needed"
   },
   {
-   "url": "https://ent.sbs.co.kr/news/article.do?article_id=E10010325981&plink=ORI&cooper=NAVER",
-   "status": "review_needed"
-  },
-  {
    "url": "https://mhnse.com/news/articleView.html?idxno=1740195",
    "status": "fetch_failed"
   },
@@ -146,15 +142,19 @@
    "status": "review_needed"
   },
   {
-   "url": "https://blog.naver.com/encore_journey/224527202086",
+   "url": "https://blog.naver.com/jekyll9207/224527587029",
    "status": "review_needed"
   },
   {
-   "url": "https://blog.naver.com/booty1020/224527161837",
+   "url": "https://blog.naver.com/usefulmix/224527480778",
    "status": "review_needed"
   },
   {
-   "url": "https://blog.naver.com/derzenit2/224527154214",
+   "url": "https://blog.naver.com/code_88/224527130437",
+   "status": "review_needed"
+  },
+  {
+   "url": "https://blog.naver.com/booty1020/224527240306",
    "status": "review_needed"
   }
  ]
