@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-23T01:34:36.203Z",
+ "checkedAt": "2026-12-23T07:13:37.374Z",
  "sources": [
   {
    "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18988",
@@ -19,10 +19,18 @@
   },
   {
    "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18991",
-   "status": "review_needed"
+   "status": "verified"
   },
   {
    "url": "https://www.ticketlink.co.kr/help/notice/66860",
+   "status": "verified"
+  },
+  {
+   "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=19029",
+   "status": "review_needed"
+  },
+  {
+   "url": "https://www.ticketlink.co.kr/help/notice/66883",
    "status": "verified"
   },
   {
@@ -59,31 +67,31 @@
    "source": "네이버 뉴스",
    "query": "뮤지컬 캐스팅 스케줄",
    "status": "checked",
-   "matches": 3
+   "matches": 4
   },
   {
    "source": "네이버 블로그",
+   "query": "뮤지컬 티켓 오픈",
+   "status": "checked",
+   "matches": 12
+  },
+  {
+   "source": "네이버 블로그",
+   "query": "뮤지컬 캐스팅 스케줄",
+   "status": "checked",
+   "matches": 21
+  },
+  {
+   "source": "네이버 웹문서",
    "query": "뮤지컬 티켓 오픈",
    "status": "checked",
    "matches": 7
   },
   {
-   "source": "네이버 블로그",
-   "query": "뮤지컬 캐스팅 스케줄",
-   "status": "checked",
-   "matches": 19
-  },
-  {
-   "source": "네이버 웹문서",
-   "query": "뮤지컬 티켓 오픈",
-   "status": "checked",
-   "matches": 6
-  },
-  {
    "source": "네이버 웹문서",
    "query": "뮤지컬 캐스팅 스케줄",
    "status": "checked",
-   "matches": 8
+   "matches": 7
   },
   {
    "url": "https://www.ticketlink.co.kr/help/notice/59492",
@@ -103,6 +111,10 @@
   },
   {
    "url": "https://www.ticketlink.co.kr/help/notice/55839",
+   "status": "verified"
+  },
+  {
+   "url": "https://www.ticketlink.co.kr/help/notice/66574",
    "status": "verified"
   },
   {
@@ -134,27 +146,15 @@
    "status": "review_needed"
   },
   {
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16307799",
+   "status": "review_needed"
+  },
+  {
    "url": "https://mhnse.com/news/articleView.html?idxno=1740195",
    "status": "fetch_failed"
   },
   {
    "url": "http://www.stoo.com/article.php?aid=110399333580",
-   "status": "review_needed"
-  },
-  {
-   "url": "https://blog.naver.com/jekyll9207/224527587029",
-   "status": "review_needed"
-  },
-  {
-   "url": "https://blog.naver.com/usefulmix/224527480778",
-   "status": "review_needed"
-  },
-  {
-   "url": "https://blog.naver.com/code_88/224527130437",
-   "status": "review_needed"
-  },
-  {
-   "url": "https://blog.naver.com/booty1020/224527240306",
    "status": "review_needed"
   }
  ]

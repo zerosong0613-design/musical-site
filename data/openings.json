@@ -1,65 +1,5 @@
 [
  {
-  "id": "yes24-18972",
-  "at": "2026-12-16 11:00",
-  "title": "뮤지컬 [풍월주] 2차 티켓오픈 안내",
-  "vendor": "예스24",
-  "round": "2차",
-  "exclusive": false,
-  "presale": false,
-  "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18972",
-  "mt20id": "PF305499",
-  "auto": "announcement",
-  "announcementIds": [
-   "announcement-e6d5fb567c458cdf0054"
-  ]
- },
- {
-  "id": "ticketlink-66759",
-  "at": "2026-12-16 11:00",
-  "title": "뮤지컬 <풍월주> 2차 티켓오픈 안내",
-  "vendor": "티켓링크",
-  "round": "2차",
-  "exclusive": false,
-  "presale": false,
-  "url": "https://www.ticketlink.co.kr/help/notice/66759",
-  "mt20id": "PF305499",
-  "auto": "announcement",
-  "announcementIds": [
-   "announcement-961a4539251a7c9520ec"
-  ]
- },
- {
-  "id": "nol-0000150",
-  "at": "2026-12-16 14:00",
-  "title": "뮤지컬 〈시카고〉 티켓오픈",
-  "vendor": "NOL 티켓",
-  "round": "",
-  "exclusive": false,
-  "presale": false,
-  "url": "https://nol.yanolja.com/ticket/products/L0000150",
-  "mt20id": "PF302015",
-  "auto": "announcement",
-  "announcementIds": [
-   "announcement-fc428ee2bd6603f5b515"
-  ]
- },
- {
-  "id": "ticketlink-66738",
-  "at": "2026-12-16 14:00",
-  "title": "뮤지컬 <시카고> 3차 티켓오픈 안내",
-  "vendor": "티켓링크",
-  "round": "3차",
-  "exclusive": false,
-  "presale": false,
-  "url": "https://www.ticketlink.co.kr/help/notice/66738",
-  "mt20id": "PF302015",
-  "auto": "announcement",
-  "announcementIds": [
-   "announcement-7b03b1525d9de3332217"
-  ]
- },
- {
   "id": "yes24-18983",
   "at": "2026-12-17 14:00",
   "title": "식스 더 뮤지컬(SIX THE MUSICAL) 3차 티켓오픈 안내",
@@ -399,6 +339,62 @@
   ]
  },
  {
+  "id": "yes24-19029",
+  "at": "2026-12-28 14:00",
+  "title": "프랑스 뮤지컬 [로미오와 줄리엣] 마지막 티켓오픈 안내",
+  "vendor": "예스24",
+  "round": "마지막",
+  "exclusive": false,
+  "presale": false,
+  "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=19029",
+  "mt20id": "PF305670",
+  "auto": "announcement",
+  "announcementIds": [
+   "announcement-399afe71353ef6c225f2"
+  ]
+ },
+ {
+  "id": "nol-26015424",
+  "at": "2026-12-28 14:00",
+  "title": "프랑스 뮤지컬 〈로미오와 줄리엣〉 마지막 티켓 오픈",
+  "vendor": "NOL 티켓",
+  "round": "마지막",
+  "exclusive": false,
+  "presale": false,
+  "url": "https://nol.yanolja.com/ticket/products/26015424",
+  "mt20id": "PF305670",
+  "auto": "announcement",
+  "announcementIds": [
+   "announcement-b3b6a320aad450a48c03"
+  ]
+ },
+ {
+  "id": "ticketlink-66883",
+  "at": "2026-12-28 14:00",
+  "title": "프랑스 뮤지컬 <로미오와 줄리엣> 마지막 티켓오픈 안내",
+  "vendor": "티켓링크",
+  "round": "마지막",
+  "exclusive": false,
+  "presale": false,
+  "url": "https://www.ticketlink.co.kr/help/notice/66883",
+  "mt20id": "PF305670",
+  "auto": "announcement",
+  "announcementIds": [
+   "announcement-22449fb2ebe74249a8c0"
+  ]
+ },
+ {
+  "id": "ticketlink-66879",
+  "at": "2026-12-29 11:00",
+  "title": "[서울] 뮤지컬 번개맨 시즌3 <엄마 아빠가 사라진 날> 티켓오픈 안내",
+  "vendor": "티켓링크",
+  "round": "",
+  "exclusive": false,
+  "presale": false,
+  "url": "https://www.ticketlink.co.kr/help/notice/66879",
+  "mt20id": null
+ },
+ {
   "id": "melon-13532",
   "at": "2026-12-29 11:00",
   "title": "뮤지컬 〈두 도시 이야기〉 5차 티켓 오픈 안내",
@@ -416,9 +412,9 @@
  {
   "id": "nol-26013098",
   "at": "2026-12-29 11:00",
-  "title": "뮤지컬 〈두 도시 이야기〉 티켓오픈",
+  "title": "뮤지컬 〈두 도시 이야기〉 5차티켓 오픈",
   "vendor": "NOL 티켓",
-  "round": "",
+  "round": "5차",
   "exclusive": false,
   "presale": false,
   "url": "https://nol.yanolja.com/ticket/products/26013098",
@@ -442,6 +438,17 @@
   "announcementIds": [
    "announcement-49dc853d2e4a59d8d8ac"
   ]
+ },
+ {
+  "id": "nol-26018006",
+  "at": "2026-12-29 11:00",
+  "title": "뮤지컬 번개맨 시즌3 〈엄마 아빠가 사라진 날〉 티켓오픈",
+  "vendor": "NOL 티켓",
+  "round": "",
+  "exclusive": false,
+  "presale": false,
+  "url": "https://nol.yanolja.com/ticket/products/26018006",
+  "mt20id": null
  },
  {
   "id": "nol-26014509",
