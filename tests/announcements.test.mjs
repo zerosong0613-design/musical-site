@@ -1,6 +1,6 @@
 import test from 'node:test';import assert from 'node:assert/strict';
 import {openingDetails,makeAnnouncement,applyAnnouncements,matchShow,officialUrl,plain} from '../scripts/lib/announcements.mjs';
-import {mergeOpenings,castingLink,mobileVendorUrl} from '../src/announcement-links.js';
+import {mergeOpenings,castingLink,mobileVendorUrl,groupOpenings} from '../src/announcement-links.js';
 import {filterShows,mountCasting} from '../src/casting.js';
 const show={id:'PFX2026SWEENEY',title:'스위니토드',venue:'디큐브 링크아트센터'};
 test('캐스팅 화면에서 공식 이미지 원본을 직접 열 수 있다',()=>{
@@ -78,3 +78,13 @@ test('작품명 꺾쇠를 HTML 태그로 지우지 않는다',()=>{
  assert.equal(matchShow(plain('뮤지컬 <곤 투모로우> 티켓오픈'),[{id:'PF1',title:'곤 투모로우 [대학로]',venue:'광림'}],'PF1').id,'PF1');
 });
 
+test('제목 앞 [지역]이 있어도 같은 작품·같은 시각 오픈은 한 줄로 묶는다',()=>{
+ const at='2026-12-29 11:00';
+ const a={id:'t1',at,vendor:'티켓링크',title:'[서울] 뮤지컬 번개맨 시즌3 <엄마 아빠가 사라진 날> 티켓오픈 안내'};
+ const b={id:'n1',at,vendor:'NOL 티켓',title:'뮤지컬 번개맨 시즌3 〈엄마 아빠가 사라진 날〉 티켓오픈'};
+ const grouped=groupOpenings([a,b]);assert.equal(grouped.length,1);assert.deepEqual(grouped[0].vendors,['티켓링크','NOL 티켓']);
+ const other={id:'t2',at,vendor:'티켓링크',title:'[서울] 뮤지컬 <다른 작품> 티켓오픈 안내'};
+ assert.equal(groupOpenings([a,other]).length,2);
+ const square=[{id:'y1',at,vendor:'예스24',title:'뮤지컬 [브라더스 까라마조프] 프리뷰 티켓오픈 안내'},{id:'n2',at,vendor:'NOL 티켓',title:'뮤지컬 〈브라더스 까라마조프〉 티켓오픈'}];
+ assert.equal(groupOpenings(square).length,1);
+});

@@ -316,7 +316,7 @@ const upcomingOpenings = openingsAll.filter(o => o.at.slice(0, 10) >= today);
 await emit('openings.html', page({
   path: '/openings',
   title: `뮤지컬 티켓 오픈 일정 | ${SITE_NAME}`,
-  description: `인터파크(NOL)·예스24·티켓링크·멜론티켓 등 예매처의 뮤지컬 티켓 오픈 일정 ${upcomingOpenings.length}건을 날짜순으로 모아 보여 줍니다.`,
+  description: `인터파크(NOL)·예스24·티켓링크·멜론티켓 등 예매처의 뮤지컬 티켓 오픈 일정 ${groupOpenings(upcomingOpenings).length}건을 날짜순으로 모아 보여 줍니다.`,
   body: `<h1>티켓 오픈 일정</h1>${upcomingOpenings.length ? openingItems(upcomingOpenings) : '<p class="empty">등록된 오픈 일정이 없습니다.</p>'}`,
 }));
 
