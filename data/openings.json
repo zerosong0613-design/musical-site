@@ -1,20 +1,5 @@
 [
  {
-  "id": "yes24-18983",
-  "at": "2026-12-17 14:00",
-  "title": "식스 더 뮤지컬(SIX THE MUSICAL) 3차 티켓오픈 안내",
-  "vendor": "예스24",
-  "round": "3차",
-  "exclusive": false,
-  "presale": false,
-  "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18983",
-  "mt20id": "PF302744",
-  "auto": "announcement",
-  "announcementIds": [
-   "announcement-54ede97e73cb928fe94c"
-  ]
- },
- {
   "id": "ticketlink-66812",
   "at": "2026-12-18 11:00",
   "title": "2027 뮤지컬 낭동공연 <실비아, 살다> 티켓오픈 안내",
@@ -339,6 +324,17 @@
   ]
  },
  {
+  "id": "nol-26018053",
+  "at": "2026-12-28 14:00",
+  "title": "뮤지컬 〈노트르담 드 파리〉 한국어버전 20주년 시즌 패키지 패키지 티켓오픈",
+  "vendor": "NOL 티켓",
+  "round": "",
+  "exclusive": true,
+  "presale": false,
+  "url": "https://nol.yanolja.com/ticket/products/26018053",
+  "mt20id": null
+ },
+ {
   "id": "yes24-19029",
   "at": "2026-12-28 14:00",
   "title": "프랑스 뮤지컬 [로미오와 줄리엣] 마지막 티켓오픈 안내",
@@ -395,6 +391,21 @@
   "mt20id": null
  },
  {
+  "id": "yes24-19030",
+  "at": "2026-12-29 11:00",
+  "title": "뮤지컬 [얼음나무 숲] 3차 티켓오픈 안내",
+  "vendor": "예스24",
+  "round": "3차",
+  "exclusive": false,
+  "presale": false,
+  "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=19030",
+  "mt20id": "PF305999",
+  "auto": "announcement",
+  "announcementIds": [
+   "announcement-a8413a62ad12fb91215d"
+  ]
+ },
+ {
   "id": "melon-13532",
   "at": "2026-12-29 11:00",
   "title": "뮤지컬 〈두 도시 이야기〉 5차 티켓 오픈 안내",
@@ -437,6 +448,21 @@
   "auto": "announcement",
   "announcementIds": [
    "announcement-49dc853d2e4a59d8d8ac"
+  ]
+ },
+ {
+  "id": "ticketlink-66898",
+  "at": "2026-12-29 11:00",
+  "title": "뮤지컬 <얼음나무 숲> 3차 티켓오픈 안내",
+  "vendor": "티켓링크",
+  "round": "3차",
+  "exclusive": false,
+  "presale": false,
+  "url": "https://www.ticketlink.co.kr/help/notice/66898",
+  "mt20id": "PF305999",
+  "auto": "announcement",
+  "announcementIds": [
+   "announcement-44f0beae7f097a197a86"
   ]
  },
  {
@@ -518,7 +544,8 @@
   "mt20id": "PF306119",
   "auto": "announcement",
   "announcementIds": [
-   "announcement-21da4eb12b9697d37d83"
+   "announcement-21da4eb12b9697d37d83",
+   "announcement-195c40d336a6bea2d7f1"
   ]
  },
  {
