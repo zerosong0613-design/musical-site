@@ -60,7 +60,8 @@ export function castingLink(opening,index) {
 // 같은 작품·같은 시각의 오픈은 예매처가 달라도 한 줄로 묶는다. 작품 번호가 없으면 제목의 괄호 속 이름으로 맞춘다.
 const openingName = title => {
  const t = String(title ?? '').normalize('NFKC');
- const inside = t.match(/[〈<\[［「『](.+?)[〉>\]］」』]/)?.[1] ?? t.replace(/뮤지컬|티켓\s*오픈|안내|\d+차|마지막/g, '');
+ // 작품 이름은 꺾쇠·낫표를 먼저 본다. 대괄호는 [서울]처럼 지역이나 행사 이름에도 쓰인다.
+ const inside = t.match(/[〈<「『](.+?)[〉>」』]/)?.[1] ?? t.match(/[\[［](.+?)[\]］]/)?.[1] ?? t.replace(/뮤지컬|티켓\s*오픈|안내|\d+차|마지막/g, '');
  return inside.replace(/[^\p{L}\p{N}]/gu, '');
 };
 export function groupOpenings(list) {
