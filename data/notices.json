@@ -1,5 +1,16 @@
 [
  {
+  "id": "announcement-255fb620d466b04b6fb6",
+  "mt20id": "PF300974",
+  "title": "멜론 티켓",
+  "at": "2026-12-24T17:15:09.391Z",
+  "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13532",
+  "source": "멜론티켓",
+  "kind": "roster",
+  "excerpt": "캐스팅] 시드니 칼튼┃ 카이 고은성 신성록 찰스 다네이┃ 백형훈 진태화 노윤 루시 마네뜨┃ 선민 이지혜 김수연 마담 드파르주┃ 이영미 김소향 마네트 박사┃ 김용수 존 바사드┃ 최호중 에르네스트 드파르주┃ 심재현 자비스 로리┃ 이종문 미스 프로스┃ 최나",
+  "announcementId": "announcement-255fb620d466b04b6fb6"
+ },
+ {
   "id": "announcement-44f0beae7f097a197a86",
   "mt20id": "PF305999",
   "title": "뮤지컬 3차 티켓오픈 안내 | 티켓링크",
@@ -9,17 +20,6 @@
   "kind": "roster",
   "excerpt": "캐스팅] * CAST 아나토제 바옐 | 김종구 기세중 홍승안 고요 드 모르페 | 정민 박선영 박정혁 트리스탄 벨제 | 노희찬 이현 키세 외 | 장유정 제진빈 키욜 외 | 장준환 장준우 케이저 외 | 이홍섭 김지호 * CREATIVE TEAM 하지은 장",
   "announcementId": "announcement-44f0beae7f097a197a86"
- },
- {
-  "id": "announcement-255fb620d466b04b6fb6",
-  "mt20id": "PF300974",
-  "title": "멜론 티켓",
-  "at": "2026-12-24T01:37:44.092Z",
-  "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13532",
-  "source": "멜론티켓",
-  "kind": "roster",
-  "excerpt": "캐스팅] 시드니 칼튼┃ 카이 고은성 신성록 찰스 다네이┃ 백형훈 진태화 노윤 루시 마네뜨┃ 선민 이지혜 김수연 마담 드파르주┃ 이영미 김소향 마네트 박사┃ 김용수 존 바사드┃ 최호중 에르네스트 드파르주┃ 심재현 자비스 로리┃ 이종문 미스 프로스┃ 최나",
-  "announcementId": "announcement-255fb620d466b04b6fb6"
  },
  {
   "id": "announcement-0a6eb5e5476bae3d2b78",
