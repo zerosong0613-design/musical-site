@@ -549,6 +549,21 @@
   ]
  },
  {
+  "id": "nol-26014511",
+  "at": "2026-12-31 11:00",
+  "title": "뮤지컬 〈여신님이 보고 계셔〉 티켓오픈",
+  "vendor": "NOL 티켓",
+  "round": "",
+  "exclusive": false,
+  "presale": false,
+  "url": "https://nol.yanolja.com/ticket/products/26014511",
+  "mt20id": "PF303673",
+  "auto": "announcement",
+  "announcementIds": [
+   "announcement-1688c95b6771502454d8"
+  ]
+ },
+ {
   "id": "yes24-19014",
   "at": "2027-01-06 15:00",
   "title": "뮤지컬 [브라더스 까라마조프] 프리뷰 티켓오픈 안내",
