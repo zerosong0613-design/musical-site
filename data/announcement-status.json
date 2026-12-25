@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-25T01:32:09.054Z",
+ "checkedAt": "2026-12-25T07:40:08.243Z",
  "sources": [
   {
    "url": "https://www.ticketlink.co.kr/help/notice/66860",
@@ -49,7 +49,7 @@
    "source": "네이버 뉴스",
    "query": "뮤지컬 티켓 오픈",
    "status": "checked",
-   "matches": 8
+   "matches": 9
   },
   {
    "source": "네이버 뉴스",
@@ -61,7 +61,7 @@
    "source": "네이버 블로그",
    "query": "뮤지컬 티켓 오픈",
    "status": "checked",
-   "matches": 4
+   "matches": 10
   },
   {
    "source": "네이버 블로그",
@@ -100,6 +100,10 @@
   {
    "url": "https://www.ticketlink.co.kr/help/notice/65961",
    "status": "verified"
+  },
+  {
+   "url": "https://www.econovill.com/news/articleView.html?idxno=762260",
+   "status": "review_needed"
   },
   {
    "url": "https://www.nc.press/news/articleView.html?idxno=633944",
@@ -146,11 +150,7 @@
    "status": "review_needed"
   },
   {
-   "url": "https://blog.naver.com/koo_minguk/224530150124",
-   "status": "review_needed"
-  },
-  {
-   "url": "https://blog.naver.com/like0o0o/224529889176",
+   "url": "https://blog.naver.com/darbongkkomi/224529104757",
    "status": "review_needed"
   }
  ]
