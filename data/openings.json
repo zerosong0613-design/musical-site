@@ -276,17 +276,6 @@
   ]
  },
  {
-  "id": "ticketlink-66879",
-  "at": "2026-12-29 11:00",
-  "title": "[서울] 뮤지컬 번개맨 시즌3 <엄마 아빠가 사라진 날> 티켓오픈 안내",
-  "vendor": "티켓링크",
-  "round": "",
-  "exclusive": false,
-  "presale": false,
-  "url": "https://www.ticketlink.co.kr/help/notice/66879",
-  "mt20id": null
- },
- {
   "id": "yes24-19030",
   "at": "2026-12-29 11:00",
   "title": "뮤지컬 [얼음나무 숲] 3차 티켓오픈 안내",
@@ -360,17 +349,6 @@
   "announcementIds": [
    "announcement-44f0beae7f097a197a86"
   ]
- },
- {
-  "id": "nol-26018006",
-  "at": "2026-12-29 11:00",
-  "title": "뮤지컬 번개맨 시즌3 〈엄마 아빠가 사라진 날〉 티켓오픈",
-  "vendor": "NOL 티켓",
-  "round": "",
-  "exclusive": false,
-  "presale": false,
-  "url": "https://nol.yanolja.com/ticket/products/26018006",
-  "mt20id": null
  },
  {
   "id": "ticketlink-66887",
