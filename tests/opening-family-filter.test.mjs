@@ -13,6 +13,9 @@ const family = [
  row('new-cats-family', '어린이 뮤지컬 〈캣츠〉'),
  row('ticketlink-66792', '<아기상어 쿵짝쿵짝 뮤지컬 in 영등포> 2차 티켓오픈 안내'),
  row('pororo-new', '뮤지컬 뽀로로와 친구들 - 대학로'),
+ row('ticketlink-66879', '[서울] 뮤지컬 번개맨 시즌3 <엄마 아빠가 사라진 날> 티켓오픈 안내'),
+ row('nol-26018006', '뮤지컬 번개맨 시즌3 〈엄마 아빠가 사라진 날〉 티켓오픈'),
+ row('another-provider', '뮤지컬 번개맨 시즌 3 「엄마 아빠가 사라진 날」 티켓 오픈'),
 ];
 const adult = [
  row('ticketlink-66726', '프리미어 뮤지컬 〈캣츠〉 내한공연', {minAge:8,mt20id:'PF308269'}),
