@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T01:28:00.550Z",
+ "generatedAt": "2026-12-26T01:19:31.350Z",
  "source": "(재)예술경영지원센터 공연예술통합전산망(www.kopis.or.kr)",
  "criteria": {
   "regions": [
@@ -48,11 +48,11 @@
     },
     {
      "name": "네이버N예약",
-     "url": "https://booking.naver.com/booking/12/bizes/348118"
+     "url": "https://booking.naver.com/booking/12/bizes/348118/items/3888901"
     },
     {
      "name": "네이버N예약",
-     "url": "https://booking.naver.com/booking/12/bizes/348118/items/3888901"
+     "url": "https://booking.naver.com/booking/12/bizes/348118"
     },
     {
      "name": "놀유니버스",
@@ -3630,51 +3630,6 @@
    "updatedAt": "2026-12-14 15:00:03.211331"
   },
   {
-   "id": "PF307776",
-   "title": "오렌지 스카이 [대학로]",
-   "from": "2026-12-24",
-   "to": "2026-12-25",
-   "openrun": false,
-   "venue": "달밤엔씨어터 (달밤엔씨어터)",
-   "venueId": "FC001884",
-   "hallId": "FC001884-01",
-   "seats": 109,
-   "large": false,
-   "child": "N",
-   "cast": "이재형, 문성욱, 허정호, 서은교, 정달빛, 강한나, 박송연 등",
-   "images": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307776_202612110902093150.jpg",
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307776_202612110902093411.jpg",
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307776_202612110902093482.jpg"
-   ],
-   "area": "서울특별시",
-   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307776_261211_155329.gif",
-   "state": "공연중",
-   "prices": "전석 50,000원",
-   "times": "목요일(19:30), 금요일(18:00)",
-   "runtime": "1시간 40분",
-   "age": "10세 이상",
-   "producer": "달밤엔컴퍼니(달밤N컴퍼니)",
-   "company": "달밤엔컴퍼니(달밤N컴퍼니), 달밤엔컴퍼니(달밤N컴퍼니)",
-   "planner": "달밤엔컴퍼니(달밤N컴퍼니)",
-   "host": "달밤엔씨어터",
-   "supervisor": "달밤엔컴퍼니(달밤N컴퍼니)",
-   "license": false,
-   "creative": true,
-   "links": [
-    {
-     "name": "네이버N예약",
-     "url": "https://booking.naver.com/booking/12/bizes/397304"
-    },
-    {
-     "name": "놀유니버스",
-     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017543"
-    }
-   ],
-   "registeredAt": "2026-11-30 13:45:04",
-   "updatedAt": "2026-12-11 18:00:03.024792"
-  },
-  {
    "id": "PF299684",
    "title": "빨래 [수원]",
    "from": "2026-12-25",
@@ -3739,7 +3694,7 @@
    ],
    "area": "경기도",
    "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305737_261109_123809.gif",
-   "state": "공연예정",
+   "state": "공연중",
    "prices": "OP석  80,000원, R석 80,000원, S석 70,000원, A석 50,000원",
    "times": "토요일(17:00)",
    "runtime": "1시간 50분",
@@ -3778,7 +3733,7 @@
    ],
    "area": "서울특별시",
    "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309230_261218_113902.png",
-   "state": "공연예정",
+   "state": "공연중",
    "prices": "전석무료",
    "times": "토요일(19:00), 일요일(13:00,19:00)",
    "runtime": "2시간 45분",

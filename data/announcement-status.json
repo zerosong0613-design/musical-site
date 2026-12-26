@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-25T17:15:06.214Z",
+ "checkedAt": "2026-12-26T01:23:31.658Z",
  "sources": [
   {
    "url": "https://www.ticketlink.co.kr/help/notice/66860",
@@ -19,7 +19,7 @@
   },
   {
    "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13532",
-   "status": "fetch_failed"
+   "status": "verified"
   },
   {
    "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=19021",
@@ -67,7 +67,7 @@
    "source": "네이버 블로그",
    "query": "뮤지컬 캐스팅 스케줄",
    "status": "checked",
-   "matches": 18
+   "matches": 17
   },
   {
    "source": "네이버 웹문서",
@@ -151,14 +151,10 @@
   },
   {
    "url": "http://www.stoo.com/article.php?aid=110399333580",
-   "status": "fetch_failed"
-  },
-  {
-   "url": "https://blog.naver.com/everybaedy/224530873968",
    "status": "review_needed"
   },
   {
-   "url": "https://blog.naver.com/encore_journey/224530851195",
+   "url": "https://blog.naver.com/nemo_nms/224531165784",
    "status": "review_needed"
   }
  ]
