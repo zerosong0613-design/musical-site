@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T01:19:31.350Z",
+ "generatedAt": "2026-12-27T00:56:34.837Z",
  "source": "(재)예술경영지원센터 공연예술통합전산망(www.kopis.or.kr)",
  "criteria": {
   "regions": [
@@ -48,11 +48,11 @@
     },
     {
      "name": "네이버N예약",
-     "url": "https://booking.naver.com/booking/12/bizes/348118/items/3888901"
+     "url": "https://booking.naver.com/booking/12/bizes/348118"
     },
     {
      "name": "네이버N예약",
-     "url": "https://booking.naver.com/booking/12/bizes/348118"
+     "url": "https://booking.naver.com/booking/12/bizes/348118/items/3888901"
     },
     {
      "name": "놀유니버스",
@@ -3677,45 +3677,6 @@
    "updatedAt": "2026-08-31 15:00:00.113972"
   },
   {
-   "id": "PF305737",
-   "title": "송년음악회 Ⅱ, 가장 완벽한 엔딩 [하남]",
-   "from": "2026-12-26",
-   "to": "2026-12-26",
-   "openrun": false,
-   "venue": "하남문화예술회관 (검단홀(대극장))",
-   "venueId": "FC000095",
-   "hallId": "FC000095-01",
-   "seats": 911,
-   "large": true,
-   "child": "N",
-   "cast": "박소연, 이지수 등",
-   "images": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF305737_202611091238095490.jpg"
-   ],
-   "area": "경기도",
-   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF305737_261109_123809.gif",
-   "state": "공연중",
-   "prices": "OP석  80,000원, R석 80,000원, S석 70,000원, A석 50,000원",
-   "times": "토요일(17:00)",
-   "runtime": "1시간 50분",
-   "age": "만 7세 이상",
-   "producer": "",
-   "company": "(재)하남문화재단",
-   "planner": "(재)하남문화재단",
-   "host": "(재)하남문화재단",
-   "supervisor": "(재)하남문화재단",
-   "license": false,
-   "creative": false,
-   "links": [
-    {
-     "name": "놀유니버스",
-     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015443"
-    }
-   ],
-   "registeredAt": "2026-11-09 12:38:10",
-   "updatedAt": "2026-11-09 15:00:03.078038"
-  },
-  {
    "id": "PF309230",
    "title": "필로우맨",
    "from": "2026-12-26",
@@ -3772,7 +3733,7 @@
    ],
    "area": "서울특별시",
    "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307975_261202_112626.jpg",
-   "state": "공연예정",
+   "state": "공연중",
    "prices": "R석 30,000원, A석 20,000원",
    "times": "일요일(19:00)",
    "runtime": "2시간 30분",
