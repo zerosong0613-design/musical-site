@@ -9,6 +9,7 @@ import { readFavorites, saveFavorites, favoritesFirst } from './favorites.js?v=2
 import { resolveShows, canonicalId } from './manual-shows.js?v=20261104-2';
 import { castingGap, castingGapHtml, naverCastingUrl } from './casting-gap.js?v=20261216-1';
 import { venueName } from './venue.js?v=20261216-1';
+import { officialCastingLinks } from './official-casting-sources.js?v=20261227-1';
 import { noticeSource, noticeExcerpt, noticeFallbackTitle, groupNoticesByDay, splitRecentNoticeGroups, noticeDayLabel } from './notice-view.js?v=20261216-2';
 let storage; try { storage = window.localStorage; } catch {}
 const favorites = readFavorites(storage);
@@ -277,6 +278,7 @@ async function renderShow(id, range = {}) {
           ${s.links.filter(l => safeUrl(l.url)).map(l => `<a class="btn" href="${esc(vendorUrl(l.url))}" target="_blank" rel="noopener">${esc(l.name)} 예매</a>`).join('')}
         </div>
         <a class="link naver-link" href="${naver}" target="_blank" rel="noopener">네이버에서 캐스팅 일정 보기 ↗</a>
+      ${officialCastingLinks(s.id,esc)}
       </div>
     </section>
     <section><h2>캐스팅 검색</h2><div id="casting"></div></section>

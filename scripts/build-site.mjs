@@ -12,6 +12,7 @@ import { cleanMarkupText, isProductPage, sourceLinkLabel } from '../src/source-c
 import { eventPerformers } from '../src/event-performers.js';
 import { eventOrganizer } from '../src/event-organizer.js';
 import { offerTiming } from '../src/event-offer.js';
+import { officialCastingLinks } from '../src/official-casting-sources.js';
 import { noticeSource, noticeExcerpt, noticeFallbackTitle, groupNoticesByDay, splitRecentNoticeGroups, noticeDayLabel } from '../src/notice-view.js';
 
 const ROOT = new URL('../', import.meta.url);
@@ -296,6 +297,7 @@ for (const s of shows) {
       <dl>${rows.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}</dl>
       <div class="links">${links.map(l => `<a class="btn" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.name)} 예매</a>`).join('')}</div>
       <a class="link naver-link" href="${naver}" target="_blank" rel="noopener">네이버에서 캐스팅 일정 보기 ↗</a>
+      ${officialCastingLinks(s.id,esc)}
     </div></section>
     <section><h2>캐스팅 스케줄</h2>${castingHtml}</section>
     ${openings.length ? `<section><h2>티켓 오픈</h2>${openingItems(openings)}</section>` : ''}

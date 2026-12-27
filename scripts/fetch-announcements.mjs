@@ -66,7 +66,7 @@ for(const o of openings.filter(o=>o.at.slice(0,10)>=today&&(!process.env.ANNOUNC
  register({id:'announcement-'+hash(o.url).slice(0,20),url:o.url,title:o.title,text:o.title,source:o.vendor,vendor:o.vendor,round:o.round,openingAt:o.at,presale:o.presale,mt20id:o.mt20id,stub:true});
  if(!process.env.ANNOUNCEMENT_COMMUNITY_ONLY&&o.mt20id&&officialUrl(o.url,config))await page(o.url,{source:o.vendor,vendor:o.vendor,round:o.round,openingAt:o.at,presale:o.presale,mt20id:o.mt20id});
 }
-for(const n of notices.filter(n=>!n.announcementId&&n.mt20id))register({...n,text:n.text??n.excerpt??n.title,verified:n.account==='emk_musical'});
+for(const n of notices.filter(n=>!n.announcementId&&n.mt20id))register({...n,text:n.text??n.excerpt??n.title,verified:n.account==='emk_musical'||(n.verified===true&&n.mt20id==='PF302516'&&n.source==='충무아트센터'&&/^https:\/\/www\.caci\.or\.kr\/community\/ko\/notice\/\d+$/.test(n.url))});
 for(const item of await read('data/announcements.manual.json',[])) {
  // 사람이 확인한 URL/텍스트도 같은 분배기를 거친다. 확인하지 않은 글은 공개하지 않는다.
  register(item);if(item.url&&officialUrl(item.url,config))await page(item.url,item);

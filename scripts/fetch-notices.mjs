@@ -3,6 +3,7 @@
 // 캐스팅 관련 글만 남기고, 본문은 앞부분 발췌와 원문 링크만 저장한다.
 // 사용: node scripts/fetch-notices.mjs [--all]   (--all: 걸러지기 전 글 전체를 화면에 출력)
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
+import {parseEmbeddedFeed,noticeKind,parseCaciNotices} from './lib/producer-notices.mjs';
 
 const ROOT = new URL('../', import.meta.url);
 const SHOW_ALL = process.argv.includes('--all');
@@ -12,41 +13,15 @@ const SOURCES = [
   { account: 'emk_musical', name: 'EMK뮤지컬컴퍼니', url: 'https://emkmusical.com/' },
 ];
 
-const KINDS = [
-  ['change', /(캐스팅|캐스트|스케줄|배우)\s*변경|변경\s*안내/],
-  ['schedule', /(캐스팅|캐스트)\s*(스케줄|일정)|cast(ing)?\s*schedule/i],
-  ['roster', /캐스팅|캐스트|출연진/],
-  ['opening', /티켓\s*오픈|예매\s*오픈|ticket\s*open/i],
-];
-
 const readJSON = async (path, fallback) => {
   try { return JSON.parse(await readFile(new URL(path, ROOT), 'utf8')); } catch { return fallback; }
 };
-const decode = s => s
-  .replace(/<br\s*\/?>/gi, '\n')
-  .replace(/&#0?38;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#0?39;/g, "'").replace(/&amp;/g, '&');
-// 인스타 글의 장식용 굵은 영문(𝐂𝐀𝐒𝐓)과 빈칸 문자(⠀)를 보통 글자로 바꾼다.
-const plain = s => decode(s).normalize('NFKC').replace(/⠀/g, ' ').replace(/[ \t]+/g, ' ').replace(/\s*\n\s*/g, '\n').trim();
-
-function parse(html) {
-  const seen = new Set();
-  const posts = [];
-  for (const item of html.split(/<div class="sbi_item/).slice(1)) {
-    const id = item.match(/instagram\.com\/(?:p|reel)\/([\w-]+)/)?.[1];
-    if (!id || seen.has(id)) continue;
-    seen.add(id);
-    const date = Number(item.match(/data-date="(\d+)"/)?.[1]);
-    posts.push({
-      id,
-      url: `https://www.instagram.com/p/${id}/`,
-      at: date ? new Date(date * 1000).toISOString() : null,
-      text: plain(item.match(/<img[^>]*alt="([^"]*)"/)?.[1] ?? ''),
-      image: decode(item.match(/data-full-res="([^"]*)"/)?.[1] ?? ''),
-      multi: /sbi_type_carousel/.test(item),
-    });
-  }
-  return posts;
-}
+const statuses = [];
+const get = async url => {
+  const response = await fetch(url, { headers: {'user-agent':'Mozilla/5.0 (musical-site notice check)'}, signal: AbortSignal.timeout(20000) });
+  if (!response.ok) throw Error(`HTTP ${response.status}`);
+  return response.text();
+};
 
 const { shows = [] } = await readJSON('data/shows.json', {});
 const notices = await readJSON('data/notices.json', []);
@@ -56,19 +31,19 @@ let added = 0;
 for (const src of SOURCES) {
   let posts;
   try {
-    const res = await fetch(src.url, { headers: { 'user-agent': 'Mozilla/5.0 (musical-site notice check)' }, signal: AbortSignal.timeout(20000) });
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    posts = parse(await res.text());
+    posts = parseEmbeddedFeed(await get(src.url));
     if (!posts.length) throw new Error('인스타그램 피드를 찾지 못했습니다(홈페이지 구조가 바뀌었을 수 있음)');
   } catch (e) {
     console.error(`✗ ${src.name}: ${e.message}`);
+    statuses.push({source:src.name,url:src.url,status:'unavailable',error:e.message});
     process.exitCode = 1;
     continue;
   }
+  statuses.push({source:src.name,url:src.url,status:'checked',posts:posts.length,matchingNotices:posts.filter(p=>noticeKind(p.text)).length});
   console.log(`${src.name}: 최신 글 ${posts.length}개 확인`);
 
   for (const p of posts) {
-    const kind = KINDS.find(([, re]) => re.test(p.text))?.[0];
+    const kind = noticeKind(p.text);
     if (SHOW_ALL) console.log(`  ${kind ? '●' : '·'} ${p.at?.slice(0, 16)} ${p.id} ${p.text.replace(/\n/g, ' ').slice(0, 70)}`);
     if (!kind || known.has(p.id)) continue;
 
@@ -98,6 +73,34 @@ for (const src of SOURCES) {
     }
   }
 }
+
+// Official venue fallback runs independently of the producer embed. Its coverage
+// is limited to this production and current cards; it cannot certify all EMK shows.
+const altUrl = 'https://www.caci.or.kr/home/ko/main';
+try {
+  const today = new Date(Date.now()+9*3600e3).toISOString().slice(0,10);
+  const show = shows.find(s=>s.id==='PF302516'&&s.to>=today);
+  if(show) {
+    const candidates=parseCaciNotices(await get(altUrl),show,today);
+    const casts=candidates.filter(n=>n.kind!=='opening');
+    for(const n of casts) {
+      const idx=notices.findIndex(old=>old.id===n.id||old.url===n.url);
+      if(idx>=0) {
+        const old=notices[idx];
+        if(old.title===n.title&&old.excerpt===n.excerpt)continue;
+        notices[idx]={...n,id:old.id,verified:true};
+      }else notices.push({...n,verified:true});
+      known.add(n.id); added++;
+    }
+    statuses.push({source:'충무아트센터',url:altUrl,mt20id:show.id,status:'checked',notices:candidates.length,castingNotices:casts.length});
+    console.log(`충무아트센터 공식 대체 경로: 관련 공지 ${candidates.length}건 · 캐스팅 공지 ${casts.length}건 확인 (레베카 한정)`);
+  }
+} catch(e) {
+  statuses.push({source:'충무아트센터',url:altUrl,mt20id:'PF302516',status:'unavailable',error:e.message});
+  console.error(`✗ 충무아트센터 공식 공지: ${e.message}`);
+  process.exitCode=1;
+}
+await writeFile(new URL('data/producer-notice-status.json',ROOT),JSON.stringify({checkedAt:new Date().toISOString(),sources:statuses},null,1)+'\n');
 
 if (added) {
   notices.sort((a, b) => (b.at ?? '').localeCompare(a.at ?? ''));
