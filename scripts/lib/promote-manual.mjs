@@ -2,6 +2,7 @@
 // 캐스팅 파일·원본 텍스트·공지·티켓 오픈·변경 기록을 한 번에 옮기고, 옮긴 짝은 data/show-aliases.json에 남긴다.
 // 그래야 이후 자동 수집이 같은 파일에 이어 쌓이고, 예전 임시 주소도 새 작품 페이지로 이어진다.
 import { readFile, writeFile, rename, rm, readdir } from 'node:fs/promises';
+import {isMuseEmkNotice} from './notice-ownership.mjs';
 import { manualAliases } from '../../src/manual-shows.js';
 
 // mt20id 값을 쓰는 데이터 파일. 배열·객체 어디에 있든 mt20id 필드만 바꾼다.
@@ -22,9 +23,10 @@ async function writeJSON(root, p, value, raw) {
   await rename(tmp, new URL(p, root));
 }
 
-function replaceIds(value, from, to) {
+function replaceIds(value, from, to, protectMuse=false) {
   let n = 0;
   const walk = v => {
+    if(protectMuse&&isMuseEmkNotice(v))return;
     if (Array.isArray(v)) v.forEach(walk);
     else if (v && typeof v === 'object') for (const [k, x] of Object.entries(v)) {
       if (k === 'mt20id' && x === from) { v[k] = to; n++; } else walk(x);
@@ -95,7 +97,7 @@ export async function promoteManualShows(root) {
       const raw = await readFile(new URL(p, root), 'utf8').catch(() => null);
       if (raw === null) continue;
       const value = JSON.parse(raw);
-      const n = replaceIds(value, from, to);
+      const n = replaceIds(value, from, to, p==='data/notices.json');
       if (n) { await writeJSON(root, p, value, raw); log.push(`${p}: ${n}건 ${from} → ${to}`); }
     }
     for (const p of KEYED_FILES) {

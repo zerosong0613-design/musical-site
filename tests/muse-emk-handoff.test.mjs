@@ -1,0 +1,68 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {isMuseEmkNotice,isVerifiedMuseEmkNotice,retainMuseEmkNotices} from '../scripts/lib/notice-ownership.mjs';
+import {makeAnnouncement,applyAnnouncements} from '../scripts/lib/announcements.mjs';
+import {promoteManualShows} from '../scripts/lib/promote-manual.mjs';
+import {mkdtemp,mkdir,writeFile,readFile} from 'node:fs/promises';
+import {tmpdir} from 'node:os';
+import {join} from 'node:path';
+import {pathToFileURL} from 'node:url';
+const show={id:'PF308634',title:'모차르트!',venue:'예술의전당'};
+const raw={id:'DgYv_C1n7BW',account:'emk_musical',source:'EMK뮤지컬컴퍼니',kind:'schedule',at:'2026-12-27T00:00:00Z',url:'https://www.instagram.com/p/DgYv_C1n7BW/',mt20id:show.id,excerpt:'모차르트! 캐스팅 스케줄',multi:true,text:'모차르트! 캐스팅 스케줄 공개',images:Array.from({length:20},(_,i)=>'https://example.org/image'+i+'.jpg'),originalMeta:{kept:true}};
+test('Muse 원본 공지의 모든 필드·전장 이미지·shortcode 보존',()=>{
+ assert.ok(isMuseEmkNotice(raw));assert.ok(isVerifiedMuseEmkNotice(raw));
+ assert.equal(isVerifiedMuseEmkNotice({...raw,url:'https://instagram.example.org/p/'+raw.id+'/'}),false);
+ const derived=makeAnnouncement({...raw,verified:true},show);
+ assert.equal(derived.status,'verified');assert.equal(derived.hasSchedule,true);assert.deepEqual(derived.images,raw.images);assert.equal(derived.account,'emk_musical');
+ const first=applyAnnouncements([derived],[],[raw]);const again=applyAnnouncements([derived],[],first.notices);
+ assert.deepEqual(first.notices,[raw]);assert.deepEqual(again.notices,[raw]);assert.equal(again.notices[0].images.length,20);
+});
+test('오래된 EMK 원본은 최근 500건 제한에서 제외하고 다른 공지 정책 유지',()=>{
+ const normal=Array.from({length:501},(_,i)=>({id:String(i)}));
+ const rows=retainMuseEmkNotices([...normal,raw]);
+ assert.equal(rows.length,501);assert.deepEqual(rows.at(-1),raw);assert.ok(!rows.some(n=>n.id==='500'));
+});
+test('EMK 오픈 안내의 추후 캐스팅 문구를 스케줄로 오인하지 않는다',()=>{
+ const derived=makeAnnouncement({...raw,verified:true,kind:'opening',text:'모차르트! 티켓 오픈 공지. 캐스팅 스케줄 및 좌석배치도는 추후 공지 예정입니다.'},show);
+ assert.equal(derived.kind,'opening');assert.equal(derived.hasCasting,false);
+});
+test('임시 작품 ID 승격 때 원본 shortcode 공지를 덮지 않는다',async()=>{
+ const dir=await mkdtemp(join(tmpdir(),'muse-emk-'));
+ const root=pathToFileURL(dir+'/');
+ await mkdir(join(dir,'data/casting'),{recursive:true});
+ const write=(path,obj)=>writeFile(join(dir,path),JSON.stringify(obj,null,1));
+ await write('data/shows.json',{shows:[{...show,from:'2027-01-16',to:'2027-03-14'}]});
+ await write('data/shows.manual.json',[{id:'PFTEMP',title:show.title,from:'2027-01-16',to:'2027-03-14'}]);
+ const notice={...raw,mt20id:'PFTEMP'};
+ await write('data/notices.json',[notice,{id:'other',mt20id:'PFTEMP'}]);
+ await promoteManualShows(root);
+ const data=JSON.parse(await readFile(join(dir,'data/notices.json'),'utf8'));
+ assert.deepEqual(data[0],notice);assert.equal(data[1].mt20id,show.id);
+});
+import {cp} from 'node:fs/promises';
+import {execFileSync} from 'node:child_process';
+test('실제 공지 수집·통합 스크립트가 EMK에 접근하지 않고 원본과 이미지 20장을 보존',async()=>{
+ const dir=await mkdtemp(join(tmpdir(),'muse-emk-pipeline-'));
+ for(const folder of ['scripts','src'])await cp(new URL('../'+folder,import.meta.url),join(dir,folder),{recursive:true});
+ await mkdir(join(dir,'data/casting'),{recursive:true});
+ const now=new Date(Date.now()+9*3600e3).toISOString().slice(0,10);
+ const write=(path,obj)=>writeFile(join(dir,path),JSON.stringify(obj,null,1));
+ await write('config.json',{announcements:{dcinside:false}});
+ const rawCopy={...raw,at:now+'T00:00:00Z'};
+ await write('data/shows.json',{shows:[{...show,seats:300,from:'2026-01-01',to:'2099-12-31',links:[]},{id:'PF302516',title:'레베카 [서울]',seats:300,venue:'충무아트센터',from:'2026-11-24',to:'2099-12-31',links:[]}]});
+ await write('data/notices.json',[rawCopy]);
+ const caci='data: '+JSON.stringify({NoticeTitles:[{ArticleID:9999,Title:'뮤지컬 <레베카> 캐스팅 변경 공지',Contents:'공식 공지',CreateDate:now.replaceAll('-','.')}]})+',\n';
+ await writeFile(join(dir,'mock.mjs'),`globalThis.setTimeout=fn=>{queueMicrotask(fn);return 0};globalThis.fetch=async url=>{if(String(url)==='https://www.caci.or.kr/home/ko/main')return {ok:true,text:async()=>${JSON.stringify(caci)}};if(String(url).startsWith('https://example.org/image')){let i=Number(String(url).match(/image(\\d+)/)[1]);return {ok:true,headers:{get:()=> 'image/jpeg'},arrayBuffer:async()=>new Uint8Array([i+1,2,3]).buffer};}throw Error('unexpected fetch '+url);};`);
+ const run=file=>execFileSync(process.execPath,['--import',join(dir,'mock.mjs'),join(dir,'scripts',file)],{env:{...process.env,ANNOUNCEMENT_TARGET_ID:show.id,CASTING_TARGET_ID:show.id,ANNOUNCEMENT_COMMUNITY_ONLY:'1',NAVER_CLIENT_ID:'',NAVER_CLIENT_SECRET:''}});
+ run('fetch-notices.mjs');run('fetch-announcements.mjs');run('fetch-announcements.mjs');
+ const notices=JSON.parse(await readFile(join(dir,'data/notices.json'),'utf8'));
+ assert.deepEqual(notices.find(n=>n.id===raw.id),rawCopy);
+ assert.equal(notices.filter(n=>n.id===raw.id).length,1);
+ const status=JSON.parse(await readFile(join(dir,'data/producer-notice-status.json'),'utf8'));
+ assert.equal(status.sources[0].status,'delegated');
+ const derived=JSON.parse(await readFile(join(dir,'data/announcements.json'),'utf8')).find(n=>n.id===raw.id);
+ assert.deepEqual(derived.images,rawCopy.images);assert.equal(derived.status,'verified');
+ run('fetch-casting-images.mjs');
+ const manifest=JSON.parse(await readFile(join(dir,'data/casting/image-sources.json'),'utf8'));
+ assert.equal(manifest.shows[show.id].images.length,20);
+});

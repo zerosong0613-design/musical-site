@@ -1,12 +1,11 @@
 {
- "checkedAt": "2026-12-27T07:47:20.040Z",
+ "checkedAt": "2026-12-27T08:05:19.761Z",
  "sources": [
   {
    "source": "EMK뮤지컬컴퍼니",
-   "url": "https://emkmusical.com/",
-   "status": "checked",
-   "posts": 10,
-   "matchingNotices": 0
+   "account": "emk_musical",
+   "status": "delegated",
+   "owner": "Muse운영팀(말랑이)"
   },
   {
    "source": "충무아트센터",

@@ -3,6 +3,7 @@ import { isEligibleShow } from '../src/show-filter.js';
 // 이미지 원본은 Actions artifact로 보관. 캐스팅 미확보를 성공으로 표시하지 않는다.
 import { readFile,writeFile,mkdir } from 'node:fs/promises';
 import { hash,extractImages,pageProblem,imageCollectionStatus } from './lib/source-images.mjs';
+import {isMuseEmkNotice} from './lib/notice-ownership.mjs';
 import { resolveShows } from '../src/manual-shows.js';
 const ROOT=new URL('../',import.meta.url);
 const OUT=new URL('data/casting/image-sources.json',ROOT);
@@ -29,6 +30,7 @@ for(const show of master.filter(s=>isEligibleShow(s)&&s.to>=today&&(!process.env
  const sources=[...show.links.filter(l=>/clipservice\.co\.kr|yes24\.com|interpark\.com|nol\.yanolja\.com/.test(new URL(l.url).hostname)).map(l=>l.url),...(config.castingSourceUrls?.[show.id]??[]),...related.filter(a=>!a.account&&/^https:\/\//.test(a.url)&&!/instagram\.com|dcinside\.com/.test(new URL(a.url).hostname)).map(a=>a.url)];
  const record={title:show.title,checkedAt:today,pages:[],images:[],status:'no_sources'};
  const imageGroups=new Map();
+ const museImagePages=new Set(related.filter(isMuseEmkNotice).map(a=>a.url));
  for(const a of related.filter(a=>a.images?.length))imageGroups.set(a.url,a.images);
  for(const url of [...new Set([...sources,...imageGroups.keys()])]) {
   await new Promise(r=>setTimeout(r,1000));
@@ -39,7 +41,7 @@ for(const show of master.filter(s=>isEligibleShow(s)&&s.to>=today&&(!process.env
     if(problem) {record.pages.push({url,status:problem});continue;}
     images=extractImages(html,response.url);}
    record.pages.push({url,status:images.length?'images_found':'no_images'});
-   for(const imageUrl of images.slice(0,12)) {
+   for(const imageUrl of (museImagePages.has(url)?images:images.slice(0,12))) {
     try {
      const response=await get(imageUrl);const type=response.headers.get('content-type')??'';
      if(!type.startsWith('image/'))continue;

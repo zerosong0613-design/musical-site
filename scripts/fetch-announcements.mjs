@@ -6,23 +6,26 @@ import { isFamilyOpening, unlinkIncheonOpening } from '../src/announcement-links
 import {readFile,writeFile} from 'node:fs/promises';
 import {hash,extractImages,isBlocked} from './lib/source-images.mjs';
 import {plain,relevant,matchShow,officialUrl,linksIn,makeAnnouncement,normalizeAnnouncementShow,applyAnnouncements,sectionByClass} from './lib/announcements.mjs';
-import { resolveShows } from '../src/manual-shows.js';
+import {isMuseEmkNotice,isVerifiedMuseEmkNotice,retainMuseEmkNotices} from './lib/notice-ownership.mjs';
+import { resolveShows, canonicalId } from '../src/manual-shows.js';
 const ROOT=new URL('../',import.meta.url);
 const read=async(p,f)=>readFile(new URL(p,ROOT),'utf8').then(JSON.parse,()=>f);
 const save=(p,v)=>writeFile(new URL(p,ROOT),JSON.stringify(v,null,1)+'\n');
 const config=await read('config.json',{});
 const master=(await read('data/shows.json',{})).shows??[];
 const manualShows=await read('data/shows.manual.json',[]);
-const shows=resolveShows(master,manualShows,await read('data/show-aliases.json',{})).shows.filter(s=>isEligibleShow(s)&&s.to>=new Date(Date.now()+9*3600e3).toISOString().slice(0,10));
+const resolved=resolveShows(master,manualShows,await read('data/show-aliases.json',{}));
+const shows=resolved.shows.filter(s=>isEligibleShow(s)&&s.to>=new Date(Date.now()+9*3600e3).toISOString().slice(0,10));
 const prior=await read('data/announcements.json',[]);const records=new Map(prior.map(a=>[a.id,a]));
-const openings=(await read('data/openings.json',[])).map(unlinkIncheonOpening).filter(o=>!isFamilyOpening(o)),notices=await read('data/notices.json',[]);
+const openings=(await read('data/openings.json',[])).map(unlinkIncheonOpening).filter(o=>!isFamilyOpening(o)),notices=JSON.parse(await readFile(new URL('data/notices.json',ROOT),'utf8'));
+if(!Array.isArray(notices))throw Error('공지 원본 형식 오류: 기존 파일 유지');
 const statuses=[];let pageCount=0;
 const maxPages=config.announcements?.maxPagesPerRun??30;
 const today=new Date(Date.now()+9*3600e3).toISOString().slice(0,10);
 const cache=await read('data/announcement-pages.json',{});
 const visited=new Set();
 function register(input) {
- if(!relevant(input.text??input.title??''))return;
+ if(!isVerifiedMuseEmkNotice(input)&&!relevant(input.text??input.title??''))return;
  const show=matchShow(plain(input.text??input.title??''),shows,input.mt20id);
  let a=makeAnnouncement(input,show,config);const old=records.get(a.id);
  if(input.stub&&old) a={...old,openings:a.openings,mt20id:a.mt20id??old.mt20id};
@@ -35,6 +38,8 @@ async function get(url,headers={}) {
  if(!r.ok)throw Error(`HTTP ${r.status}`);return r;
 }
 async function page(url,input={}) {
+ // Instagram account collection is owned by Muse; no duplicate automated page reads.
+ try {if(/(^|\.)instagram\.com$/i.test(new URL(url).hostname))return;}catch{return;}
  // 상품 상세의 메뉴·취소 규정은 공지가 아니다. 기존 확인된 오픈 정보는 유지한다.
  if(isProductPage(url)){cache[url]={checkedAt:today,status:'product_page'};return;}
  if(visited.has(url)||pageCount>=maxPages)return;visited.add(url);pageCount++;
@@ -66,7 +71,7 @@ for(const o of openings.filter(o=>o.at.slice(0,10)>=today&&(!process.env.ANNOUNC
  register({id:'announcement-'+hash(o.url).slice(0,20),url:o.url,title:o.title,text:o.title,source:o.vendor,vendor:o.vendor,round:o.round,openingAt:o.at,presale:o.presale,mt20id:o.mt20id,stub:true});
  if(!process.env.ANNOUNCEMENT_COMMUNITY_ONLY&&o.mt20id&&officialUrl(o.url,config))await page(o.url,{source:o.vendor,vendor:o.vendor,round:o.round,openingAt:o.at,presale:o.presale,mt20id:o.mt20id});
 }
-for(const n of notices.filter(n=>!n.announcementId&&n.mt20id))register({...n,text:n.text??n.excerpt??n.title,verified:n.account==='emk_musical'||(n.verified===true&&n.mt20id==='PF302516'&&n.source==='충무아트센터'&&/^https:\/\/www\.caci\.or\.kr\/community\/ko\/notice\/\d+$/.test(n.url))});
+for(const n of notices.filter(n=>(isMuseEmkNotice(n)||!n.announcementId)&&n.mt20id))register({...n,mt20id:canonicalId(n.mt20id,resolved.aliases),text:n.text??n.excerpt??n.title,verified:isVerifiedMuseEmkNotice(n)||(n.verified===true&&n.mt20id==='PF302516'&&n.source==='충무아트센터'&&/^https:\/\/www\.caci\.or\.kr\/community\/ko\/notice\/\d+$/.test(n.url))});
 for(const item of await read('data/announcements.manual.json',[])) {
  // 사람이 확인한 URL/텍스트도 같은 분배기를 거친다. 확인하지 않은 글은 공개하지 않는다.
  register(item);if(item.url&&officialUrl(item.url,config))await page(item.url,item);
@@ -115,13 +120,15 @@ if(!process.env.ANNOUNCEMENT_TARGET_ID&&process.env.NAVER_CLIENT_ID&&process.env
 // 이전 버전이 일반 상품페이지에서 잘못 만든 캐스팅 공지를 공개하지 않는다.
 const rejected=new Set();
 for(const a of records.values())if(isProductPage(a.url)&&(a.hasCasting||a.status==='product_page')&&/상품상세|가격 할인정보|취소 및 환불규정/.test(a.excerpt??'')){a.status='product_page';a.hasCasting=false;a.hasSchedule=false;a.excerpt='';rejected.add(a.id);}
-const announcements=[...records.values()].map(normalizeAnnouncementShow).slice(-500);
-const result=applyAnnouncements(announcements,openings,notices.filter(n=>!rejected.has(n.announcementId)),await read('data/openings.manual.json',[]));
+const allAnnouncements=[...records.values()].map(normalizeAnnouncementShow);
+const retainedIds=new Set(allAnnouncements.slice(-500).map(a=>a.id));
+const announcements=allAnnouncements.filter(a=>retainedIds.has(a.id)||isMuseEmkNotice(a));
+const result=applyAnnouncements(announcements,openings,notices.filter(n=>isMuseEmkNotice(n)||!rejected.has(n.announcementId)),await read('data/openings.manual.json',[]));
 // 기존 예매처 공급원이 이후 갱신해도 이 단계가 메타데이터/스케줄 연결을 복원한다.
 const cutoff=new Date(Date.now()+9*3600e3-7*86400e3).toISOString().slice(0,16).replace('T',' ');
 await save('data/announcements.json',announcements);
 await save('data/announcement-pages.json',cache);
 await save('data/announcement-status.json',{checkedAt:new Date().toISOString(),sources:statuses});
 await save('data/openings.json',result.openings.filter(o=>o.at>=cutoff&&!isFamilyOpening(o)));
-await save('data/notices.json',result.notices.slice(0,500));
+await save('data/notices.json',retainMuseEmkNotices(result.notices));
 console.log(`통합 공지 ${announcements.length}건 · 확인 대기 ${announcements.filter(a=>a.status==='review_needed').length}건 · 예매오픈 ${result.openings.length}건`);

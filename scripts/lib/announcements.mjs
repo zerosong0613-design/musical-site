@@ -1,3 +1,4 @@
+import {isMuseEmkNotice,isVerifiedMuseEmkNotice} from './notice-ownership.mjs';
 import {cleanMarkupText as plain,isProductPage} from '../../src/source-content.js';
 import { hash } from './source-images.mjs';
 import { unlinkIncheonOpening } from '../../src/announcement-links.js';
@@ -41,13 +42,14 @@ export function makeAnnouncement(input,show,config={}) {
  const productOnly=isProductPage(input.url)&&!input.stub&&input.verified!==true;
  const trusted=!productOnly&&(officialUrl(input.url,config)||input.verified===true); // verified는 명시적인 수동 확인에만 사용
  const available=text.replace(/(?:캐스팅|캐스트)\s*(?:스케줄|일정)[^.!?]{0,30}(?:별도|추후|예정)[^.!?]{0,20}(?:공지|공개|발표)[^.!?]*/g,'');
- const schedule=!productOnly&&/(?:캐스팅|캐스트)\s*(?:스케줄|일정)|casting\s*schedule/i.test(available);
- const change=!productOnly&&/(?:캐스팅|캐스트|스케줄|배우)\s*변경|캐변/.test(text);
- const roster=!productOnly&&/(?:캐스팅|캐스트)\s*(?:공개|발표|라인업)|\[캐스팅\]|출연진|캐슷|캐스팅$/.test(available);
+ const muse=isVerifiedMuseEmkNotice(input);
+ const schedule=muse?input.kind==='schedule':!productOnly&&/(?:캐스팅|캐스트)\s*(?:스케줄|일정)|casting\s*schedule/i.test(available);
+ const change=muse?input.kind==='change':!productOnly&&/(?:캐스팅|캐스트|스케줄|배우)\s*변경|캐변/.test(text);
+ const roster=muse?input.kind==='roster':!productOnly&&/(?:캐스팅|캐스트)\s*(?:공개|발표|라인업)|\[캐스팅\]|출연진|캐슷|캐스팅$/.test(available);
  const details=openingDetails(text);
  const vendor=input.vendor||(/ticketlink\.co\.kr/.test(input.url)?'티켓링크':/melon\.com/.test(input.url)?'멜론티켓':/yes24\.com/.test(input.url)?'예스24':/nol\.yanolja\.com|interpark\.com/.test(input.url)?'NOL 티켓':'');
  const supplied=validStamp(input.openingAt)?[{at:input.openingAt,presale:!!input.presale}]:[];
- return {id:input.id??'announcement-'+hash(input.url).slice(0,20),url:input.url,title:input.title??show?.title??'',source:input.source??'',at:input.at??new Date().toISOString(),mt20id:show?.id??null,excerpt:((change||schedule||roster)?available.slice(Math.max(0,available.search(/캐스팅|캐스트|출연진|casting/i))):text).slice(0,140),contentHash:hash(text),status:productOnly?'product_page':trusted&&show?'verified':'review_needed',kind:change?'change':schedule?'schedule':roster?'roster':'opening',hasCasting:change||schedule||roster,hasSchedule:schedule,openings:[...new Map([...details.openings,...supplied].map(o=>[o.at+':'+o.presale,o])).values()],performanceFrom:details.performanceFrom,performanceTo:details.performanceTo,round:input.round??text.match(/(\d+차|마지막|추가|라스트)\s*티켓\s*오픈/)?.[1]??'',vendor,images:input.images??[],officialLinks:input.officialLinks??[]};
+ return {id:input.id??'announcement-'+hash(input.url).slice(0,20),url:input.url,title:input.title??show?.title??'',source:input.source??'',...(muse?{account:input.account}:{}),at:input.at??new Date().toISOString(),mt20id:show?.id??null,excerpt:((change||schedule||roster)?available.slice(Math.max(0,available.search(/캐스팅|캐스트|출연진|casting/i))):text).slice(0,140),contentHash:hash(text),status:productOnly?'product_page':trusted&&show?'verified':'review_needed',kind:change?'change':schedule?'schedule':roster?'roster':'opening',hasCasting:change||schedule||roster,hasSchedule:schedule,openings:[...new Map([...details.openings,...supplied].map(o=>[o.at+':'+o.presale,o])).values()],performanceFrom:details.performanceFrom,performanceTo:details.performanceTo,round:input.round??text.match(/(\d+차|마지막|추가|라스트)\s*티켓\s*오픈/)?.[1]??'',vendor,images:input.images??[],officialLinks:input.officialLinks??[]};
 }
 export function normalizeAnnouncementShow(announcement) {
  const corrected = unlinkIncheonOpening(announcement);
@@ -63,7 +65,7 @@ export function applyAnnouncements(announcements,previous,notices,manual=[]) {
    if(manual.some(o=>o.mt20id===a.mt20id&&o.vendor===a.vendor&&o.at===item.at))continue;
    openings.set(id,{...existing,id,mt20id:a.mt20id,at:item.at,title:existing?.title??a.title,vendor:a.vendor||a.source,round:a.round||existing?.round||'',presale:item.presale,url:existing?.url??a.url,auto:existing?.auto??'announcement',announcementIds:[...new Set([...(existing?.announcementIds??[]),a.id])],performanceFrom:a.performanceFrom??existing?.performanceFrom,performanceTo:a.performanceTo??existing?.performanceTo});
   }
-  if(a.hasCasting)cast.set(a.id,{id:a.id,mt20id:a.mt20id,title:a.title,at:a.at,url:a.url,source:a.source,kind:a.kind,excerpt:a.excerpt,announcementId:a.id});
+  if(a.hasCasting&&!isMuseEmkNotice(cast.get(a.id)))cast.set(a.id,{id:a.id,mt20id:a.mt20id,title:a.title,at:a.at,url:a.url,source:a.source,kind:a.kind,excerpt:a.excerpt,announcementId:a.id});
  }
  return {openings:[...openings.values()].sort((a,b)=>a.at.localeCompare(b.at)),notices:[...cast.values()].sort((a,b)=>(b.at??'').localeCompare(a.at??''))};
 }
