@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-27T01:00:32.891Z",
+ "checkedAt": "2026-12-27T07:09:34.261Z",
  "sources": [
   {
    "url": "https://www.ticketlink.co.kr/help/notice/66860",
@@ -19,7 +19,7 @@
   },
   {
    "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13532",
-   "status": "fetch_failed"
+   "status": "verified"
   },
   {
    "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=19021",
@@ -61,7 +61,7 @@
    "source": "네이버 블로그",
    "query": "뮤지컬 티켓 오픈",
    "status": "checked",
-   "matches": 5
+   "matches": 11
   },
   {
    "source": "네이버 블로그",
@@ -147,6 +147,10 @@
   },
   {
    "url": "http://www.stoo.com/article.php?aid=110399333580",
+   "status": "review_needed"
+  },
+  {
+   "url": "https://blog.naver.com/sinazugawa/224532280261",
    "status": "review_needed"
   }
  ]
