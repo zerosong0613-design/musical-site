@@ -26,11 +26,17 @@ async function convert(path) {
   const roles = meta.roles.split(/\s+/).map(r => r.replaceAll('_', ' ')); // 띄어쓰기가 있는 배역은 "시드니_칼튼"처럼 적는다
   const shows = [];
   const count = roles.map(() => new Map());
+  // year는 첫 회차의 연도다. 12월 다음에 1월이 나오면 해를 넘긴 것으로 본다.
+  let rowYear = year;
+  let lastMonth = 0;
 
   for (const row of rows) {
     const [md, day, time, ...cast] = row.split(/\s+/);
     if (!/^\d{4}$/.test(md) || !/^\d{1,2}:\d{2}$/.test(time ?? '')) { errors.push(`형식 오류: ${row}`); continue; }
-    const date = `${year}-${md.slice(0, 2)}-${md.slice(2)}`;
+    const month = Number(md.slice(0, 2));
+    if (lastMonth - month > 6) rowYear++;
+    lastMonth = month;
+    const date = `${rowYear}-${md.slice(0, 2)}-${md.slice(2)}`;
     const d = new Date(`${date}T00:00:00Z`);
     if (Number.isNaN(d.getTime()) || d.toISOString().slice(0, 10) !== date) { errors.push(`없는 날짜: ${row}`); continue; }
     if (DAYS[d.getUTCDay()] !== day) errors.push(`요일 불일치(달력은 ${DAYS[d.getUTCDay()]}요일): ${row}`);
@@ -43,7 +49,8 @@ async function convert(path) {
 
   const firstShow = Object.fromEntries((meta.firstShow ?? '').split(',').map(p => p.trim()).filter(Boolean).map(p => p.split('=').map(x => x.trim())));
 
-  const head = { mt20id: meta.mt20id, title: meta.title, year, roles, source: meta.source ?? '', checkedAt: meta.checkedAt ?? '' };
+  const head = { mt20id: meta.mt20id, title: meta.title, year, roles, source: meta.source ?? '', checkedAt: meta.checkedAt ?? '',
+    ...(meta.auto ? { auto: meta.auto } : {}), ...(meta.sourcePage ? { sourcePage: meta.sourcePage } : {}), ...(meta.sourceImage ? { sourceImage: meta.sourceImage } : {}) };
   return { errors, head, firstShow, meta, roles, count, shows };
 }
 

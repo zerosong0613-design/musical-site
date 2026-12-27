@@ -1,0 +1,13 @@
+# mt20id: PF301001
+# title: 광화문 연가 [수원]
+# year: 2027
+# roles: 명우 월하 수아 시영 과거_명우 과거_수아
+# source: 제작사 캐스팅 스케줄 이미지 (KOPIS 게시, 원본 대조 확인)
+# sourcePage: https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF301001
+# sourceImage: https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF301001_202609150237272590.jpg
+# checkedAt: 2026-12-27
+# auto: verified-image
+0102 토 14:00 손준호 에녹 류승주 문진아 기세중 이은정
+0102 토 18:30 이석훈 에녹 류승주 문진아 기세중 이은정
+0103 일 14:00 손준호 차지연 류승주 박세미 박희준 김서연
+0103 일 18:30 이석훈 차지연 류승주 박세미 박희준 김서연

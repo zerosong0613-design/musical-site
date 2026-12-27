@@ -1,0 +1,12 @@
+# mt20id: PF309359
+# title: 두 도시 이야기 [인천]
+# year: 2027
+# roles: 시드니_칼튼 찰스_다네이 루시_마네트 마담_드파르주 미스_프로스
+# source: 제작사 캐스팅 스케줄 이미지 (NOL 게시, 원본 대조 확인)
+# sourcePage: https://nol.yanolja.com/ticket/products/26017779
+# sourceImage: https://ticketimage.interpark.com/Play/image/etc/26/26017779-02.jpg
+# checkedAt: 2026-12-27
+# auto: verified-image
+0220 토 14:00 신성록 노윤 김수연 이영미 최나래
+0220 토 19:00 카이 백형훈 선민 이영미 최나래
+0221 일 14:00 고은성 진태화 이지혜 김소향 나유진

@@ -1,0 +1,56 @@
+{
+  "mt20id": "PF309359",
+  "title": "두 도시 이야기 [인천]",
+  "year": 2027,
+  "roles": [
+    "시드니 칼튼",
+    "찰스 다네이",
+    "루시 마네트",
+    "마담 드파르주",
+    "미스 프로스"
+  ],
+  "source": "제작사 캐스팅 스케줄 이미지 (NOL 게시, 원본 대조 확인)",
+  "checkedAt": "2026-12-27",
+  "auto": "verified-image",
+  "sourcePage": "https://nol.yanolja.com/ticket/products/26017779",
+  "sourceImage": "https://ticketimage.interpark.com/Play/image/etc/26/26017779-02.jpg",
+  "sources": [
+    "제작사 캐스팅 스케줄 이미지 (NOL 게시, 원본 대조 확인)"
+  ],
+  "shows": [
+    {
+      "date": "2027-02-20",
+      "time": "14:00",
+      "cast": [
+        "신성록",
+        "노윤",
+        "김수연",
+        "이영미",
+        "최나래"
+      ]
+    },
+    {
+      "date": "2027-02-20",
+      "time": "19:00",
+      "cast": [
+        "카이",
+        "백형훈",
+        "선민",
+        "이영미",
+        "최나래"
+      ]
+    },
+    {
+      "date": "2027-02-21",
+      "time": "14:00",
+      "cast": [
+        "고은성",
+        "진태화",
+        "이지혜",
+        "김소향",
+        "나유진"
+      ]
+    }
+  ],
+  "firstShow": {}
+}
