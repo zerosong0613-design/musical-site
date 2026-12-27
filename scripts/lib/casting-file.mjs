@@ -22,10 +22,18 @@ export function mergeCasting(head, shows, current) {
   for (const s of shows) rows.set(`${s.date} ${s.time}`, s);
   return [...rows.values()].sort((a,b) => (a.date+a.time).localeCompare(b.date+b.time));
 }
-export async function writeCasting(head, shows, firstShow = {}) {
+// 구간이 모두 지난 직접 입력 표를 자동 자료로 이어받는다. 배역 이름은 띄어쓰기 차이를 무시하고 맞춘다.
+// 새 자료에 없는 배역은 빼고, 옛 표에 없는 배역이 생겼으면 지난 회차를 옮기지 않는다.
+export function takeoverCasting(head, current) {
+  const key = r => r.replace(/\s+/g, '');
+  const at = head.roles.map(r => current.roles.findIndex(old => key(old) === key(r)));
+  return { ...current, auto: head.auto, roles: head.roles, shows: at.includes(-1) ? [] : current.shows.map(s => ({ ...s, cast: at.map(i => s.cast[i]) })) };
+}
+export async function writeCasting(head, shows, firstShow = {}, { takeover = false } = {}) {
   validateCasting(head, shows);
   const path = new URL(`${head.mt20id}.json`, OUT);
-  const current = await readFile(path, 'utf8').then(JSON.parse, () => null);
+  const saved = await readFile(path, 'utf8').then(JSON.parse, () => null);
+  const current = takeover && saved && !saved.auto ? takeoverCasting(head, saved) : saved;
   const merged = mergeCasting(head, shows, current);
   validateCasting(head, merged);
   const sources = [...new Set([...(current?.sources ?? [current?.source]).filter(Boolean), head.source].filter(Boolean))];

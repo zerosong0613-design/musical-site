@@ -30,6 +30,8 @@ for(const show of master.filter(s=>isEligibleShow(s)&&s.to>=today&&(!process.env
  const sources=[...show.links.filter(l=>/clipservice\.co\.kr|yes24\.com|interpark\.com|nol\.yanolja\.com/.test(new URL(l.url).hostname)).map(l=>l.url),...(config.castingSourceUrls?.[show.id]??[]),...related.filter(a=>!a.account&&/^https:\/\//.test(a.url)&&!/instagram\.com|dcinside\.com/.test(new URL(a.url).hostname)).map(a=>a.url)];
  const record={title:show.title,checkedAt:today,pages:[],images:[],status:'no_sources'};
  const imageGroups=new Map();
+ // KOPIS가 작품마다 주는 상세 이미지에도 캐스팅표가 들어 있는 경우가 많다.
+ if(show.images?.length)imageGroups.set(`https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=${show.id}`,show.images);
  const museImagePages=new Set(related.filter(isMuseEmkNotice).map(a=>a.url));
  for(const a of related.filter(a=>a.images?.length))imageGroups.set(a.url,a.images);
  for(const url of [...new Set([...sources,...imageGroups.keys()])]) {

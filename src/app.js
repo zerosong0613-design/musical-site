@@ -7,7 +7,7 @@ import { mountCasting } from './casting.js?v=20261216-1';
 import { mergeOpenings, castingLink, mobileVendorUrl, groupOpenings } from './announcement-links.js?v=20261226-1';
 import { readFavorites, saveFavorites, syncFavorites, canonicalizeFavorites, favoritesFirst, favoritesLink, favoritesFromLink, MAX_FAVORITES } from './favorites.js?v=20261227-1';
 import { resolveShows, canonicalId } from './manual-shows.js?v=20261104-2';
-import { castingGap, castingGapHtml, naverCastingUrl } from './casting-gap.js?v=20261216-1';
+import { castingGap, castingGapHtml, naverCastingUrl, isResident } from './casting-gap.js?v=20261227-1';
 import { venueName } from './venue.js?v=20261216-1';
 import { officialCastingLinks } from './official-casting-sources.js?v=20261227-2';
 import { noticeSource, noticeExcerpt, noticeFallbackTitle, groupNoticesByDay, splitRecentNoticeGroups, noticeDayLabel } from './notice-view.js?v=20261216-2';
@@ -213,6 +213,7 @@ function renderList() {
           <p class="muted">${esc(venueName(s.venue))}</p>
           ${view.from ? `<span class="badge">${view.periodLoading ? '회차 확인 중…' : periodSessions(data.castingFiles.get(s.id),view.from,view.to,view.actor)===null ? '공연기간 기준 · 회차 미확보' : '선택 기간 확보된 ' + (view.actor ? '출연 ' : '') + periodSessions(data.castingFiles.get(s.id),view.from,view.to,view.actor) + '회차'}</span>` : ''}
           ${!view.from && view.actor ? `<span class="badge">${matches.get(s.id).count ? '남은 출연 ' + matches.get(s.id).count + '회차' : matches.get(s.id).hasSchedule ? '확보한 표에 남은 출연 회차 없음' : '출연진 확인 · 회차 미확보'}</span>` : !view.from && data.casting.has(s.id) ? '<span class="badge">캐스팅표 있음</span>' : ''}
+          ${isResident(s, data.casting.has(s.id)) ? '<span class="badge badge-resident">상설</span>' : ''}
         </div>
       </a></li>`).join('')}</ul>` : `<p class="empty">${view.actorLoading ? '캐스팅표를 확인하는 중입니다…' : view.actor ? '확보한 정보에서 일치하는 배우를 찾지 못했습니다. 배우 이름 전체를 입력해 주세요.' : '해당하는 작품이 없습니다.'}</p>`}`;
 
@@ -352,7 +353,7 @@ async function renderShow(id, range = {}) {
         <div class="links">
           ${s.links.filter(l => safeUrl(l.url)).map(l => `<a class="btn" href="${esc(vendorUrl(l.url))}" target="_blank" rel="noopener">${esc(l.name)} 예매</a>`).join('')}
         </div>
-        <a class="link naver-link" href="${naver}" target="_blank" rel="noopener">네이버에서 캐스팅 일정 보기 ↗</a>
+        ${isResident(s, data.casting.has(s.id)) ? '' : `<a class="link naver-link" href="${naver}" target="_blank" rel="noopener">네이버에서 캐스팅 일정 보기 ↗</a>`}
       ${officialCastingLinks(s.id,esc)}
       </div>
     </section>

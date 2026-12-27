@@ -9,7 +9,9 @@ export function extractImages(html, pageUrl) {
     if (!src) continue;
     let u;try {u=new URL(src.replaceAll('&amp;','&'),pageUrl);}catch {continue;}
     if (!['http:','https:'].includes(u.protocol)) continue;
-    if (/logo|icon|btn_|banner|poster|common\/|favicon|\/tr$|viewtracking/i.test(u.pathname) || /facebook\.com|acecounter\.com|google-analytics\.com/.test(u.hostname)) continue;
+    if (/logo|icon|btn_|banner|poster|common\/|favicon|\/tr$|viewtracking/i.test(u.pathname) || /facebook\.com|acecounter\.com|google-analytics\.com|doubleclick\.net/.test(u.hostname)) continue;
+    // 배우 얼굴 사진·대표 포스터·다른 작품 홍보 이미지는 캐스팅표가 될 수 없고, 이미지 수 한도만 차지한다.
+    if (/\/PlayDictionary\/|\/Play\/image\/large\/|\/PerfBlog\/|\/Display\/|\/_next\/static\/|\/loader\.gif$/i.test(u.pathname)) continue;
     found.push(u.href);
   }
   return [...new Set(found)];
