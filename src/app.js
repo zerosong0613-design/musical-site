@@ -5,18 +5,35 @@ import { actorMatch } from './actor-search.js?v=20261104-1';
 import { isEligibleShow, readLargeOnly, saveLargeOnly } from './show-filter.js?v=20261104-1';
 import { mountCasting } from './casting.js?v=20261216-1';
 import { mergeOpenings, castingLink, mobileVendorUrl, groupOpenings } from './announcement-links.js?v=20261226-1';
-import { readFavorites, saveFavorites, favoritesFirst } from './favorites.js?v=20261104-1';
+import { readFavorites, saveFavorites, syncFavorites, canonicalizeFavorites, favoritesFirst, favoritesLink, favoritesFromLink, MAX_FAVORITES } from './favorites.js?v=20261227-1';
 import { resolveShows, canonicalId } from './manual-shows.js?v=20261104-2';
 import { castingGap, castingGapHtml, naverCastingUrl } from './casting-gap.js?v=20261216-1';
 import { venueName } from './venue.js?v=20261216-1';
 import { officialCastingLinks } from './official-casting-sources.js?v=20261227-2';
 import { noticeSource, noticeExcerpt, noticeFallbackTitle, groupNoticesByDay, splitRecentNoticeGroups, noticeDayLabel } from './notice-view.js?v=20261216-2';
 let storage; try { storage = window.localStorage; } catch {}
-const favorites = readFavorites(storage);
+const favorites = readFavorites(storage, document.cookie);
 let favoritesSaved = true;
+// 쿠키 사본은 차례대로 보내, 늦게 끝난 이전 요청이 새 목록을 덮어쓰지 않게 한다.
+const BACKUP_KEY = 'musical-site:favorites-backup';
+let backup = Promise.resolve();
+function backupFavorites() {
+  backup = backup.then(() => fetch('/api/favorites', { method: 'POST', body: JSON.stringify([...favorites]), keepalive: true }))
+    .then(r => { if (r.ok) storage.setItem(BACKUP_KEY, String(Date.now())); }).catch(() => {});
+}
+function persistFavorites() { favoritesSaved = saveFavorites(storage, favorites); backupFavorites(); }
 function toggleFavorite(id) {
-  favorites.has(id) ? favorites.delete(id) : favorites.add(id);
-  favoritesSaved = saveFavorites(storage, favorites);
+  syncFavorites(storage, favorites); // 다른 탭에서 추가한 작품을 덮어쓰지 않게 먼저 다시 읽는다
+  if (favorites.has(id)) favorites.delete(id);
+  else if (favorites.size < MAX_FAVORITES) favorites.add(id);
+  persistFavorites();
+}
+function mergeFavorites(ids) {
+  syncFavorites(storage, favorites);
+  const before = favorites.size;
+  ids.map(id => canonicalId(id, data.aliases)).forEach(id => { if (favorites.size < MAX_FAVORITES) favorites.add(id); });
+  persistFavorites();
+  return favorites.size - before;
 }
 // 별 아이콘 하나를 선(빈 별)과 채움(즐겨찾기 됨)으로 같이 쓴다. 색은 글자색을 따른다.
 const STAR = '<svg class="star" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 3.6l2.6 5.3 5.8.8-4.2 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.2-4.1 5.8-.8z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>';
@@ -42,7 +59,7 @@ async function getJSON(path, fallback) {
 }
 
 const data = { shows: [], casting: new Map(), castingFiles: new Map(), openings: [], notices: [], aliases: new Map() };
-const view = { tab: 'now', largeOnly: readLargeOnly(storage), query: '', actor: '', actorLoading: false, from: '', to: '', periodOpen: false, periodLoading: false };
+const view = { tab: 'now', largeOnly: readLargeOnly(storage), query: '', actor: '', actorLoading: false, from: '', to: '', periodOpen: false, periodLoading: false, favoriteOpen: false, favoriteMessage: '', incoming: [] };
 const actorFailures = new Set();
 async function loadActorSchedules() {
   const ids = data.shows.filter(s => s.to >= today() && isEligibleShow(s) && data.casting.has(s.id) && !data.castingFiles.has(s.id)).map(s => s.id);
@@ -56,7 +73,7 @@ async function loadActorSchedules() {
 }
 
 async function load() {
-  const [file, castingIndex, auto, manual, notices, events, manualShows, posters, knownAliases] = await Promise.all([
+  const [file, castingIndex, auto, manual, notices, events, manualShows, posters, knownAliases, siteNotices] = await Promise.all([
     getJSON('/data/shows.json'),
     getJSON('/data/casting/index.json', []),
     getJSON('/data/openings.json', []),
@@ -66,12 +83,15 @@ async function load() {
     getJSON('/data/shows.manual.json', []),
     getJSON('/data/posters.json', {}),
     getJSON('/data/show-aliases.json', {}),
+    getJSON('/data/site-notices.json', []),
   ]);
   // KOPIS에 아직 없는 작품은 직접 넣은 목록(shows.manual.json)으로 보여 주고, KOPIS에 같은 제목이 올라오면 그쪽을 쓴다.
   // 규칙은 빌드·수집 스크립트와 같은 manual-shows.js를 쓴다.
   const { shows, aliases } = resolveShows(file.shows, manualShows, knownAliases);
+  data.siteNotices = siteNotices;
   data.aliases = new Map([...Object.entries(knownAliases), ...aliases].filter(([, to]) => shows.some(s => s.id === to)));
   const withId = x => ({ ...x, mt20id: canonicalId(x.mt20id, data.aliases) });
+  if (canonicalizeFavorites(favorites, data.aliases)) persistFavorites();
   data.shows = shows.map(s => ({...s, poster: s.poster || safeUrl(posters[s.id]?.url)}));
   // 제작사 공지와, 수집한 캐스팅 표의 변화(새 구간 공개·배우 변경)를 한 목록으로 합친다.
   data.notices = [...notices.filter(n => n.kind !== 'opening').map(withId), ...events.map(withId).map(eventNotice)].sort((a, b) => (b.at ?? '').localeCompare(a.at ?? ''));
@@ -89,6 +109,56 @@ async function load() {
 const poster = (s, showFavorite = false, eager = false) => `<div class="poster" data-initial="${esc(s.title.slice(0, 1))}">${
   safeUrl(s.poster) ? `<img src="${esc(s.poster)}" alt="" ${eager === 'high' ? 'fetchpriority="high"' : eager ? '' : 'loading="lazy"'} onerror="this.remove()">` : ''}${showFavorite && favorites.has(s.id) ? `<span class="favorite-mark" role="img" aria-label="즐겨찾기">${STAR}</span>` : ''}</div>`;
 
+// 링크로 받은 즐겨찾기는 바로 넣지 않고 먼저 묻는다.
+const incomingPanel = () => view.incoming.length ? `<div class="panel fav-incoming" role="region" aria-label="즐겨찾기 불러오기">
+      <p><strong>즐겨찾기 ${view.incoming.length}개를 불러올까요?</strong></p>
+      <p class="note">지금 즐겨찾기는 지워지지 않고 합쳐져요.</p>
+      <div class="fav-actions"><button type="button" class="btn btn-fill" data-incoming-accept>불러오기</button><button type="button" class="btn" data-incoming-cancel>취소</button></div>
+    </div>` : '';
+const favoriteTools = () => `<details class="fav-tools" ${view.favoriteOpen ? 'open' : ''}>
+      <summary>즐겨찾기 보관 <small>${favorites.size}개</small></summary>
+      <div class="panel">
+        ${favorites.size ? `<div><b>내보내기</b><p class="note">링크를 메모나 카카오톡 '나와의 채팅'에 남겨 두세요.</p>
+        <button type="button" class="btn" data-favorite-export>즐겨찾기 내보내기</button></div>` : ''}
+        <form data-favorite-import><b>불러오기</b><p class="note">보관한 링크를 붙여 넣으면 지금 목록에 합쳐져요.</p>
+        <div class="fav-actions"><input type="text" name="link" aria-label="보관한 즐겨찾기 링크" placeholder="링크 붙여 넣기" autocomplete="off" required><button type="submit" class="btn">불러오기</button></div></form>
+      </div>
+    </details>
+    <p class="note fav-message" role="status">${esc(view.favoriteMessage)}</p>`;
+
+function bindFavoriteTools() {
+  const say = message => { view.favoriteMessage = message; renderList(); };
+  const merge = ids => {
+    const added = mergeFavorites(ids);
+    say(!favoritesSaved ? '이 브라우저에 저장하지 못했어요. 개인정보 보호 브라우징인지 확인해 주세요.' : added ? `즐겨찾기 ${added}개를 추가했어요.` : '이미 모두 즐겨찾기에 있어요.');
+  };
+  app.querySelector('.fav-tools').addEventListener('toggle', e => { view.favoriteOpen = e.currentTarget.open; });
+  app.querySelector('[data-favorite-export]')?.addEventListener('click', async () => {
+    syncFavorites(storage, favorites);
+    const url = favoritesLink(location.origin, favorites);
+    try {
+      if (navigator.share) await navigator.share({ title: `뮤지컬 즐겨찾기 ${favorites.size}개`, url });
+      else { await navigator.clipboard.writeText(url); say('링크를 복사했어요.'); }
+    } catch (error) { if (error?.name !== 'AbortError') { app.querySelector('[data-favorite-import] input').value = url; app.querySelector('.fav-message').textContent = '자동으로 복사하지 못했어요. 입력 칸의 링크를 직접 복사해 주세요.'; } }
+  });
+  app.querySelector('[data-favorite-import]').addEventListener('submit', e => {
+    e.preventDefault();
+    const ids = favoritesFromLink(new FormData(e.currentTarget).get('link'));
+    if (ids.length) merge(ids); else app.querySelector('.fav-message').textContent = '즐겨찾기 링크가 아니에요. 내보낸 링크 전체를 붙여 넣어 주세요.';
+  });
+  app.querySelector('[data-incoming-accept]')?.addEventListener('click', () => { const ids = view.incoming; view.incoming = []; merge(ids); });
+  app.querySelector('[data-incoming-cancel]')?.addEventListener('click', () => { view.incoming = []; renderList(); });
+}
+
+// 운영 공지는 정한 날짜까지 첫 화면에 한 줄로만 알리고, 닫으면 다시 보이지 않는다.
+const NOTICE_KEY = 'musical-site:notice-closed';
+function noticeBanner() {
+  const notice = data.siteNotices?.[0];
+  let closed; try { closed = storage.getItem(NOTICE_KEY); } catch {}
+  if (!notice || notice.bannerUntil < today() || closed === notice.id) return '';
+  return `<p class="site-notice"><a href="/updates">${esc(notice.title)}</a><button type="button" data-notice-close aria-label="공지 닫기">×</button></p>`;
+}
+
 function renderList() {
   const t = today();
   const matches = new Map();
@@ -104,6 +174,7 @@ function renderList() {
   const list = view.actor || view.from || view.query ? [...now, ...soon] : view.tab === 'now' ? now : soon;
 
   app.innerHTML = `
+    ${view.incoming.length ? incomingPanel() : noticeBanner()}
     <h1 class="home-title">수도권 뮤지컬 캐스팅 스케줄·티켓 오픈 모아보기</h1>
     <form class="actor-search" aria-label="공연 극장 배우 검색">
       <input type="search" name="query" aria-label="공연명 또는 극장명" placeholder="공연명·극장명으로 검색" maxlength="100" value="${esc(view.query)}">
@@ -132,6 +203,7 @@ function renderList() {
       <label class="check large-filter"><input type="checkbox" data-large-only ${view.largeOnly ? 'checked' : ''}>대극장만 보기 <small>500석 이상</small></label>
       <span class="note scope-note">서울·경기·인천 · ${view.largeOnly ? '500' : '300'}석 이상 · 어린이 공연 제외</span>
     </div>
+    ${favoriteTools()}
     ${list.length ? `<ul class="cards">${list.map((s, i) => `
       <li><a class="card" href="${esc(showFilterLink(s.id,view.actor,view.from,view.to))}">
         ${poster(s, true, i === 0 ? 'high' : i < 4)}
@@ -144,6 +216,8 @@ function renderList() {
         </div>
       </a></li>`).join('')}</ul>` : `<p class="empty">${view.actorLoading ? '캐스팅표를 확인하는 중입니다…' : view.actor ? '확보한 정보에서 일치하는 배우를 찾지 못했습니다. 배우 이름 전체를 입력해 주세요.' : '해당하는 작품이 없습니다.'}</p>`}`;
 
+  bindFavoriteTools();
+  app.querySelector('[data-notice-close]')?.addEventListener('click', e => { try { storage.setItem(NOTICE_KEY, data.siteNotices[0].id); } catch {} e.currentTarget.parentElement.remove(); });
   app.querySelector('[data-period-toggle]').addEventListener('click',()=>{view.periodOpen=!view.periodOpen;renderList();});
   app.querySelector('[data-period-clear]')?.addEventListener('click',()=>{view.from='';view.to='';view.periodLoading=false;view.periodOpen=false;renderList();});
   app.querySelector('#period-form').addEventListener('submit',async e=>{
@@ -273,6 +347,7 @@ async function renderShow(id, range = {}) {
       <div>
         <h1>${esc(s.title)}</h1>
         ${favoriteButton(s)}
+        <p class="note fav-message" role="status"></p>
         <dl>${rows.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}</dl>
         <div class="links">
           ${s.links.filter(l => safeUrl(l.url)).map(l => `<a class="btn" href="${esc(vendorUrl(l.url))}" target="_blank" rel="noopener">${esc(l.name)} 예매</a>`).join('')}
@@ -285,11 +360,9 @@ async function renderShow(id, range = {}) {
     ${openings.length ? `<section><h2>티켓 오픈</h2>${openingItems(openings)}</section>` : ''}
     ${notices.length ? `<section><h2>캐스팅 공지</h2>${noticeItems(notices, { level: 3 })}</section>` : ''}`;
 
-  app.querySelector('[data-favorite]').addEventListener('click', e => {
-    toggleFavorite(id); const button = e.currentTarget;
-    button.setAttribute('aria-pressed', String(favorites.has(id)));
-    button.setAttribute('aria-label', `${s.title} 즐겨찾기 ${favorites.has(id) ? '해제' : '추가'}`);
-    button.innerHTML = favoriteLabel(favorites.has(id));
+  app.querySelector('[data-favorite]').addEventListener('click', () => {
+    toggleFavorite(id); refreshFavoriteButton();
+    app.querySelector('.fav-message').textContent = favoritesSaved ? '' : '이 브라우저에 저장하지 못했어요.';
   });
   const box = app.querySelector('#casting');
   // 표가 없거나 일부 구간만 있으면 네이버 캐스팅 일정으로 안내한다(긁어 오지 않고 링크만).
@@ -311,7 +384,7 @@ function renderOpenings() {
   app.innerHTML = `<h1>티켓 오픈 일정</h1>${list.length ? openingItems(list) : '<p class="empty">등록된 오픈 일정이 없습니다.</p>'}`;
 }
 
-const STATIC_PAGES = new Set(['/about']);
+const STATIC_PAGES = new Set(['/about', '/updates']);
 const TITLES = { shows: '뮤지컬 모아보기 · 수도권 뮤지컬 캐스팅 스케줄·티켓 오픈', notices: '뮤지컬 캐스팅 공지 | 뮤지컬 모아보기', openings: '뮤지컬 티켓 오픈 일정 | 뮤지컬 모아보기' };
 
 const documentPath = location.pathname.replace(/\/+$/, '') || '/';
@@ -344,6 +417,30 @@ function route() {
   else renderList();
 }
 
+function refreshFavoriteButton() {
+  const button = app.querySelector('[data-favorite]');
+  const s = button && data.shows.find(x => x.id === button.dataset.favorite);
+  if (!s) return;
+  const on = favorites.has(s.id);
+  button.setAttribute('aria-pressed', String(on));
+  button.setAttribute('aria-label', `${s.title} 즐겨찾기 ${on ? '해제' : '추가'}`);
+  button.innerHTML = favoriteLabel(on);
+}
+// 다른 탭에서 바꾸거나, 열어 둔 탭으로 돌아왔을 때 목록을 맞춘다.
+function refreshFavorites() {
+  if (!syncFavorites(storage, favorites)) return;
+  if (app.querySelector('.fav-tools')) renderList(); else refreshFavoriteButton();
+}
+// 내보낸 링크(#fav=…)로 들어오면 주소에서 지우고 불러올지 묻는다.
+function takeIncoming() {
+  const ids = favoritesFromLink(location.hash);
+  if (!location.hash.startsWith('#fav=')) return false;
+  history.replaceState(null, '', '/');
+  view.incoming = ids;
+  view.favoriteMessage = ids.length ? '' : '즐겨찾기 링크를 읽지 못했어요.';
+  return true;
+}
+
 // 예전 주소(#/show/PF…)로 들어와도 같은 화면을 실제 경로로 보여 준다.
 if (location.hash.startsWith('#/')) history.replaceState(null, '', location.hash.slice(1));
 
@@ -360,8 +457,16 @@ document.addEventListener('click', e => {
 
 try {
   await load();
+  takeIncoming();
   window.addEventListener('popstate', route);
+  window.addEventListener('hashchange', () => { if (takeIncoming()) route(); });
+  window.addEventListener('storage', refreshFavorites);
+  window.addEventListener('pageshow', refreshFavorites);
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) refreshFavorites(); });
   route();
+  // 쿠키 사본이 없거나 30일이 지났으면 다시 발급받아 유효 기간을 늘린다.
+  let last = 0; try { last = Number(storage.getItem(BACKUP_KEY)); } catch {}
+  if (favorites.size && Date.now() - last > 30 * 864e5) backupFavorites();
 } catch {
   if (!app.querySelector('[data-ended-show], [data-show-not-found]')) app.innerHTML = '<p class="empty">데이터를 불러오지 못했습니다. 잠시 뒤 새로고침해 주세요.</p>';
 }

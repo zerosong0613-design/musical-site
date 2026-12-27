@@ -355,10 +355,29 @@ await emit('about.html', page({
     </ul>
 
     <h2>주의할 점</h2>
-    <p>캐스팅은 제작사 사정으로 바뀔 수 있어요. 예매하기 전에 예매처 안내를 다시 확인해 주세요. 즐겨찾기는 로그인 없이 이 기기의 브라우저에만 저장돼요.</p>
+    <p>캐스팅은 제작사 사정으로 바뀔 수 있어요. 예매하기 전에 예매처 안내를 다시 확인해 주세요. </p>
+
+    <h2>즐겨찾기는 어디에 저장되나요</h2>
+    <p>로그인 없이 지금 쓰는 브라우저에만 저장하고, 서버에는 보관하지 않아요. 다른 기기로 옮기려면 작품 목록의 '즐겨찾기 보관'에서 링크로 내보내 주세요.</p>
 
     <h2>누가 만드나요</h2>
     <p>${esc(OPERATOR.name)}가 만들고 운영해요. 잘못된 캐스팅이나 빠진 공연을 알려 주시거나 문의할 일이 있으면 메일 주세요. <a href="mailto:${esc(OPERATOR.email)}">${esc(OPERATOR.email)}</a></p>
+  </article>`,
+}));
+
+// 운영 공지: 사이트 기능이 바뀐 내용을 모은다. 내용은 data/site-notices.json 맨 앞에 추가한다.
+const siteNotices = await read('data/site-notices.json', []);
+await emit('updates.html', page({
+  path: '/updates',
+  title: `운영 공지 | ${SITE_NAME}`,
+  description: '뮤지컬 모아보기의 새 기능과 고친 문제를 알려 드립니다.',
+  body: `<article class="about updates" data-static-page>
+    <h1>운영 공지</h1>
+    ${siteNotices.map(n => `<section id="${esc(n.id)}">
+      <h2>${esc(n.title)}</h2>
+      <p class="note"><time datetime="${esc(n.date)}">${dot(n.date)}</time></p>
+      ${n.groups.map(g => `<h3>${esc(g.title)}</h3><dl>${g.items.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl>`).join('')}
+    </section>`).join('')}
   </article>`,
 }));
 
@@ -422,6 +441,7 @@ const urls = [
   { loc: '/openings', lastmod: today, priority: '0.8' },
   { loc: '/notices', lastmod: today, priority: '0.8' },
   { loc: '/about', lastmod: today, priority: '0.3' },
+  { loc: '/updates', lastmod: siteNotices[0]?.date ?? today, priority: '0.2' },
   ...listed.map(s => ({ loc: showPath(s.id), lastmod: lastmod(s), priority: '0.9' })),
 ];
 await writeFile(new URL('sitemap.xml', DIST), `<?xml version="1.0" encoding="UTF-8"?>
