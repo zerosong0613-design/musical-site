@@ -1,151 +1,149 @@
 {
-  "checkedAt": "2026-10-09",
+  "note": "이미지를 눈으로 모두 확인했고 회차별 캐스팅표가 없던 작품. 새 이미지가 올라오면 자동으로 다시 확인 대상이 된다.",
   "shows": {
-    "PF291461": {
-      "title": "드라큘라 [서울]",
-      "checkedAt": "2026-10-09",
-      "url": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79286",
-      "pages": [
-        {
-          "url": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79286",
-          "status": "invalid_product"
-        }
+    "PF309230": {
+      "title": "필로우맨",
+      "checkedAt": "2026-12-27",
+      "result": "no_schedule_in_images",
+      "reviewedImages": [
+        "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF309230_202612181139021450.jpg"
       ]
     },
-    "PF291886": {
-      "title": "헬스키친",
-      "checkedAt": "2026-10-09",
-      "url": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79219",
-      "pages": [
-        {
-          "url": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79219",
-          "status": "checked"
-        }
-      ],
-      "result": "schedule_confirmed",
-      "scheduleImage": "https://commonfile.clipservice.co.kr/Storage/Management/Editor/2026/9/30/20260930092219f079da61b1c64f69a5819b087b33b2fa.jpg",
-      "from": "2026-09-29",
-      "to": "2026-11-08"
-    },
-    "PF292306": {
-      "title": "디어 에반 핸슨 (Musical Dear Evan Hansen) [서울]",
-      "checkedAt": "2026-10-09",
-      "url": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79229",
-      "pages": [
-        {
-          "url": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79229",
-          "status": "checked"
-        }
-      ],
-      "result": "schedule_confirmed",
-      "scheduleImage": "https://commonfile.clipservice.co.kr/Storage/Management/Editor/2026/9/28/202609280847045651913914814bbaa205987373ca53af.jpg",
-      "from": "2026-09-22",
-      "to": "2026-11-01"
-    },
-    "PF296312": {
-      "title": "드림하이 시즌3: 리부트",
-      "checkedAt": "2026-10-09",
-      "url": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79401",
-      "pages": [
-        {
-          "url": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79401",
-          "status": "invalid_product"
-        }
+    "PF307975": {
+      "title": "새벽의 서곡",
+      "checkedAt": "2026-12-27",
+      "result": "no_schedule_in_images",
+      "reviewedImages": [
+        "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307975_202612021126268290.jpg"
       ]
     },
-    "PF292160": {
-      "title": "겨울왕국 [서울]",
-      "checkedAt": "2026-10-09",
-      "url": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79228",
-      "pages": [
-        {
-          "url": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79228",
-          "status": "checked"
-        }
+    "PF308995": {
+      "title": "뮤지컬 배우 민우혁 & 유리아 & 조형균과 함께하는 송년음악회: 겨울의 여운 [안양]",
+      "checkedAt": "2026-12-27",
+      "result": "no_schedule_in_images",
+      "reviewedImages": [
+        "http://ticketimage.interpark.com/Play/image/etc/26/26017654-01.jpg",
+        "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308995_202612150202329200.jpg"
       ]
     },
-    "PF295552": {
-      "title": "광화문연가 [서울]",
-      "checkedAt": "2026-10-09",
-      "url": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79432",
-      "pages": [
-        {
-          "url": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79432",
-          "status": "invalid_product"
-        }
+    "PF308666": {
+      "title": "범도 쇼케이스",
+      "checkedAt": "2026-12-27",
+      "result": "no_schedule_in_images",
+      "reviewedImages": [
+        "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308666_202612100116380380.jpg"
       ]
     },
-    "PF297912": {
-      "title": "곤 투모로우 [대학로]",
-      "checkedAt": "2026-10-09",
-      "url": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79370",
-      "pages": [
-        {
-          "url": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79370",
-          "status": "invalid_product"
-        }
+    "PF307325": {
+      "title": "드리머스",
+      "checkedAt": "2026-12-27",
+      "result": "no_schedule_in_images",
+      "reviewedImages": [
+        "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307325_202611241232450200.png"
       ]
     },
-    "PF299169": {
-      "title": "미드나잇: 앤틀러스 [대학로]",
-      "checkedAt": "2026-10-09",
-      "url": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79443",
-      "pages": [
-        {
-          "url": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79443",
-          "status": "invalid_product"
-        }
+    "PF307792": {
+      "title": "소현, 새벽을 연 자",
+      "checkedAt": "2026-12-27",
+      "result": "no_schedule_in_images",
+      "reviewedImages": [
+        "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/11/2026112512500294.jpg",
+        "http://ticketimage.interpark.com/Play/image/etc/26/26017095-02.jpg",
+        "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307792_202611300224525311.jpg",
+        "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307792_202611300224524870.png"
       ]
     },
-    "PF299346": {
-      "title": "렛미플라이 [서울]",
-      "checkedAt": "2026-10-09",
-      "url": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79470",
-      "pages": [
-        {
-          "url": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79470",
-          "status": "invalid_product"
-        }
+    "PF306459": {
+      "title": "다이스 낭독공연",
+      "checkedAt": "2026-12-27",
+      "result": "no_schedule_in_images",
+      "reviewedImages": [
+        "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/11/2026111310130806.jpg",
+        "http://ticketimage.interpark.com/Play/image/etc/26/26016063-02.jpg",
+        "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/11/2026111310131115.jpg",
+        "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306459_202611161110276790.jpg"
       ]
     },
-    "PF301912": {
-      "title": "마제스티 [대학로]",
-      "checkedAt": "2026-10-09",
-      "url": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79464",
-      "pages": [
-        {
-          "url": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79464",
-          "status": "invalid_product"
-        }
+    "PF309301": {
+      "title": "실비아, 살다",
+      "checkedAt": "2026-12-27",
+      "result": "no_schedule_in_images",
+      "reviewedImages": [
+        "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF309301_202612211114356350.png"
       ]
     },
-    "PF282162": {
-      "title": "서울시뮤지컬단, 크리스마스 캐럴",
-      "checkedAt": "2026-10-09",
-      "url": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=78945",
-      "pages": [
-        {
-          "url": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=78945",
-          "status": "checked"
-        }
-      ],
-      "result": "no_schedule_in_checked_page",
-      "note": "클립서비스 상세 이미지 4개 대조. 이 페이지에서 표가 확인되지 않았으며 다른 출처의 미등록을 의미하지 않음."
+    "PF309438": {
+      "title": "산타, M I OK 낭독공연",
+      "checkedAt": "2026-12-27",
+      "result": "no_schedule_in_images",
+      "reviewedImages": [
+        "https://ticketimage.interpark.com/Play/ITM/Data/Detail/2026/12/2026121411034520.jpg",
+        "http://ticketimage.interpark.com/Play/image/etc/26/26017821-01.jpg",
+        "https://ticketimage.interpark.com/Play/ITM/Data/Detail/2026/12/2026121411034873.jpg",
+        "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF309438_202612220204240921.jpg",
+        "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF309438_202612220204240740.jpg"
+      ]
     },
-    "PF302842": {
-      "title": "오페라의 유령 40주년 스페셜 시즌",
-      "checkedAt": "2026-10-09",
-      "url": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79473",
-      "pages": [
-        {
-          "url": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79473",
-          "status": "checked"
-        }
-      ],
-      "result": "schedule_confirmed",
-      "scheduleImage": "https://commonfile.clipservice.co.kr/Storage/Management/Editor/2026/10/7/202610070904140786378cef634f058612b1003d681d6e.jpg",
-      "from": "2026-12-22",
-      "to": "2027-01-15"
+    "PF299684": {
+      "title": "빨래 [수원]",
+      "checkedAt": "2026-12-27",
+      "result": "no_schedule_in_images",
+      "reviewedImages": [
+        "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/8/2026082521000500.jpg",
+        "http://ticketimage.interpark.com/Play/image/etc/26/26012526-02.jpg",
+        "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/11/2026111811325818.jpg",
+        "http://ticketimage.interpark.com/260125262026/08/28/89a77917.jpg",
+        "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF299684_202608311112307750.jpg"
+      ]
+    },
+    "PF306119": {
+      "title": "해밀턴 내한공연 (Musical HAMILTON) [서울]",
+      "checkedAt": "2026-12-27",
+      "result": "no_schedule_in_images",
+      "reviewedImages": [
+        "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/11/2026111017331717.jpg",
+        "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/11/2026110618552159.jpg",
+        "http://ticketimage.interpark.com/Play/image/etc/26/26015650-06.jpg",
+        "http://ticketimage.interpark.com/Play/image/etc/26/26015650-09.jpg",
+        "http://ticketimage.interpark.com/Play/image/etc/26/26015650-04.jpg",
+        "http://ticketimage.interpark.com/Play/image/etc/26/26015650-05.jpg",
+        "http://ticketimage.interpark.com/Play/image/etc/26/26015650-07.jpg",
+        "http://ticketimage.interpark.com/Play/image/etc/26/26015650-08.jpg",
+        "http://ticketimage.interpark.com/260156502026/12/24/0de53603.jpg",
+        "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/11/2026110618552531.jpg",
+        "https://commonfile.clipservice.co.kr/Storage/Management/Editor/2026/11/10/202611100541066352c366ee0d4ce8ab125a9e355e5dfb.jpg",
+        "https://commonfile.clipservice.co.kr/Storage/Management/Editor/2026/12/17/202612170907205853813860de45fab1c2d1b52baed8f4.jpg",
+        "https://commonfile.clipservice.co.kr/Storage/Management/Editor/2026/11/10/202611100541284fd79c7e756244a58bbae39f901b4f27.jpg",
+        "https://commonfile.clipservice.co.kr/Storage/Management/Editor/2026/11/9/202611090855207e819400c3614521bbf55c80c87813e2.jpg",
+        "https://commonfile.clipservice.co.kr/Storage/Management/Editor/2026/11/9/2026110908552554f75264d8ee4f06805a6e43c3b897b6.jpg",
+        "https://commonfile.clipservice.co.kr/Storage/Management/Editor/2026/11/10/20261110023542992ea0cea66047a59ae83d85acd13688.jpg",
+        "https://commonfile.clipservice.co.kr/Storage/Management/Editor/2026/11/10/2026111005450725a6765e3f924524a4c16645686a76ce.jpg",
+        "https://commonfile.clipservice.co.kr/Storage/Management/Editor/2026/11/10/20261110054515b9d5b76260af406b9f77597638b88ed3.jpg",
+        "https://commonfile.clipservice.co.kr/Storage/Management/Editor/2026/11/10/20261110054521c110d5cff8f74e2ab22e90374e9c2645.jpg",
+        "https://tkfile.yes24.com/upload2/BoardNotice/202612/20261223/20261223-997789f1-cd24-459f-ac98-fd8d78df02d0.jpg/dims/quality/70/",
+        "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306119_202611110247168261.jpg",
+        "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306119_202611110247168010.jpg"
+      ]
+    },
+    "PF309040": {
+      "title": "캣츠 내한공연 (Musical CATS) [평택]",
+      "checkedAt": "2026-12-27",
+      "result": "no_schedule_in_images",
+      "reviewedImages": [
+        "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF309040_202612161114398441.jpg",
+        "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF309040_202612161114398360.jpg"
+      ]
+    },
+    "PF308269": {
+      "title": "캣츠 내한공연 (Musical CATS) [성남]",
+      "checkedAt": "2026-12-27",
+      "result": "no_schedule_in_images",
+      "reviewedImages": [
+        "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/12/2026120111211595.jpg",
+        "http://ticketimage.interpark.com/Play/image/etc/26/26017105-02.jpg",
+        "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/12/2026121116383454.jpg",
+        "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308269_202612040501373300.jpg"
+      ]
     }
   }
 }

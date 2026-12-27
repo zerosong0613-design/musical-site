@@ -5,7 +5,7 @@ import { readFile, writeFile, mkdir, rm, cp, readdir } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { isEligibleShow } from '../src/show-filter.js';
 import { resolveShows, canonicalId, letters } from '../src/manual-shows.js';
-import { castingGap, castingGapHtml, naverCastingUrl } from '../src/casting-gap.js';
+import { castingGap, castingGapHtml, naverCastingUrl, isResident } from '../src/casting-gap.js';
 import { mergeOpenings, castingLink, groupOpenings } from '../src/announcement-links.js';
 import { venueName } from '../src/venue.js';
 import { cleanMarkupText, isProductPage, sourceLinkLabel } from '../src/source-content.js';
@@ -190,7 +190,7 @@ const now = listed.filter(s => s.from <= today).sort((a, b) => a.to.localeCompar
 const soon = listed.filter(s => s.from > today).sort((a, b) => a.from.localeCompare(b.from));
 const card = (s, i) => `<li><a class="card" href="${showPath(s.id)}">${posterBox(s, i === 0 ? 'high' : i < 4)}<div class="info">
   <h3>${esc(s.title)}</h3><p>${period(s)}</p><p class="muted">${esc(s.venue)}</p>
-  ${castingMap.has(s.id) ? '<span class="badge">캐스팅표 있음</span>' : ''}</div></a></li>`;
+  ${castingMap.has(s.id) ? '<span class="badge">캐스팅표 있음</span>' : isResident(s, false) ? '<span class="badge badge-resident">상설</span>' : ''}</div></a></li>`;
 
 // 1) 첫 화면
 await emit('index.html', page({
@@ -257,7 +257,7 @@ for (const s of shows) {
     `${s.title} 공연 일정과 티켓 오픈, 예매처를 한 번에.`,
     `${period(s)}, ${s.venue}.`,
     castNames ? `출연 ${castNames}.` : '',
-    '회차별 캐스팅표는 공개되는 대로 모아 둡니다.',
+    isResident(s, false) ? '상설 공연이라 회차별 스케줄표가 없습니다.' : '회차별 캐스팅표는 공개되는 대로 모아 둡니다.',
   ]).filter(Boolean).join(' '), 155);
   const pageTitle = hasCasting ? `${s.title} 캐스팅 스케줄·티켓 오픈` : `${s.title} 공연 일정·티켓 오픈·출연진`;
 
@@ -296,7 +296,7 @@ for (const s of shows) {
       <h1>${esc(s.title)}</h1>
       <dl>${rows.map(([k, v]) => `<dt>${k}</dt><dd>${esc(v)}</dd>`).join('')}</dl>
       <div class="links">${links.map(l => `<a class="btn" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.name)} 예매</a>`).join('')}</div>
-      <a class="link naver-link" href="${naver}" target="_blank" rel="noopener">네이버에서 캐스팅 일정 보기 ↗</a>
+      ${isResident(s, castingMap.has(s.id)) ? '' : `<a class="link naver-link" href="${naver}" target="_blank" rel="noopener">네이버에서 캐스팅 일정 보기 ↗</a>`}
       ${officialCastingLinks(s.id,esc)}
     </div></section>
     <section><h2>캐스팅 스케줄</h2>${castingHtml}</section>
