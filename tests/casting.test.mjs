@@ -47,3 +47,14 @@ test('새 작업 환경에서 상세 이미지 자동 다운로드·상태 저�
   const manifest=JSON.parse(await readFile(join(root,'data/casting/image-sources.json'),'utf8'));assert.equal(manifest.shows.PF123.images.length,1);assert.equal(manifest.shows.PF123.status,'images_need_extraction');assert.equal(manifest.shows.PF123.images[0].changed,true);
  }finally{await rm(root,{recursive:true,force:true});}
 });
+test('표 입력 파일이 해를 넘기면 1월 회차를 다음 해로 저장하고 원본 주소를 남긴다',async()=>{
+ const root=await mkdtemp(join(tmpdir(),'import-test-'));
+ try {
+  await mkdir(join(root,'scripts/lib'),{recursive:true});await mkdir(join(root,'data/casting/src'),{recursive:true});
+  for(const file of ['scripts/import-casting.mjs','scripts/lib/casting-file.mjs'])await copyFile(new URL('../'+file,import.meta.url),join(root,file));
+  await writeFile(join(root,'data/casting/src/PF1.txt'),'# mt20id: PF1\n# title: 작품\n# year: 2026\n# roles: 하드_맨\n# auto: verified-image\n# sourceImage: https://a.test/1.jpg\n1231 목 20:00 가나다\n0101 금 18:00 가나다\n');
+  execFileSync(process.execPath,[join(root,'scripts/import-casting.mjs')],{stdio:'pipe'});
+  const saved=JSON.parse(await readFile(join(root,'data/casting/PF1.json'),'utf8'));
+  assert.deepEqual(saved.shows.map(s=>s.date),['2026-12-31','2027-01-01']);assert.deepEqual(saved.roles,['하드 맨']);assert.equal(saved.sourceImage,'https://a.test/1.jpg');
+ }finally{await rm(root,{recursive:true,force:true});}
+});

@@ -1,0 +1,16 @@
+# mt20id: PF308266
+# title: The Mission: K 새벽을 연 사람들
+# year: 2027
+# roles: 알렌 언더우드 에비슨 세브란스
+# source: 제작사 캐스팅 스케줄 이미지 (NOL 게시, 원본 대조 확인)
+# sourcePage: https://nol.yanolja.com/ticket/products/P0004950
+# sourceImage: https://ticketimage.interpark.com/Play/image/etc/P0/P0004950-02.jpg
+# checkedAt: 2026-12-27
+# auto: verified-image
+0113 수 19:30 한지상 신은총 김동준 강균성
+0114 목 19:30 한지상 신은총 김동준 강균성
+0115 금 14:30 한지상 신은총 김동준 강균성
+0115 금 19:30 한지상 신은총 김동준 강균성
+0116 토 14:00 한지상 신은총 김동준 강균성
+0116 토 18:30 한지상 신은총 김동준 강균성
+0117 일 15:00 한지상 신은총 김동준 강균성
