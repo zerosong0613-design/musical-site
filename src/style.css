@@ -184,13 +184,23 @@ footer p { margin: 2px 0; }
 }
 
 /* 브라우저에 저장하는 즐겨찾기: 다른 버튼과 같은 모서리·테마 색, 별은 선(안 함)과 채움(함) */
-.favorite-btn { display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--line); border-radius: var(--r-sm); padding: 4px 10px; background: none; color: var(--muted); cursor: pointer; font: inherit; font-size: .85rem; transition: border-color .15s ease, color .15s ease; }
+.favorite-btn { white-space: nowrap; display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--line); border-radius: var(--r-sm); padding: 4px 10px; background: none; color: var(--muted); cursor: pointer; font: inherit; font-size: .85rem; transition: border-color .15s ease, color .15s ease; }
 .favorite-btn:hover { border-color: var(--text); color: var(--text); }
 .favorite-btn .star { fill: none; flex: none; }
 .favorite-btn[aria-pressed="true"] { color: var(--accent); border-color: currentColor; }
 .favorite-btn[aria-pressed="true"] .star { fill: currentColor; }
 .favorite-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .detail .favorite-btn { margin-bottom: 16px; }
+.official-links { display: flex; flex-wrap: wrap; gap: 4px 16px; margin-top: 12px; }
+.official-links .link { margin-left: 0; white-space: nowrap; }
+/* 좁은 화면: 즐겨찾기는 포스터 옆 제목 아래에, 공식 안내는 전체 폭으로 */
+@media (max-width: 640px) {
+  .detail:has(.favorite-btn) .poster { grid-row: span 2; }
+  .detail:has(.favorite-btn) h1 { align-self: end; }
+  .detail .favorite-btn { align-self: start; justify-self: start; margin-bottom: 0; }
+  .official-links { grid-column: 1 / -1; margin-top: 0; }
+  .official-links span { flex-basis: 100%; }
+}
 
 .favorite-mark { position: absolute; top: 6px; right: 6px; z-index: 1; display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: var(--surface); border: 1px solid var(--line); color: var(--accent); pointer-events: none; }
 .favorite-mark .star { width: 14px; height: 14px; fill: currentColor; }

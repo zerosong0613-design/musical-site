@@ -6,5 +6,5 @@ const sources={
 };
 export function officialCastingLinks(id,esc) {
  const links=sources[id];
- return links?.length ? `<p class="note">최신 공식 안내: ${links.map(l=>`<a class="link" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)} ↗</a>`).join(' · ')}</p>` : '';
+ return links?.length ? `<p class="note official-links"><span>최신 공식 안내</span>${links.map(l=>`<a class="link" href="${esc(l.url)}" target="_blank" rel="noopener">${esc(l.label)} ↗</a>`).join('')}</p>` : '';
 }
