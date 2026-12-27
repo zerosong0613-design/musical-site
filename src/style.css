@@ -250,3 +250,9 @@ footer p { margin: 2px 0; }
 
 /* 소개 페이지: 문단과 다음 제목 사이를 띄운다 */
 .about h2 { margin-top: 32px; }
+
+/* 맨 위로: 화면 모서리와 브라우저 아래쪽 주소창에 가려지지 않게 안쪽·위쪽에 둔다 */
+.to-top { position: fixed; right: calc(24px + env(safe-area-inset-right)); bottom: calc(80px + env(safe-area-inset-bottom)); z-index: 5; display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 1px solid var(--line); border-radius: 50%; background: var(--surface); color: var(--text); cursor: pointer; }
+.to-top[hidden] { display: none; }
+.to-top:hover { border-color: var(--text); }
+.to-top:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
