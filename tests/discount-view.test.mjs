@@ -55,3 +55,10 @@ test('누락·중복·빈 조회로 노션 스냅샷을 지우지 않고 검수�
  assert.deepEqual(hold,[{id:'x-1',status:'review_needed'}]);
  assert.equal(activeDiscounts(mergeDiscounts([n],hold),today,shows).length,0);
 });
+
+test('모바일 날짜 선택은 그리드 안의 고정 래퍼와 빈 상태 안내를 사용한다',()=>{
+ const empty=discountControls(blankDiscountFilters(),shows,d);
+ assert.match(empty,/class="deal-date-box" data-empty="true"><input type="date" name="date"/);
+ assert.match(empty,/class="deal-date-hint" aria-hidden="true">날짜 선택/);
+ assert.match(discountControls({...blankDiscountFilters(),date:'2027-01-15'},shows,d),/class="deal-date-box" data-empty="false"><input type="date" name="date" aria-label="관람일" value="2027-01-15"/);
+});

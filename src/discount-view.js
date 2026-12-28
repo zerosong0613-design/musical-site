@@ -121,7 +121,7 @@ export function discountControls(filters,shows,discounts,summary='') {
     <div class="deal-search"><input type="search" name="query" aria-label="작품명 또는 공연장 검색" placeholder="작품명·공연장 검색" value="${esc(f.query)}" maxlength="100"><button class="btn deal-primary" type="submit">검색</button></div>
     <div class="deal-tabs" aria-label="빠른 할인 필터">${chips.map(([v,n])=>`<button type="button" data-deal-chip="${v}" aria-pressed="${f.chip===v}">${n}</button>`).join('')}</div>
     <div class="deal-filter-grid">
-      <label>관람일<input type="date" name="date" aria-label="관람일" value="${esc(f.date)}"></label>
+      <label class="deal-date-label">관람일<span class="deal-date-box" data-empty="${!f.date}"><input type="date" name="date" aria-label="관람일" value="${esc(f.date)}"><span class="deal-date-hint" aria-hidden="true">날짜 선택</span></span></label>
       ${select('region','지역',[['','전체 지역'],...discountRegions(shows)],f.region)}
       ${select('budget','예산',[['','제한 없음'],['30000','3만원 이하'],['50000','5만원 이하'],['80000','8만원 이하'],['100000','10만원 이하']],f.budget)}
       ${select('type','할인 유형',[['','전체 유형'],...types],f.type)}

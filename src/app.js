@@ -6,7 +6,7 @@ import { isEligibleShow, readLargeOnly, saveLargeOnly } from './show-filter.js?v
 import { mountCasting } from './casting.js?v=20261216-1';
 import { mergeOpenings, castingLink, mobileVendorUrl, groupOpenings } from './announcement-links.js?v=20261228-1';
 import { mergeDiscounts, activeDiscounts, formatRate } from './discounts.js?v=20261228-4';
-import {blankDiscountFilters,groupDiscounts,discountControls,discountCards,discountSummary} from './discount-view.js?v=20261228-1';
+import {blankDiscountFilters,groupDiscounts,discountControls,discountCards,discountSummary} from './discount-view.js?v=20261228-2';
 import { readFavorites, saveFavorites, syncFavorites, canonicalizeFavorites, favoritesFirst, favoritesLink, favoritesFromLink, MAX_FAVORITES } from './favorites.js?v=20261227-1';
 import { resolveShows, canonicalId } from './manual-shows.js?v=20261104-2';
 import { castingGap, castingGapHtml, naverCastingUrl, isResident } from './casting-gap.js?v=20261227-1';
@@ -428,6 +428,7 @@ function renderDiscounts() {
     const fd=new FormData(form);
     for(const k of ['query','actor','date','region','budget','type','vendor','sort']) dealView[k]=String(fd.get(k)??'').trim();
     dealView.advanced=!!form.querySelector('.deal-advanced')?.open;
+    const dateBox=form.querySelector('.deal-date-box'); if(dateBox)dateBox.dataset.empty=String(!dealView.date);
   };
   function renderResults(loading=false) {
     const context={today:today(),now:Date.now(),favorites,casting:data.casting,castingFiles:data.castingFiles,isPhone};
