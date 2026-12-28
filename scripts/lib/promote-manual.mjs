@@ -9,6 +9,7 @@ import { manualAliases } from '../../src/manual-shows.js';
 const ID_FILES = [
   'data/notices.json', 'data/openings.json', 'data/openings.manual.json',
   'data/announcements.json', 'data/announcements.manual.json',
+  'data/discounts.json', 'data/discounts.manual.json',
   'data/casting/events.json',
 ];
 // 작품 번호를 키로 쓰는 파일. 다음 수집 때 다시 만들어지지만, 그 사이 낡은 키가 남지 않게 옮긴다.

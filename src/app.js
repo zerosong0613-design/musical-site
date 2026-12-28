@@ -5,6 +5,7 @@ import { actorMatch } from './actor-search.js?v=20261104-1';
 import { isEligibleShow, readLargeOnly, saveLargeOnly } from './show-filter.js?v=20261104-1';
 import { mountCasting } from './casting.js?v=20261216-1';
 import { mergeOpenings, castingLink, mobileVendorUrl, groupOpenings } from './announcement-links.js?v=20261228-1';
+import { mergeDiscounts, activeDiscounts, formatRate } from './discounts.js?v=20261228-1';
 import { readFavorites, saveFavorites, syncFavorites, canonicalizeFavorites, favoritesFirst, favoritesLink, favoritesFromLink, MAX_FAVORITES } from './favorites.js?v=20261227-1';
 import { resolveShows, canonicalId } from './manual-shows.js?v=20261104-2';
 import { castingGap, castingGapHtml, naverCastingUrl, isResident } from './casting-gap.js?v=20261227-1';
@@ -58,7 +59,7 @@ async function getJSON(path, fallback) {
   }
 }
 
-const data = { shows: [], casting: new Map(), castingFiles: new Map(), openings: [], notices: [], aliases: new Map() };
+const data = { shows: [], casting: new Map(), castingFiles: new Map(), openings: [], discounts: [], notices: [], aliases: new Map() };
 const view = { tab: 'now', largeOnly: readLargeOnly(storage), query: '', actor: '', actorLoading: false, from: '', to: '', periodOpen: false, periodLoading: false, favoriteOpen: false, favoriteMessage: '', incoming: [] };
 const actorFailures = new Set();
 async function loadActorSchedules() {
@@ -73,11 +74,13 @@ async function loadActorSchedules() {
 }
 
 async function load() {
-  const [file, castingIndex, auto, manual, notices, events, manualShows, posters, knownAliases, siteNotices] = await Promise.all([
+  const [file, castingIndex, auto, manual, discountAuto, discountManual, notices, events, manualShows, posters, knownAliases, siteNotices] = await Promise.all([
     getJSON('/data/shows.json'),
     getJSON('/data/casting/index.json', []),
     getJSON('/data/openings.json', []),
     getJSON('/data/openings.manual.json', []),
+    getJSON('/data/discounts.json', []),
+    getJSON('/data/discounts.manual.json', []),
     getJSON('/data/notices.json', []),
     getJSON('/data/casting/events.json', []),
     getJSON('/data/shows.manual.json', []),
@@ -102,6 +105,7 @@ async function load() {
     if (!data.casting.has(id)) data.casting.set(id, c);
   }
   data.openings = mergeOpenings(auto.map(withId), manual.map(withId));
+  data.discounts = mergeDiscounts(discountAuto.map(withId), discountManual.map(withId));
   if (file.generatedAt) document.getElementById('updated').textContent = `작품 정보 갱신: ${new Date(file.generatedAt).toLocaleString('ko-KR', { timeZone: 'Asia/Seoul' })}`;
 }
 
@@ -339,6 +343,7 @@ async function renderShow(id, range = {}) {
   ].filter(r => r[1]);
   const naver = naverCastingUrl(s);
   const openings = data.openings.filter(o => o.mt20id === s.id);
+  const discounts = activeDiscounts(data.discounts.filter(d => d.mt20id === s.id), today());
   const notices = data.notices.filter(n => n.mt20id === s.id);
 
   app.innerHTML = `
@@ -359,6 +364,7 @@ async function renderShow(id, range = {}) {
     </section>
     <section><h2>캐스팅 검색</h2><div id="casting"></div></section>
     ${openings.length ? `<section><h2>티켓 오픈</h2>${openingItems(openings)}</section>` : ''}
+    ${discounts.length ? `<section><h2>할인</h2>${discountItems(discounts)}</section>` : ''}
     ${notices.length ? `<section><h2>캐스팅 공지</h2>${noticeItems(notices, { level: 3 })}</section>` : ''}`;
 
   app.querySelector('[data-favorite]').addEventListener('click', () => {
@@ -385,8 +391,38 @@ function renderOpenings() {
   app.innerHTML = `<h1>티켓 오픈 일정</h1>${list.length ? openingItems(list) : '<p class="empty">등록된 오픈 일정이 없습니다.</p>'}`;
 }
 
+const discountPeriod = (from, to) => from && to ? `${dot(from)} ~ ${dot(to)}` : from ? `${dot(from)} ~` : to ? `~ ${dot(to)}` : '';
+function discountItems(list) {
+  return `<ol class="discounts">${list.map(d => {
+    const show = data.shows.find(s => s.id === d.mt20id);
+    const url = vendorUrl(safeUrl(d.url));
+    const sale = discountPeriod(d.saleFrom, d.saleTo);
+    const perf = discountPeriod(d.performanceFrom, d.performanceTo);
+    const rate = formatRate(d.rate);
+    return `<li>
+      <div class="rate">${rate ? esc(rate) : d.salePrice ? esc(d.salePrice) : ''}</div>
+      <div class="what">
+        <strong>${show ? `<a href="/show/${esc(show.id)}">${esc(show.title)}</a>` : esc(d.title)}</strong>
+        <span>${esc(d.discountName)}</span>
+        <span class="muted">${[d.vendor, d.seats, d.salePrice && rate ? d.salePrice : ''].filter(Boolean).map(esc).join(' · ')}</span>
+        ${sale ? `<span class="excerpt">판매 ${esc(sale)}</span>` : ''}
+        ${perf ? `<span class="excerpt">적용 공연 ${esc(perf)}</span>` : ''}
+        ${d.status === 'review_needed' ? '<em class="tag">확인 필요</em>' : ''}
+        ${url ? `<a class="link" href="${esc(url)}" target="_blank" rel="noopener">${sourceLinkLabel(url)}</a>` : ''}
+      </div>
+    </li>`;
+  }).join('')}</ol>`;
+}
+
+function renderDiscounts() {
+  const list = activeDiscounts(data.discounts, today());
+  app.innerHTML = `<h1>할인</h1>
+    <p class="note">예매처 공식 공지와 공식 계정에서 확인한 할인입니다. 판매 종료일이 지난 항목은 숨깁니다. 예매 전 원문을 다시 확인하세요.</p>
+    ${list.length ? discountItems(list) : '<p class="empty">진행 중인 할인이 없습니다.</p>'}`;
+}
+
 const STATIC_PAGES = new Set(['/about', '/updates']);
-const TITLES = { shows: '뮤지컬 모아보기 · 수도권 뮤지컬 캐스팅 스케줄·티켓 오픈', notices: '뮤지컬 캐스팅 공지 | 뮤지컬 모아보기', openings: '뮤지컬 티켓 오픈 일정 | 뮤지컬 모아보기' };
+const TITLES = { shows: '뮤지컬 모아보기 · 수도권 뮤지컬 캐스팅 스케줄·티켓 오픈', notices: '뮤지컬 캐스팅 공지 | 뮤지컬 모아보기', openings: '뮤지컬 티켓 오픈 일정 | 뮤지컬 모아보기', discounts: '뮤지컬 할인 | 뮤지컬 모아보기' };
 
 const documentPath = location.pathname.replace(/\/+$/, '') || '/';
 const documentWasEnded = Boolean(app.querySelector('[data-ended-show]'));
@@ -407,7 +443,7 @@ function route() {
     else if (!app.querySelector('[data-show-not-found]')) renderShow(show[1]);
     return;
   }
-  const nav = { '/openings': 'openings', '/notices': 'notices' }[path] ?? 'shows';
+  const nav = { '/openings': 'openings', '/notices': 'notices', '/discounts': 'discounts' }[path] ?? 'shows';
   document.querySelectorAll('[data-nav]').forEach(a => a.toggleAttribute('aria-current', a.dataset.nav === nav));
   document.title = TITLES[nav];
   window.scrollTo(0, 0);
@@ -415,6 +451,7 @@ function route() {
   if (show) { const params = new URLSearchParams(location.search); renderShow(show[1], {from: params.get('from'), to: params.get('to'), actor: params.get('actor')}); }
   else if (path === '/openings') renderOpenings();
   else if (path === '/notices') renderNotices();
+  else if (path === '/discounts') renderDiscounts();
   else renderList();
 }
 

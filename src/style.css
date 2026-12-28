@@ -167,6 +167,12 @@ footer p { margin: 2px 0; }
 @media (max-width: 640px) {
   .openings li { grid-template-columns: 1fr; gap: 4px; }
 }
+.discounts { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.discounts li { display: grid; grid-template-columns: 6.5em 1fr; gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--line); align-items: baseline; }
+.discounts .rate { font-weight: 600; font-variant-numeric: tabular-nums; }
+@media (max-width: 640px) {
+  .discounts li { grid-template-columns: 1fr; gap: 4px; }
+}
 .tablewrap + .note, .panel + .note { margin-top: 12px; }
 
 /* 좁은 화면: 머리말은 두 줄로, 상세 정보는 포스터 아래 전체 폭으로 */

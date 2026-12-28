@@ -36,6 +36,8 @@ jobs:
         continue-on-error: true
       - run: node scripts/fetch-openings.mjs
         continue-on-error: true
+      - run: node scripts/fetch-discounts.mjs
+        continue-on-error: true
       - run: node scripts/fetch-announcements.mjs
         continue-on-error: true
         env:
