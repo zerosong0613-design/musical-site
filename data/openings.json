@@ -1,16 +1,5 @@
 [
  {
-  "id": "nol-26010372",
-  "at": "2026-12-21 11:00",
-  "title": "뮤지컬〈알사탕〉- 서울숲 22차 티켓오픈",
-  "vendor": "NOL 티켓",
-  "round": "22차",
-  "exclusive": false,
-  "presale": false,
-  "url": "https://nol.yanolja.com/ticket/products/26010372",
-  "mt20id": null
- },
- {
   "id": "yes24-18994",
   "at": "2026-12-22 12:00",
   "title": "뮤지컬 [마하고니] 마지막 티켓오픈 안내",
@@ -392,6 +381,28 @@
   ]
  },
  {
+  "id": "nol-26018095",
+  "at": "2026-12-30 10:00",
+  "title": "트니트니 뮤지컬 트니와 프렌즈 〈꿈나라 마법사〉 - 서울 티켓오픈",
+  "vendor": "NOL 티켓",
+  "round": "",
+  "exclusive": false,
+  "presale": false,
+  "url": "https://nol.yanolja.com/ticket/products/26018095",
+  "mt20id": null
+ },
+ {
+  "id": "ticketlink-66907",
+  "at": "2026-12-30 10:00",
+  "title": "트니트니 뮤지컬 트니와 프렌즈 <꿈나라 마법사> - 서울 티켓오픈 안내",
+  "vendor": "티켓링크",
+  "round": "",
+  "exclusive": true,
+  "presale": false,
+  "url": "https://www.ticketlink.co.kr/help/notice/66907",
+  "mt20id": null
+ },
+ {
   "id": "nol-26015650",
   "at": "2026-12-30 14:00",
   "title": "뮤지컬 〈해밀턴〉 내한공연 - 서울 (Musical HAMILTON) 티켓오픈",
@@ -435,6 +446,36 @@
   "auto": "announcement",
   "announcementIds": [
    "announcement-1688c95b6771502454d8"
+  ]
+ },
+ {
+  "id": "yes24-19042",
+  "at": "2027-01-04 14:00",
+  "title": "식스 더 뮤지컬(SIX THE MUSICAL) 4차 티켓오픈 안내",
+  "vendor": "예스24",
+  "round": "4차",
+  "exclusive": false,
+  "presale": false,
+  "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=19042",
+  "mt20id": "PF302744",
+  "auto": "announcement",
+  "announcementIds": [
+   "announcement-0ea2734ca2fdc50a0bbc"
+  ]
+ },
+ {
+  "id": "nol-26016751",
+  "at": "2027-01-04 14:00",
+  "title": "식스 더 뮤지컬(SIX THE MUSICAL) 티켓오픈",
+  "vendor": "NOL 티켓",
+  "round": "",
+  "exclusive": false,
+  "presale": false,
+  "url": "https://nol.yanolja.com/ticket/products/26016751",
+  "mt20id": "PF302744",
+  "auto": "announcement",
+  "announcementIds": [
+   "announcement-701774649486e32ca167"
   ]
  },
  {
