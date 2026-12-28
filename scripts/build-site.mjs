@@ -4,6 +4,7 @@
 import { readFile, writeFile, mkdir, rm, cp, readdir } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { isEligibleShow } from '../src/show-filter.js';
+import { renderSiteUpdates } from './lib/site-updates.mjs';
 import { resolveShows, canonicalId, letters } from '../src/manual-shows.js';
 import { castingGap, castingGapHtml, naverCastingUrl, isResident } from '../src/casting-gap.js';
 import { mergeOpenings, castingLink, groupOpenings } from '../src/announcement-links.js';
@@ -408,23 +409,11 @@ await emit('about.html', page({
 
 // 운영 공지: 사이트 기능이 바뀐 내용을 모은다. 내용은 data/site-notices.json 맨 앞에 추가한다.
 const siteNotices = await read('data/site-notices.json', []);
-const updateSection = n => `<section id="${esc(n.id)}">
-      <h2>${esc(n.title)}</h2>
-      <p class="note"><time datetime="${esc(n.date)}">${dot(n.date)}</time></p>
-      ${n.groups.map(g => `<h3>${esc(g.title)}</h3><dl>${g.items.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join('')}</dl>`).join('')}
-    </section>`;
-const pastUpdates = siteNotices.slice(1);
 await emit('updates.html', page({
   path: '/updates',
   title: `운영 공지 | ${SITE_NAME}`,
   description: '뮤지컬 모아보기의 새 기능과 고친 문제를 알려 드립니다.',
-  body: `<article class="about updates" data-static-page>
-    <h1>운영 공지</h1>
-    ${siteNotices[0] ? updateSection(siteNotices[0]) : '<p class="empty">운영 공지가 없습니다.</p>'}
-    ${pastUpdates.length ? `<nav class="updates-archive" aria-label="지난 수정 공지">
-      <h2>지난 수정 기록</h2><ul>${pastUpdates.map(n => `<li><time datetime="${esc(n.date)}">${dot(n.date)}</time><a href="#${esc(n.id)}">${esc(n.title)}</a></li>`).join('')}</ul></nav>
-      <div class="updates-history">${pastUpdates.map(updateSection).join('')}</div>` : ''}
-  </article>`,
+  body: renderSiteUpdates(siteNotices),
 }));
 
 // 끝난 공연은 기존 주소로만 접근할 수 있는 기록으로 둔다.

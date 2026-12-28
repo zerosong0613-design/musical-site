@@ -423,3 +423,13 @@ footer p { margin: 2px 0; }
 .updates-archive time { color: var(--muted); font-size: .8rem; }
 .updates-archive a { font-weight: 600; font-size: .9rem; text-underline-offset: 3px; }
 .updates-history section { scroll-margin-top: 12px; }
+
+/* 지난 운영 공지는 목록 자체가 펼침 컨트롤이다. 본문은 처음부터 노출하지 않는다. */
+.updates-archive .update-record { border-bottom: 1px solid var(--line); margin: 0; }
+.updates-archive .update-record:last-child { border-bottom: 0; }
+.update-record summary { display: list-item; cursor: pointer; padding: 12px 4px; font-weight: 600; line-height: 1.55; }
+.update-record summary time { font-weight: 500; margin-right: 6px; white-space: nowrap; }
+.update-record summary span { text-decoration: underline; text-underline-offset: 3px; }
+.update-record summary:focus-visible { outline: 2px solid var(--sat); outline-offset: 2px; border-radius: 4px; }
+.update-record-body { padding: 0 4px 12px; }
+.update-record-body h3:first-child { margin-top: 8px; }
