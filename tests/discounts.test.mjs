@@ -4,7 +4,6 @@ import { mergeDiscounts, activeDiscounts, isActiveDiscount, isXDiscount, formatR
 import {
   extractDiscounts, matchDiscountShow, plausibleDiscount, preserveFailedNoticeDiscounts, vendorCollectionStatus,
 } from '../scripts/lib/discounts.mjs';
-import { readFile } from 'node:fs/promises';
 
 test('수동 할인 항목이 같은 id의 자동 항목을 덮어쓴다', () => {
   const auto = [{ id: 'ticketlink-1-조기예매', discountName: '자동', saleTo: '2027-01-04', title: '가' }];
@@ -84,19 +83,22 @@ test('숫자 할인율은 퍼센트 기호를 붙여 보여 준다', () => {
   assert.equal(formatRate(null), '');
 });
 
-test('앨런 튜링 25% 조기예매는 적용 공연 기간이 다르면 둘 다 남긴다', async () => {
-  const auto = JSON.parse(await readFile(new URL('../data/discounts.json', import.meta.url), 'utf8'));
-  const manual = JSON.parse(await readFile(new URL('../data/discounts.manual.json', import.meta.url), 'utf8'));
-  const merged = mergeDiscounts(auto, manual);
-  const pair = merged.filter(d => d.mt20id === 'PF304068' && d.discountName === '조기예매 할인' && String(d.rate).includes('25'));
-  assert.equal(pair.length, 2);
-  assert.deepEqual(pair.map(d => [d.performanceFrom, d.performanceTo]).sort(), [
-    ['2026-12-22', '2027-01-03'],
-    ['2027-01-05', '2027-01-24'],
-  ]);
-  const shown = activeDiscounts(pair, '2026-12-28');
-  assert.equal(shown.length, 2);
-  assert.deepEqual(shown.map(d => d.id).sort(), ['yes24-18838-조기예매할인', 'yes24-18935-조기예매할인']);
+// 자동 수집이 갱신하는 data/discounts.json의 건수를 고정하면 새 회차 공지가
+// 정상 추가될 때도 전체 갱신이 막힌다. 고정 예제로 기간별 보존 동작을 검증한다.
+test('앨런 튜링 25% 조기예매는 새 공연 구간이 추가되어도 모두 남긴다', () => {
+  const base = { mt20id: 'PF304068', discountName: '조기예매 할인',
+    vendor: '예스24', rate: '25%', status: 'verified' };
+  const initial = [
+    { ...base, id: 'yes24-18838-조기예매할인', performanceFrom: '2026-12-22', performanceTo: '2027-01-03' },
+    { ...base, id: 'yes24-18935-조기예매할인', performanceFrom: '2027-01-05', performanceTo: '2027-01-24' },
+  ];
+  const added = { ...base, id: 'fixture-third-round', performanceFrom: '2027-01-26', performanceTo: '2027-02-09' };
+  assert.deepEqual(activeDiscounts(mergeDiscounts(initial, []), '2026-12-28').map(d => d.id).sort(),
+    initial.map(d => d.id).sort());
+  const merged = mergeDiscounts([...initial, added], []);
+  assert.deepEqual(activeDiscounts(merged, '2026-12-28').map(d => d.id).sort(),
+    [...initial, added].map(d => d.id).sort());
+  assert.deepEqual(activeDiscounts(merged, '2027-01-25').map(d => d.id), [added.id]);
 });
 
 test('적용 공연 기간이 다른 같은 할인명·할인율은 목록에서 합치지 않는다', () => {
