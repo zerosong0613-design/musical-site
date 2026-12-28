@@ -5,7 +5,8 @@ import { resolveShows } from '../src/manual-shows.js';
 import { isXDiscount, isNoticeDiscount } from '../src/discounts.js';
 import { isBlocked } from './lib/source-images.mjs';
 import {
-  extractDiscounts, isDiscountNotice, matchDiscountShow, noticePlain, plausibleDiscount, skipNotice, slugName,
+  extractDiscounts, isDiscountNotice, matchDiscountShow, noticePlain, plausibleDiscount, preserveFailedNoticeDiscounts,
+  skipNotice, slugName, vendorCollectionStatus,
 } from './lib/discounts.mjs';
 import { isProductPage } from '../src/source-content.js';
 
@@ -154,11 +155,15 @@ const collected = [];
 const failedVendors = new Set();
 const blocked = [];
 let failed = 0;
+let partial = 0;
 
 for (const [vendor, load] of Object.entries(SOURCES)) {
   try {
     const notices = await load();
     let kept = 0;
+    const failedNotices = [];
+    let noticeFailures = 0;
+    let blockedNotices = 0;
     for (const notice of notices) {
       let body = '';
       try {
@@ -166,10 +171,10 @@ for (const [vendor, load] of Object.entries(SOURCES)) {
         await sleep(350);
       } catch (e) {
         const status = Number(String(e.message).match(/HTTP (\d+)/)?.[1]);
-        if (blockedStatus(status) || /접근 제한/.test(e.message)) {
-          console.error(`  skip ${notice.url}: ${e.message}`);
-          continue;
-        }
+        const blocked = blockedStatus(status) || /접근 제한/.test(e.message);
+        if (blocked) blockedNotices++;
+        else noticeFailures++;
+        failedNotices.push(notice);
         console.error(`  skip ${notice.url}: ${e.message}`);
         continue;
       }
@@ -205,7 +210,19 @@ for (const [vendor, load] of Object.entries(SOURCES)) {
         kept++;
       }
     }
-    console.log(`✓ ${vendor}: 할인 ${kept}건`);
+    const restored = preserveFailedNoticeDiscounts(
+      previous.filter(p => isNoticeDiscount(p)),
+      collected,
+      failedNotices,
+    );
+    collected.push(...restored);
+    const status = vendorCollectionStatus({ noticeFailures, blockedNotices });
+    if (status === 'partial') {
+      partial++;
+      console.error(`△ ${vendor}: 할인 ${kept}건, 공지 조회 실패 ${noticeFailures + blockedNotices}건 (기존 항목 ${restored.length}건 유지)`);
+    } else {
+      console.log(`✓ ${vendor}: 할인 ${kept}건`);
+    }
   } catch (e) {
     failed++;
     failedVendors.add(vendor);
@@ -236,4 +253,5 @@ const discounts = [...byId.values()].sort((a, b) =>
 await writeFile(new URL('data/discounts.json', ROOT), JSON.stringify(discounts, null, 1) + '\n');
 console.log(`할인 ${discounts.length}건 저장 (X·기타 ${preserved.length}건 유지)`);
 if (blocked.length) console.log(`차단된 출처: ${blocked.join(', ')}`);
+if (partial) console.error(`부분 실패: 공지 조회가 실패한 예매처 ${partial}곳 (이전 할인 유지)`);
 if (failed === Object.keys(SOURCES).length) process.exit(1);

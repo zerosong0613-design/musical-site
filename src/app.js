@@ -5,7 +5,7 @@ import { actorMatch } from './actor-search.js?v=20261104-1';
 import { isEligibleShow, readLargeOnly, saveLargeOnly } from './show-filter.js?v=20261104-1';
 import { mountCasting } from './casting.js?v=20261216-1';
 import { mergeOpenings, castingLink, mobileVendorUrl, groupOpenings } from './announcement-links.js?v=20261228-1';
-import { mergeDiscounts, activeDiscounts, formatRate } from './discounts.js?v=20261228-1';
+import { mergeDiscounts, activeDiscounts, formatRate } from './discounts.js?v=20261228-2';
 import { readFavorites, saveFavorites, syncFavorites, canonicalizeFavorites, favoritesFirst, favoritesLink, favoritesFromLink, MAX_FAVORITES } from './favorites.js?v=20261227-1';
 import { resolveShows, canonicalId } from './manual-shows.js?v=20261104-2';
 import { castingGap, castingGapHtml, naverCastingUrl, isResident } from './casting-gap.js?v=20261227-1';
@@ -343,7 +343,7 @@ async function renderShow(id, range = {}) {
   ].filter(r => r[1]);
   const naver = naverCastingUrl(s);
   const openings = data.openings.filter(o => o.mt20id === s.id);
-  const discounts = activeDiscounts(data.discounts.filter(d => d.mt20id === s.id), today());
+  const discounts = activeDiscounts(data.discounts.filter(d => d.mt20id === s.id), today(), data.shows);
   const notices = data.notices.filter(n => n.mt20id === s.id);
 
   app.innerHTML = `
@@ -415,9 +415,9 @@ function discountItems(list) {
 }
 
 function renderDiscounts() {
-  const list = activeDiscounts(data.discounts, today());
+  const list = activeDiscounts(data.discounts, today(), data.shows);
   app.innerHTML = `<h1>할인</h1>
-    <p class="note">예매처 공식 공지와 공식 계정에서 확인한 할인입니다. 판매 종료일이 지난 항목은 숨깁니다. 예매 전 원문을 다시 확인하세요.</p>
+    <p class="note">예매처 공식 공지와 공식 계정에서 확인한 할인입니다. 판매 종료일이나 적용 공연이 지난 항목은 숨깁니다. 예매 전 원문을 다시 확인하세요.</p>
     ${list.length ? discountItems(list) : '<p class="empty">진행 중인 할인이 없습니다.</p>'}`;
 }
 

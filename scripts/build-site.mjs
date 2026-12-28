@@ -53,12 +53,12 @@ const { shows: merged, aliases } = resolveShows(file.shows, manualShows, knownAl
 const withId = x => ({ ...x, mt20id: canonicalId(x.mt20id, aliases) });
 const openingsAll = mergeOpenings((await read('data/openings.json', [])).map(withId), (await read('data/openings.manual.json', [])).map(withId));
 const discountsAll = mergeDiscounts((await read('data/discounts.json', [])).map(withId), (await read('data/discounts.manual.json', [])).map(withId));
-const discountsActive = activeDiscounts(discountsAll, today);
 const noticesRaw = (await read('data/notices.json', [])).map(withId);
 const events = (await read('data/casting/events.json', [])).map(withId);
 
 // 화면·설명·구조화 데이터 모두 겹친 괄호를 뺀 공연장 이름을 쓴다.
 const shows = merged.map(s => ({ ...s, venue: venueName(s.venue), poster: safeUrl(s.poster) || safeUrl(posters[s.id]?.url) }));
+const discountsActive = activeDiscounts(discountsAll, today, shows);
 // 캐스팅은 작품 번호로 찾는다. KOPIS 번호 파일이 있으면 그쪽을, 없으면 임시 번호 파일을 쓴다.
 const byKopisFirst = [...castingIndex].sort((a, b) => aliases.has(a.mt20id) - aliases.has(b.mt20id));
 const castingMap = new Map();
@@ -352,9 +352,9 @@ await emit('openings.html', page({
 await emit('discounts.html', page({
   path: '/discounts',
   title: `뮤지컬 할인 | ${SITE_NAME}`,
-  description: `예매처 공식 공지와 공식 계정에서 확인한 뮤지컬 할인 ${discountsActive.length}건을 모아 보여 줍니다. 판매 종료일이 지난 항목은 숨깁니다.`,
+  description: `예매처 공식 공지와 공식 계정에서 확인한 뮤지컬 할인 ${discountsActive.length}건을 모아 보여 줍니다. 판매 종료일이나 적용 공연이 지난 항목은 숨깁니다.`,
   body: `<h1>할인</h1>
-    <p class="note">예매처 공식 공지와 공식 계정에서 확인한 할인입니다. 판매 종료일이 지난 항목은 숨깁니다. 예매 전 원문을 다시 확인하세요.</p>
+    <p class="note">예매처 공식 공지와 공식 계정에서 확인한 할인입니다. 판매 종료일이나 적용 공연이 지난 항목은 숨깁니다. 예매 전 원문을 다시 확인하세요.</p>
     ${discountsActive.length ? discountItems(discountsActive) : '<p class="empty">진행 중인 할인이 없습니다.</p>'}`,
 }));
 

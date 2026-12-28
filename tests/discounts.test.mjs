@@ -1,7 +1,10 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { mergeDiscounts, activeDiscounts, isActiveDiscount, isXDiscount, formatRate } from '../src/discounts.js';
-import { extractDiscounts, matchDiscountShow, plausibleDiscount } from '../scripts/lib/discounts.mjs';
+import {
+  extractDiscounts, matchDiscountShow, plausibleDiscount, preserveFailedNoticeDiscounts, vendorCollectionStatus,
+} from '../scripts/lib/discounts.mjs';
+import { readFile } from 'node:fs/promises';
 
 test('수동 할인 항목이 같은 id의 자동 항목을 덮어쓴다', () => {
   const auto = [{ id: 'ticketlink-1-조기예매', discountName: '자동', saleTo: '2027-01-04', title: '가' }];
@@ -79,4 +82,71 @@ test('숫자 할인율은 퍼센트 기호를 붙여 보여 준다', () => {
   assert.equal(formatRate(25), '25%');
   assert.equal(formatRate('20%'), '20%');
   assert.equal(formatRate(null), '');
+});
+
+test('앨런 튜링 25% 조기예매는 적용 공연 기간이 다르면 둘 다 남긴다', async () => {
+  const auto = JSON.parse(await readFile(new URL('../data/discounts.json', import.meta.url), 'utf8'));
+  const manual = JSON.parse(await readFile(new URL('../data/discounts.manual.json', import.meta.url), 'utf8'));
+  const merged = mergeDiscounts(auto, manual);
+  const pair = merged.filter(d => d.mt20id === 'PF304068' && d.discountName === '조기예매 할인' && String(d.rate).includes('25'));
+  assert.equal(pair.length, 2);
+  assert.deepEqual(pair.map(d => [d.performanceFrom, d.performanceTo]).sort(), [
+    ['2026-12-22', '2027-01-03'],
+    ['2027-01-05', '2027-01-24'],
+  ]);
+  const shown = activeDiscounts(pair, '2026-12-28');
+  assert.equal(shown.length, 2);
+  assert.deepEqual(shown.map(d => d.id).sort(), ['yes24-18838-조기예매할인', 'yes24-18935-조기예매할인']);
+});
+
+test('적용 공연 기간이 다른 같은 할인명·할인율은 목록에서 합치지 않는다', () => {
+  const list = [
+    { id: 'yes24-18838-조기예매할인', mt20id: 'PF304068', discountName: '조기예매 할인', vendor: '예스24', rate: '25%', status: 'verified', performanceFrom: '2026-12-22', performanceTo: '2027-01-03' },
+    { id: 'yes24-18935-조기예매할인', mt20id: 'PF304068', discountName: '조기예매 할인', vendor: '예스24', rate: '25%', status: 'verified', performanceFrom: '2027-01-05', performanceTo: '2027-01-24' },
+  ];
+  assert.deepEqual(activeDiscounts(list, '2026-12-28').map(d => d.id), ['yes24-18838-조기예매할인', 'yes24-18935-조기예매할인']);
+});
+
+test('saleTo가 없는 식스 할인은 적용 공연이 끝난 다음 날 숨긴다', () => {
+  const six = {
+    id: 'x-2137375484988231694', mt20id: 'PF302744', discountName: '타임티켓 비지정석 특가',
+    vendor: '타임티켓', rate: 40, status: 'verified', saleTo: null,
+    performanceFrom: '2027-01-12', performanceTo: '2027-01-24',
+  };
+  assert.equal(isActiveDiscount(six, '2027-01-24'), true);
+  assert.equal(isActiveDiscount(six, '2027-01-25'), false);
+  assert.deepEqual(activeDiscounts([six], '2027-01-24').map(d => d.id), ['x-2137375484988231694']);
+  assert.deepEqual(activeDiscounts([six], '2027-01-25').map(d => d.id), []);
+});
+
+test('saleTo와 performanceTo가 없으면 작품 종료일로 숨기고 saleTo는 지어내지 않는다', () => {
+  const item = { id: 'yes24-19042-재관람할인', mt20id: 'PF302744', discountName: '재관람 할인', vendor: '예스24', rate: '20%', status: 'verified' };
+  const shows = [{ id: 'PF302744', to: '2027-03-01' }];
+  assert.equal(item.saleTo, undefined);
+  assert.equal(isActiveDiscount(item, '2027-03-01', shows[0]), true);
+  assert.equal(isActiveDiscount(item, '2027-03-02', shows[0]), false);
+  assert.deepEqual(activeDiscounts([item], '2027-03-02', shows).map(d => d.id), []);
+  assert.equal(item.saleTo, undefined);
+});
+
+test('saleTo가 있으면 적용 공연 종료일보다 saleTo를 우선한다', () => {
+  const item = { id: 'a', mt20id: 'PF1', status: 'verified', saleTo: '2027-01-31', performanceTo: '2027-01-24' };
+  assert.equal(isActiveDiscount(item, '2027-01-25'), true);
+  assert.equal(isActiveDiscount(item, '2027-02-01'), false);
+});
+
+test('개별 공지 조회가 실패하면 이전 할인을 남기고 부분 실패로 기록한다', () => {
+  const previous = [
+    { id: 'yes24-18935-조기예매할인', vendor: '예스24', source: '예스24', discountName: '조기예매 할인', url: 'https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18935' },
+    { id: 'yes24-18838-조기예매할인', vendor: '예스24', source: '예스24', discountName: '조기예매 할인', url: 'https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18838' },
+    { id: 'x-2137352844298928339', vendor: '예스24, 놀티켓, 네이버', source: 'https://x.com/HJCULTURE/status/2137352844298928339', discountName: '신년이 오면 모든 게 제로' },
+  ];
+  const collected = [previous[1]];
+  const failedNotices = [{ noticeId: 'yes24-18935', url: 'https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18935' }];
+  const restored = preserveFailedNoticeDiscounts(previous.filter(d => !isXDiscount(d)), collected, failedNotices);
+  assert.deepEqual(restored.map(d => d.id), ['yes24-18935-조기예매할인']);
+  assert.equal(vendorCollectionStatus({ noticeFailures: 1 }), 'partial');
+  assert.equal(vendorCollectionStatus({ blockedNotices: 1 }), 'partial');
+  assert.equal(vendorCollectionStatus({}), 'success');
+  assert.equal(vendorCollectionStatus({ vendorFailed: true }), 'failed');
 });

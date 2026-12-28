@@ -1,4 +1,4 @@
-// 할인 자동 수집분과 수동 확인분을 합치고, 판매가 끝난 항목은 화면에서 숨긴다.
+// 할인 자동 수집분과 수동 확인분을 합치고, 판매·적용 공연이 끝난 항목은 화면에서 숨긴다.
 const NOTICE_VENDORS = new Set(['예스24', '티켓링크', 'NOL 티켓', '멜론티켓']);
 
 export function isXDiscount(entry) {
@@ -19,7 +19,7 @@ export function formatRate(rate) {
 }
 
 export function mergeDiscounts(auto, manual) {
-  const key = d => d.id || `${d.mt20id ?? ''}|${d.discountName ?? ''}|${d.vendor ?? ''}|${d.saleFrom ?? ''}|${d.url ?? ''}`;
+  const key = d => d.id || `${d.mt20id ?? ''}|${d.discountName ?? ''}|${d.vendor ?? ''}|${d.saleFrom ?? ''}|${d.url ?? ''}|${d.performanceFrom ?? ''}|${d.performanceTo ?? ''}`;
   const manualIds = new Set((manual ?? []).map(d => d.id).filter(Boolean));
   const result = new Map((auto ?? []).filter(d => !manualIds.has(d.id)).map(d => [key(d), d]));
   for (const d of manual ?? []) result.set(key(d), d);
@@ -30,19 +30,38 @@ export function mergeDiscounts(auto, manual) {
     || String(a.discountName ?? '').localeCompare(String(b.discountName ?? ''), 'ko'));
 }
 
-// saleTo가 오늘(한국 시간)보다 이전이면 숨긴다. 종료일을 모르면 남겨 둔다.
-export function isActiveDiscount(entry, today) {
-  if (!entry?.saleTo) return true;
-  return String(entry.saleTo).slice(0, 10) >= today;
+const isoDay = value => {
+  if (value == null || value === '') return null;
+  const day = String(value).slice(0, 10);
+  return /^\d{4}-\d{2}-\d{2}$/.test(day) ? day : null;
+};
+
+function findShow(shows, mt20id) {
+  if (!shows || !mt20id) return null;
+  if (Array.isArray(shows)) return shows.find(s => s.id === mt20id) ?? null;
+  if (typeof shows.get === 'function') return shows.get(mt20id) ?? null;
+  return shows[mt20id] ?? null;
 }
 
-export function activeDiscounts(list, today) {
+// 판매 종료일(saleTo)이 있으면 그날을 쓰고, 없으면 적용 공연 종료일(performanceTo),
+// 그것도 없으면 연결된 작품의 종료일(shows.json의 to)로 판단한다. 모르는 값은 지어내지 않는다.
+export function discountVisibleUntil(entry, show) {
+  return isoDay(entry?.saleTo) || isoDay(entry?.performanceTo) || isoDay(show?.to) || null;
+}
+
+export function isActiveDiscount(entry, today, show) {
+  const until = discountVisibleUntil(entry, show);
+  if (!until) return true;
+  return until >= today;
+}
+
+export function activeDiscounts(list, today, shows) {
   const seen = new Set();
   const out = [];
   for (const d of list ?? []) {
-    if (!isActiveDiscount(d, today)) continue;
+    if (!isActiveDiscount(d, today, findShow(shows, d.mt20id))) continue;
     if (d.status === 'review_needed' || !d.mt20id) continue;
-    const key = `${d.mt20id}|${d.discountName ?? ''}|${d.vendor ?? ''}|${d.rate ?? ''}|${d.saleFrom ?? ''}|${d.saleTo ?? ''}|${d.salePrice ?? ''}`;
+    const key = `${d.mt20id}|${d.discountName ?? ''}|${d.vendor ?? ''}|${d.rate ?? ''}|${d.saleFrom ?? ''}|${d.saleTo ?? ''}|${d.salePrice ?? ''}|${d.performanceFrom ?? ''}|${d.performanceTo ?? ''}`;
     if (seen.has(key)) continue;
     seen.add(key);
     out.push(d);
