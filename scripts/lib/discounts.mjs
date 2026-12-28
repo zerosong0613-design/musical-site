@@ -241,3 +241,33 @@ export function plausibleDiscount(item) {
   if (/[<>]|<!--|href=|class=|취소|환불|적립|이용안내|책임은/.test(name)) return false;
   return /할인|특가|세일|얼리버드|프리뷰|굿바이|비지정|패키지|엔젤|조기\s*예매/.test(name);
 }
+
+export function discountsForNotice(list, notice) {
+  const noticeId = String(notice?.noticeId ?? '');
+  const url = notice?.url;
+  return (list ?? []).filter(d => {
+    const id = String(d?.id ?? '');
+    if (noticeId && (id === noticeId || id.startsWith(`${noticeId}-`))) return true;
+    return Boolean(url && d?.url === url);
+  });
+}
+
+// 개별 공지 조회가 실패한 경우, 그 공지에서 예전에 저장한 할인만 되돌린다.
+export function preserveFailedNoticeDiscounts(previous, collected, failedNotices) {
+  const have = new Set((collected ?? []).map(d => d?.id).filter(Boolean));
+  const extra = [];
+  for (const notice of failedNotices ?? []) {
+    for (const item of discountsForNotice(previous, notice)) {
+      if (!item?.id || have.has(item.id)) continue;
+      extra.push(item);
+      have.add(item.id);
+    }
+  }
+  return extra;
+}
+
+export function vendorCollectionStatus({ vendorFailed = false, noticeFailures = 0, blockedNotices = 0 } = {}) {
+  if (vendorFailed) return 'failed';
+  if (noticeFailures > 0 || blockedNotices > 0) return 'partial';
+  return 'success';
+}
