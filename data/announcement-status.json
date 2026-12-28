@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-27T14:31:24.780Z",
+ "checkedAt": "2026-12-28T01:24:27.905Z",
  "sources": [
   {
    "url": "https://www.ticketlink.co.kr/help/notice/66860",
@@ -19,7 +19,7 @@
   },
   {
    "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13532",
-   "status": "verified"
+   "status": "fetch_failed"
   },
   {
    "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=19021",
@@ -49,7 +49,7 @@
    "source": "네이버 뉴스",
    "query": "뮤지컬 티켓 오픈",
    "status": "checked",
-   "matches": 9
+   "matches": 11
   },
   {
    "source": "네이버 뉴스",
@@ -61,7 +61,7 @@
    "source": "네이버 블로그",
    "query": "뮤지컬 티켓 오픈",
    "status": "checked",
-   "matches": 10
+   "matches": 9
   },
   {
    "source": "네이버 블로그",
@@ -86,11 +86,11 @@
    "status": "verified"
   },
   {
-   "url": "https://www.ticketlink.co.kr/help/notice/59714",
+   "url": "https://www.ticketlink.co.kr/help/notice/55665",
    "status": "verified"
   },
   {
-   "url": "https://www.ticketlink.co.kr/help/notice/55665",
+   "url": "https://www.ticketlink.co.kr/help/notice/59714",
    "status": "verified"
   },
   {
@@ -100,6 +100,14 @@
   {
    "url": "https://www.ticketlink.co.kr/help/notice/65961",
    "status": "verified"
+  },
+  {
+   "url": "https://www.stardailynews.co.kr/news/articleView.html?idxno=605498",
+   "status": "review_needed"
+  },
+  {
+   "url": "http://www.joynews24.com/view/9992323",
+   "status": "review_needed"
   },
   {
    "url": "https://www.econovill.com/news/articleView.html?idxno=762260",
@@ -147,15 +155,7 @@
   },
   {
    "url": "http://www.stoo.com/article.php?aid=110399333580",
-   "status": "review_needed"
-  },
-  {
-   "url": "https://blog.naver.com/code_88/224533017205",
-   "status": "review_needed"
-  },
-  {
-   "url": "https://blog.naver.com/soggy02/224532983258",
-   "status": "review_needed"
+   "status": "fetch_failed"
   }
  ]
 }
