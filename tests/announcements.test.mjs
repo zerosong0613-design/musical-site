@@ -88,3 +88,25 @@ test('제목 앞 [지역]이 있어도 같은 작품·같은 시각 오픈은 �
  const square=[{id:'y1',at,vendor:'예스24',title:'뮤지컬 [브라더스 까라마조프] 프리뷰 티켓오픈 안내'},{id:'n2',at,vendor:'NOL 티켓',title:'뮤지컬 〈브라더스 까라마조프〉 티켓오픈'}];
  assert.equal(groupOpenings(square).length,1);
 });
+
+test('공식 공지 ID가 같은 수동 선예매 정정은 자동 일반예매 오인 행을 대체한다', ()=>{
+ const stale={id:'nol-26014511',mt20id:'PF303673',at:'2026-12-31 11:00',vendor:'NOL 티켓',presale:false,title:'여신님이 보고 계셔 티켓오픈'};
+ const base={...stale,round:'4차',performanceFrom:'2027-01-26',performanceTo:'2027-02-14'};
+ const manual=[
+  {...base,title:'여신님이 보고 계셔 4차 연우패밀리 선예매',presale:true},
+  {...base,id:'nol-26014511-topping',at:'2026-12-31 14:00',title:'여신님이 보고 계셔 4차 토핑 선예매',presale:true},
+  {...base,id:'nol-26014511-general',at:'2026-12-31 15:00',title:'여신님이 보고 계셔 4차 일반예매'}
+ ];
+ const other={...stale,id:'other',mt20id:'PFother'};
+ const merged=mergeOpenings([stale,other],manual);
+ assert.equal(merged.length,4);
+ const rows=groupOpenings(merged).filter(o=>o.mt20id==='PF303673');
+ assert.deepEqual(rows.map(o=>[o.at,o.presale,o.round,o.performanceFrom,o.performanceTo]),[
+  ['2026-12-31 11:00',true,'4차','2027-01-26','2027-02-14'],
+  ['2026-12-31 14:00',true,'4차','2027-01-26','2027-02-14'],
+  ['2026-12-31 15:00',false,'4차','2027-01-26','2027-02-14']
+ ]);
+ assert.match(rows[0].title,/연우패밀리/);assert.match(rows[1].title,/토핑/);
+ const index=new Map([['PF303673',{from:'2026-12-22',to:'2027-01-24'}]]);
+ assert.ok(rows.every(o=>castingLink(o,index)===null));
+});

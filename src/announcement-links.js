@@ -48,7 +48,9 @@ export function unlinkIncheonOpening(record) {
 export function mergeOpenings(auto,manual) {
  auto=auto.map(unlinkIncheonOpening);manual=manual.map(unlinkIncheonOpening);
  const key=o=>`${o.mt20id??o.id}|${o.at}|${o.vendor}|${!!o.presale}`;
- const result=new Map(auto.map(o=>[key(o),o]));for(const o of manual)result.set(key(o),o);
+ // 같은 공식 공지 ID의 수동 확인은 오픈 시각·선예매 여부가 달라도 자동 원본보다 우선한다.
+ const manualIds=new Set(manual.map(o=>o.id).filter(Boolean));
+ const result=new Map(auto.filter(o=>!manualIds.has(o.id)).map(o=>[key(o),o]));for(const o of manual)result.set(key(o),o);
  return [...result.values()].filter(o=>!isFamilyOpening(o)).sort((a,b)=>a.at.localeCompare(b.at));
 }
 export function castingLink(opening,index) {

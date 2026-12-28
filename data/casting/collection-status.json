@@ -348,9 +348,9 @@
       "status": "collected",
       "label": "캐스팅 확보",
       "from": "2026-12-29",
-      "to": "2027-01-15",
-      "rows": 22,
-      "dataCheckedAt": "2026-10-09",
+      "to": "2027-02-28",
+      "rows": 77,
+      "dataCheckedAt": "2026-12-28",
       "sourceIssues": [
         {
           "url": "https://ticket.yes24.com/Perf/60521",
