@@ -21,6 +21,8 @@ jobs:
         continue-on-error: true
       - run: node scripts/fetch-openings.mjs
         continue-on-error: true
+      - run: node scripts/fetch-discounts.mjs
+        continue-on-error: true
       - run: node --test tests/*.test.mjs
       - run: node scripts/fetch-announcements.mjs
         continue-on-error: true
@@ -50,5 +52,6 @@ jobs:
             node --test tests/*.test.mjs
             node scripts/fetch-notices.mjs || echo "::warning::제작사 피드 조회 실패"
             node scripts/fetch-openings.mjs || echo "::warning::예매오픈 조회 실패"
+            node scripts/fetch-discounts.mjs || echo "::warning::할인 조회 실패"
             node scripts/fetch-announcements.mjs
           done

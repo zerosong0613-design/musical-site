@@ -7,6 +7,7 @@ import { isEligibleShow } from '../src/show-filter.js';
 import { resolveShows, canonicalId, letters } from '../src/manual-shows.js';
 import { castingGap, castingGapHtml, naverCastingUrl, isResident } from '../src/casting-gap.js';
 import { mergeOpenings, castingLink, groupOpenings } from '../src/announcement-links.js';
+import { mergeDiscounts, activeDiscounts, formatRate } from '../src/discounts.js';
 import { venueName } from '../src/venue.js';
 import { cleanMarkupText, isProductPage, sourceLinkLabel } from '../src/source-content.js';
 import { eventPerformers } from '../src/event-performers.js';
@@ -51,6 +52,8 @@ const { shows: merged, aliases } = resolveShows(file.shows, manualShows, knownAl
 // 임시 번호로 남은 기록이 있어도 KOPIS 작품에 붙도록 번호를 맞춘다(매일 수집이 옮기기 전이라도).
 const withId = x => ({ ...x, mt20id: canonicalId(x.mt20id, aliases) });
 const openingsAll = mergeOpenings((await read('data/openings.json', [])).map(withId), (await read('data/openings.manual.json', [])).map(withId));
+const discountsAll = mergeDiscounts((await read('data/discounts.json', [])).map(withId), (await read('data/discounts.manual.json', [])).map(withId));
+const discountsActive = activeDiscounts(discountsAll, today);
 const noticesRaw = (await read('data/notices.json', [])).map(withId);
 const events = (await read('data/casting/events.json', [])).map(withId);
 
@@ -110,6 +113,29 @@ function openingItems(list) {
         ${o.performanceFrom && o.performanceTo ? `<span class="excerpt">판매 공연기간: ${esc(dot(o.performanceFrom))} ~ ${esc(dot(o.performanceTo))}</span>` : ''}
         ${o.exclusive ? '<em class="tag">단독</em>' : ''}${o.presale ? '<em class="tag">선예매</em>' : ''}
         <span class="links-row">${schedule ? `<a class="link" href="${esc(schedule)}">${o.performanceFrom ? '해당 기간 캐스팅 보기' : '캐스팅 보기'}</a>` : ''}${sources.map(i => `<a class="link" href="${esc(i.url)}" target="_blank" rel="noopener">${sources.length > 1 ? esc(i.vendor) + ' ' : ''}${sourceLinkLabel(i.url)}</a>`).join('')}</span>
+      </div>
+    </li>`;
+  }).join('')}</ol>`;
+}
+
+const discountPeriod = (from, to) => from && to ? `${dot(from)} ~ ${dot(to)}` : from ? `${dot(from)} ~` : to ? `~ ${dot(to)}` : '';
+function discountItems(list) {
+  return `<ol class="discounts">${list.map(d => {
+    const show = shows.find(s => s.id === d.mt20id);
+    const url = safeUrl(d.url);
+    const sale = discountPeriod(d.saleFrom, d.saleTo);
+    const perf = discountPeriod(d.performanceFrom, d.performanceTo);
+    const rate = formatRate(d.rate);
+    return `<li>
+      <div class="rate">${rate ? esc(rate) : d.salePrice ? esc(d.salePrice) : ''}</div>
+      <div class="what">
+        <strong>${show ? `<a href="${showPath(show.id)}">${esc(show.title)}</a>` : esc(d.title)}</strong>
+        <span>${esc(d.discountName)}</span>
+        <span class="muted">${[d.vendor, d.seats, d.salePrice && rate ? d.salePrice : ''].filter(Boolean).map(esc).join(' · ')}</span>
+        ${sale ? `<span class="excerpt">판매 ${esc(sale)}</span>` : ''}
+        ${perf ? `<span class="excerpt">적용 공연 ${esc(perf)}</span>` : ''}
+        ${d.status === 'review_needed' ? '<em class="tag">확인 필요</em>' : ''}
+        ${url ? `<a class="link" href="${esc(url)}" target="_blank" rel="noopener">${sourceLinkLabel(url)}</a>` : ''}
       </div>
     </li>`;
   }).join('')}</ol>`;
@@ -216,6 +242,7 @@ for (const s of shows) {
   const casting = castingFiles.get(s.id);
   const sum = castingSummary(casting);
   const openings = openingsAll.filter(o => o.mt20id === s.id);
+  const showDiscounts = discountsActive.filter(d => d.mt20id === s.id);
   const showNotices = notices.filter(n => n.mt20id === s.id);
   const links = (s.links ?? []).filter(l => safeUrl(l.url));
   const rows = [
@@ -301,6 +328,7 @@ for (const s of shows) {
     </div></section>
     <section><h2>캐스팅 스케줄</h2>${castingHtml}</section>
     ${openings.length ? `<section><h2>티켓 오픈</h2>${openingItems(openings)}</section>` : ''}
+    ${showDiscounts.length ? `<section><h2>할인</h2>${discountItems(showDiscounts)}</section>` : ''}
     ${showNotices.length ? `<section><h2>캐스팅 공지</h2>${noticeItems(showNotices, { level: 3 })}</section>` : ''}`,
   }));
 }
@@ -320,6 +348,14 @@ await emit('openings.html', page({
   title: `뮤지컬 티켓 오픈 일정 | ${SITE_NAME}`,
   description: `인터파크(NOL)·예스24·티켓링크·멜론티켓 등 예매처의 뮤지컬 티켓 오픈 일정 ${groupOpenings(upcomingOpenings).length}건을 날짜순으로 모아 보여 줍니다.`,
   body: `<h1>티켓 오픈 일정</h1>${upcomingOpenings.length ? openingItems(upcomingOpenings) : '<p class="empty">등록된 오픈 일정이 없습니다.</p>'}`,
+}));
+await emit('discounts.html', page({
+  path: '/discounts',
+  title: `뮤지컬 할인 | ${SITE_NAME}`,
+  description: `예매처 공식 공지와 공식 계정에서 확인한 뮤지컬 할인 ${discountsActive.length}건을 모아 보여 줍니다. 판매 종료일이 지난 항목은 숨깁니다.`,
+  body: `<h1>할인</h1>
+    <p class="note">예매처 공식 공지와 공식 계정에서 확인한 할인입니다. 판매 종료일이 지난 항목은 숨깁니다. 예매 전 원문을 다시 확인하세요.</p>
+    ${discountsActive.length ? discountItems(discountsActive) : '<p class="empty">진행 중인 할인이 없습니다.</p>'}`,
 }));
 
 // 소개: 누가, 어떤 자료로, 얼마나 자주 모으는지. 검색엔진과 방문자가 이 사이트를 믿을 근거를 한곳에 둔다.
@@ -439,6 +475,7 @@ const lastmod = s => [castingFiles.get(s.id)?.checkedAt, s.updatedAt?.slice(0, 1
 const urls = [
   { loc: '/', lastmod: today, priority: '1.0' },
   { loc: '/openings', lastmod: today, priority: '0.8' },
+  { loc: '/discounts', lastmod: today, priority: '0.8' },
   { loc: '/notices', lastmod: today, priority: '0.8' },
   { loc: '/about', lastmod: today, priority: '0.3' },
   { loc: '/updates', lastmod: siteNotices[0]?.date ?? today, priority: '0.2' },
@@ -457,6 +494,7 @@ await writeFile(new URL('llms.txt', DIST), `# ${SITE_NAME}
 ## 페이지
 - [작품 목록](${SITE}/): 공연 중·예정 뮤지컬
 - [티켓 오픈 일정](${SITE}/openings): 예매처별 오픈 일시
+- [할인](${SITE}/discounts): 예매처 공지와 공식 계정에서 확인한 할인
 - [캐스팅 공지](${SITE}/notices): 새로 공개된 스케줄과 배우 변경
 - [소개](${SITE}/about): 자료 출처, 갱신 방식, 싣는 공연 기준, 운영자
 - 운영: ${OPERATOR.name} (${OPERATOR.email})
