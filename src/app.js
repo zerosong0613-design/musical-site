@@ -5,7 +5,8 @@ import { actorMatch } from './actor-search.js?v=20261104-1';
 import { isEligibleShow, readLargeOnly, saveLargeOnly } from './show-filter.js?v=20261104-1';
 import { mountCasting } from './casting.js?v=20261216-1';
 import { mergeOpenings, castingLink, mobileVendorUrl, groupOpenings } from './announcement-links.js?v=20261228-1';
-import { mergeDiscounts, activeDiscounts, formatRate } from './discounts.js?v=20261228-2';
+import { mergeDiscounts, activeDiscounts, formatRate } from './discounts.js?v=20261228-4';
+import {blankDiscountFilters,groupDiscounts,discountControls,discountCards,discountSummary} from './discount-view.js?v=20261228-1';
 import { readFavorites, saveFavorites, syncFavorites, canonicalizeFavorites, favoritesFirst, favoritesLink, favoritesFromLink, MAX_FAVORITES } from './favorites.js?v=20261227-1';
 import { resolveShows, canonicalId } from './manual-shows.js?v=20261104-2';
 import { castingGap, castingGapHtml, naverCastingUrl, isResident } from './casting-gap.js?v=20261227-1';
@@ -74,12 +75,13 @@ async function loadActorSchedules() {
 }
 
 async function load() {
-  const [file, castingIndex, auto, manual, discountAuto, discountManual, notices, events, manualShows, posters, knownAliases, siteNotices] = await Promise.all([
+  const [file, castingIndex, auto, manual, discountAuto, discountNotion, discountManual, notices, events, manualShows, posters, knownAliases, siteNotices] = await Promise.all([
     getJSON('/data/shows.json'),
     getJSON('/data/casting/index.json', []),
     getJSON('/data/openings.json', []),
     getJSON('/data/openings.manual.json', []),
     getJSON('/data/discounts.json', []),
+    getJSON('/data/discounts.notion.json', []),
     getJSON('/data/discounts.manual.json', []),
     getJSON('/data/notices.json', []),
     getJSON('/data/casting/events.json', []),
@@ -105,7 +107,7 @@ async function load() {
     if (!data.casting.has(id)) data.casting.set(id, c);
   }
   data.openings = mergeOpenings(auto.map(withId), manual.map(withId));
-  data.discounts = mergeDiscounts(discountAuto.map(withId), discountManual.map(withId));
+  data.discounts = mergeDiscounts(mergeDiscounts(discountAuto.map(withId), discountNotion.map(withId)), discountManual.map(withId));
   if (file.generatedAt) document.getElementById('updated').textContent = `작품 정보 갱신: ${new Date(file.generatedAt).toLocaleString('ko-KR', { timeZone: 'Asia/Seoul' })}`;
 }
 
@@ -262,10 +264,10 @@ function renderList() {
 const isPhone = /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent);
 const vendorUrl = url => mobileVendorUrl(url, isPhone);
 
-function openingItems(list) {
+function openingItems(list, {timeline=false} = {}) {
   const now = Date.now();
   const t = today();
-  return `<ol class="openings">${groupOpenings(list).map(o => {
+  const rows = groupOpenings(list).map(o => {
     const at = new Date(`${o.at.replace(' ', 'T')}:00+09:00`);
     const k = new Date(at.getTime() + 9 * 3600e3);
     const show = data.shows.find(s => s.id === o.mt20id);
@@ -273,17 +275,20 @@ function openingItems(list) {
     const schedule = o.items.map(i => castingLink({ ...i, mt20id: o.mt20id }, data.casting)).find(Boolean);
     // 한 줄에 예매처가 여럿이면 링크마다 예매처 이름을 붙인다.
     const sources = o.items.map(i => ({ vendor: i.vendor, url: vendorUrl(safeUrl(i.url)) })).filter(i => i.url);
-    return `<li class="${at < now ? 'past' : isToday ? 'today' : ''}">
+    return {day:o.at.slice(0,10),html:`<li class="opening-card ${at < now ? 'past' : isToday ? 'today' : ''}">
       <div class="when"><b>${k.getUTCMonth() + 1}/${k.getUTCDate()}</b> <span class="day d${k.getUTCDay()}">${DAYS[k.getUTCDay()]}</span> <span class="time">${esc(o.at.slice(11))}</span>${isToday ? ' <span class="today-mark">오늘</span>' : ''}</div>
       <div class="what">
         <strong>${show ? `<a href="/show/${esc(show.id)}">${esc(o.title)}</a>` : esc(o.title)}</strong>
         <span class="muted">${[o.vendors.join(' · '), o.round].filter(Boolean).map(esc).join(' · ')}</span>
         ${o.performanceFrom && o.performanceTo ? `<span class="excerpt">판매 공연기간: ${esc(dot(o.performanceFrom))} ~ ${esc(dot(o.performanceTo))}</span>` : ''}
-        ${o.exclusive ? '<em class="tag">단독</em>' : ''}${o.presale ? '<em class="tag">선예매</em>' : ''}
+        ${o.exclusive ? '<em class="tag">단독</em>' : ''}${o.presale ? '<em class="tag opening-presale">선예매</em>' : '<em class="tag opening-general">티켓 오픈</em>'}
         <span class="links-row">${schedule ? `<a class="link" href="${esc(schedule)}">${o.performanceFrom ? '해당 기간 캐스팅 보기' : '캐스팅 보기'}</a>` : ''}${sources.map(i => `<a class="link" href="${esc(i.url)}" target="_blank" rel="noopener">${sources.length > 1 ? esc(i.vendor) + ' ' : ''}${sourceLinkLabel(i.url)}</a>`).join('')}</span>
       </div>
-    </li>`;
-  }).join('')}</ol>`;
+    </li>`};
+  });
+  if(!timeline)return `<ol class="openings">${rows.map(r=>r.html).join('')}</ol>`;
+  const days=new Map();for(const row of rows){if(!days.has(row.day))days.set(row.day,[]);days.get(row.day).push(row.html);}
+  return `<div class="opening-timeline">${[...days].map(([date,items])=>`<div class="opening-day"><h2 class="day-head">${noticeDayLabel(date)} <small>${items.length}건</small></h2><ol class="openings opening-feed">${items.join('')}</ol></div>`).join('')}</div>`;
 }
 
 // 캐스팅 표 비교 기록(events.json)을 공지 한 줄로 바꾼다.
@@ -304,19 +309,19 @@ function noticeItems(list, { level = 2, split = false } = {}) {
     const name = show ? '' : data.casting.get(n.mt20id)?.title || noticeFallbackTitle(n.title);
     const url = vendorUrl(safeUrl(n.url));
     const excerpt = n.lines ? '' : noticeExcerpt(cleanMarkupText(n.excerpt));
-    return `<li>
+    return `<li class="notice-card notice-kind-${n.kind==='change'?'change':n.kind==='roster'?'roster':'schedule'}">
       <div class="what">
-        <em class="tag">${n.kind === 'change' ? '변경' : n.kind === 'roster' ? '출연진' : '스케줄'}</em>
+        <div class="notice-title"><em class="tag">${n.kind === 'change' ? '변경' : n.kind === 'roster' ? '출연진' : '스케줄'}</em>
         ${show ? `<strong><a href="/show/${esc(show.id)}">${esc(show.title)}</a></strong>` : name ? `<strong>${esc(name)}</strong>` : ''}
-        <span class="muted">${esc(noticeSource(n.source))}</span>
+        </div><span class="muted notice-source">${esc(noticeSource(n.source))}</span>
         ${n.lines
-          ? `<span class="excerpt">${n.lines.slice(0, 6).map(esc).join('<br>')}${n.lines.length > 6 ? `<br>외 ${n.lines.length - 6}건` : ''}</span>`
-          : excerpt ? `<span class="excerpt">${esc(excerpt)}…</span>` : ''}
+          ? `<span class="excerpt notice-body">${n.lines.slice(0, 6).map(esc).join('<br>')}${n.lines.length > 6 ? `<br>외 ${n.lines.length - 6}건` : ''}</span>`
+          : excerpt ? `<span class="excerpt notice-body">${esc(excerpt)}…</span>` : ''}
         ${url ? `<a class="link" href="${esc(url)}" target="_blank" rel="noopener">${sourceLinkLabel(url)}</a>` : ''}
       </div>
     </li>`;
   };
-  const block = g => `<div class="notice-day"><h${level} class="day-head">${noticeDayLabel(g.day)}</h${level}><ol class="openings notices">${g.items.map(item).join('')}</ol></div>`;
+  const block = g => `<div class="notice-day"><h${level} class="day-head">${noticeDayLabel(g.day)} <small>${g.items.length}건</small></h${level}><ol class="openings notices">${g.items.map(item).join('')}</ol></div>`;
   const groups = groupNoticesByDay(list);
   if (!split) return `<div class="notice-days">${groups.map(block).join('')}</div>`;
   const { recent, older } = splitRecentNoticeGroups(groups, today());
@@ -325,7 +330,7 @@ function noticeItems(list, { level = 2, split = false } = {}) {
 }
 
 function renderNotices() {
-  app.innerHTML = `<h1>캐스팅 공지</h1>
+  app.innerHTML = `<div class="deal-heading"><h1>캐스팅 공지</h1><p>새로 공개된 스케줄과 출연진 변경을 확인하세요.</p></div>
     <p class="note">예매처 캐스팅 표를 매일 비교해 새로 공개된 구간과 바뀐 배우를 올립니다. 예매처·제작사 공지를 함께 확인하며, 기사·커뮤니티에서 발견한 정보는 원출처 확인 후 반영합니다.</p>
     ${data.notices.length ? noticeItems(data.notices, { split: true }) : '<p class="empty">아직 수집된 공지가 없습니다.</p>'}`;
 }
@@ -388,7 +393,7 @@ async function renderShow(id, range = {}) {
 function renderOpenings() {
   const t = today();
   const list = data.openings.filter(o => o.at.slice(0, 10) >= t);
-  app.innerHTML = `<h1>티켓 오픈 일정</h1>${list.length ? openingItems(list) : '<p class="empty">등록된 오픈 일정이 없습니다.</p>'}`;
+  app.innerHTML = `<div class="deal-heading"><h1>티켓 오픈 일정</h1><p>예매 시작 시각과 적용 공연기간을 확인하세요.</p></div>${list.length ? openingItems(list,{timeline:true}) : '<p class="empty">등록된 오픈 일정이 없습니다.</p>'}`;
 }
 
 const discountPeriod = (from, to) => from && to ? `${dot(from)} ~ ${dot(to)}` : from ? `${dot(from)} ~` : to ? `~ ${dot(to)}` : '';
@@ -414,11 +419,37 @@ function discountItems(list) {
   }).join('')}</ol>`;
 }
 
+const dealView = blankDiscountFilters();
+let dealGeneration = 0;
 function renderDiscounts() {
-  const list = activeDiscounts(data.discounts, today(), data.shows);
-  app.innerHTML = `<h1>할인</h1>
-    <p class="note">예매처 공식 공지와 공식 계정에서 확인한 할인입니다. 판매 종료일이나 적용 공연이 지난 항목은 숨깁니다. 예매 전 원문을 다시 확인하세요.</p>
-    ${list.length ? discountItems(list) : '<p class="empty">진행 중인 할인이 없습니다.</p>'}`;
+  app.innerHTML = discountControls(dealView,data.shows,data.discounts);
+  const form=app.querySelector('.deal-filters');
+  const setFilters=()=> {
+    const fd=new FormData(form);
+    for(const k of ['query','actor','date','region','budget','type','vendor','sort']) dealView[k]=String(fd.get(k)??'').trim();
+    dealView.advanced=!!form.querySelector('.deal-advanced')?.open;
+  };
+  function renderResults(loading=false) {
+    const context={today:today(),now:Date.now(),favorites,casting:data.casting,castingFiles:data.castingFiles,isPhone};
+    const groups=groupDiscounts(data.discounts,data.shows,dealView,context);
+    app.querySelector('#deal-summary').innerHTML=discountSummary(groups,dealView,loading);
+    app.querySelector('#deal-results').innerHTML=discountCards(groups,context);
+    form.querySelectorAll('[data-deal-chip]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.dealChip===dealView.chip)));
+  }
+  async function apply() {
+    setFilters(); const generation=++dealGeneration;
+    renderResults(!!dealView.actor);
+    if(dealView.actor){
+      await loadActorSchedules();
+      if(generation===dealGeneration && location.pathname.replace(/\/+$/,'')==='/discounts' && app.contains(form))renderResults();
+    }
+  }
+  form.addEventListener('submit',e=>{e.preventDefault();apply();});
+  form.addEventListener('change',e=>{if(e.target.matches('select,input[type="date"]'))apply();});
+  form.querySelectorAll('[data-deal-chip]').forEach(b=>b.addEventListener('click',()=>{dealView.chip=b.dataset.dealChip;apply();}));
+  form.querySelector('[data-deal-reset]').addEventListener('click',()=>{Object.assign(dealView,blankDiscountFilters());renderDiscounts();});
+  form.querySelector('.deal-advanced').addEventListener('toggle',e=>{dealView.advanced=e.currentTarget.open;});
+  renderResults();
 }
 
 const STATIC_PAGES = new Set(['/about', '/updates']);
@@ -467,7 +498,7 @@ function refreshFavoriteButton() {
 // 다른 탭에서 바꾸거나, 열어 둔 탭으로 돌아왔을 때 목록을 맞춘다.
 function refreshFavorites() {
   if (!syncFavorites(storage, favorites)) return;
-  if (app.querySelector('.fav-tools')) renderList(); else refreshFavoriteButton();
+  if (app.querySelector('.fav-tools')) renderList(); else if(app.querySelector('.deal-filters'))renderDiscounts(); else refreshFavoriteButton();
 }
 // 내보낸 링크(#fav=…)로 들어오면 주소에서 지우고 불러올지 묻는다.
 function takeIncoming() {

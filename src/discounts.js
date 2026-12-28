@@ -61,7 +61,7 @@ export function activeDiscounts(list, today, shows) {
   for (const d of list ?? []) {
     if (!isActiveDiscount(d, today, findShow(shows, d.mt20id))) continue;
     if (d.status === 'review_needed' || !d.mt20id) continue;
-    const key = `${d.mt20id}|${d.discountName ?? ''}|${d.vendor ?? ''}|${d.rate ?? ''}|${d.saleFrom ?? ''}|${d.saleTo ?? ''}|${d.salePrice ?? ''}|${d.performanceFrom ?? ''}|${d.performanceTo ?? ''}`;
+    const key = `${d.mt20id}|${d.discountName ?? ''}|${d.vendor ?? ''}|${d.rate ?? ''}|${d.saleFrom ?? ''}|${d.saleTo ?? ''}|${d.salePrice ?? ''}|${d.performanceFrom ?? ''}|${d.performanceTo ?? ''}|${d.seats ?? ''}|${d.conditions ?? ''}|${d.sessionLimit ?? ''}|${d.discountType ?? ''}`;
     if (seen.has(key)) continue;
     seen.add(key);
     out.push(d);

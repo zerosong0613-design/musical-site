@@ -8,6 +8,7 @@ import { resolveShows, canonicalId, letters } from '../src/manual-shows.js';
 import { castingGap, castingGapHtml, naverCastingUrl, isResident } from '../src/casting-gap.js';
 import { mergeOpenings, castingLink, groupOpenings } from '../src/announcement-links.js';
 import { mergeDiscounts, activeDiscounts, formatRate } from '../src/discounts.js';
+import {blankDiscountFilters,groupDiscounts,discountControls,discountCards,discountSummary} from '../src/discount-view.js';
 import { venueName } from '../src/venue.js';
 import { cleanMarkupText, isProductPage, sourceLinkLabel } from '../src/source-content.js';
 import { eventPerformers } from '../src/event-performers.js';
@@ -52,7 +53,7 @@ const { shows: merged, aliases } = resolveShows(file.shows, manualShows, knownAl
 // 임시 번호로 남은 기록이 있어도 KOPIS 작품에 붙도록 번호를 맞춘다(매일 수집이 옮기기 전이라도).
 const withId = x => ({ ...x, mt20id: canonicalId(x.mt20id, aliases) });
 const openingsAll = mergeOpenings((await read('data/openings.json', [])).map(withId), (await read('data/openings.manual.json', [])).map(withId));
-const discountsAll = mergeDiscounts((await read('data/discounts.json', [])).map(withId), (await read('data/discounts.manual.json', [])).map(withId));
+const discountsAll = mergeDiscounts(mergeDiscounts((await read('data/discounts.json', [])).map(withId), (await read('data/discounts.notion.json', [])).map(withId)), (await read('data/discounts.manual.json', [])).map(withId));
 const noticesRaw = (await read('data/notices.json', [])).map(withId);
 const events = (await read('data/casting/events.json', [])).map(withId);
 
@@ -96,26 +97,29 @@ function castingSummary(casting) {
 const imgLoading = eager => (eager === 'high' ? ' fetchpriority="high"' : eager ? '' : ' loading="lazy"');
 const posterBox = (s, eager = false) => `<div class="poster" data-initial="${esc(s.title.slice(0, 1))}">${s.poster ? `<img src="${esc(s.poster)}" alt="${esc(s.title)} 포스터"${imgLoading(eager)}>` : ''}</div>`;
 
-function openingItems(list) {
+function openingItems(list, {timeline=false} = {}) {
   const now = Date.now();
-  return `<ol class="openings">${groupOpenings(list).map(o => {
+  const rows = groupOpenings(list).map(o => {
     const at = new Date(`${o.at.replace(' ', 'T')}:00+09:00`);
     const k = new Date(at.getTime() + 9 * 3600e3);
     const show = shows.find(s => s.id === o.mt20id);
     const isToday = o.at.slice(0, 10) === today && at >= now;
     const schedule = o.items.map(i => castingLink({ ...i, mt20id: o.mt20id }, castingMap)).find(Boolean);
     const sources = o.items.map(i => ({ vendor: i.vendor, url: safeUrl(i.url) })).filter(i => i.url);
-    return `<li class="${at < now ? 'past' : isToday ? 'today' : ''}">
+    return {day:o.at.slice(0,10),html:`<li class="opening-card ${at < now ? 'past' : isToday ? 'today' : ''}">
       <div class="when"><b>${k.getUTCMonth() + 1}/${k.getUTCDate()}</b> <span class="day d${k.getUTCDay()}">${DAYS[k.getUTCDay()]}</span> <span class="time">${esc(o.at.slice(11))}</span>${isToday ? ' <span class="today-mark">오늘</span>' : ''}</div>
       <div class="what">
         <strong>${show ? `<a href="${showPath(show.id)}">${esc(o.title)}</a>` : esc(o.title)}</strong>
         <span class="muted">${[o.vendors.join(' · '), o.round].filter(Boolean).map(esc).join(' · ')}</span>
         ${o.performanceFrom && o.performanceTo ? `<span class="excerpt">판매 공연기간: ${esc(dot(o.performanceFrom))} ~ ${esc(dot(o.performanceTo))}</span>` : ''}
-        ${o.exclusive ? '<em class="tag">단독</em>' : ''}${o.presale ? '<em class="tag">선예매</em>' : ''}
+        ${o.exclusive ? '<em class="tag">단독</em>' : ''}${o.presale ? '<em class="tag opening-presale">선예매</em>' : '<em class="tag opening-general">티켓 오픈</em>'}
         <span class="links-row">${schedule ? `<a class="link" href="${esc(schedule)}">${o.performanceFrom ? '해당 기간 캐스팅 보기' : '캐스팅 보기'}</a>` : ''}${sources.map(i => `<a class="link" href="${esc(i.url)}" target="_blank" rel="noopener">${sources.length > 1 ? esc(i.vendor) + ' ' : ''}${sourceLinkLabel(i.url)}</a>`).join('')}</span>
       </div>
-    </li>`;
-  }).join('')}</ol>`;
+    </li>`};
+  });
+  if(!timeline)return `<ol class="openings">${rows.map(r=>r.html).join('')}</ol>`;
+  const days=new Map();for(const row of rows){if(!days.has(row.day))days.set(row.day,[]);days.get(row.day).push(row.html);}
+  return `<div class="opening-timeline">${[...days].map(([date,items])=>`<div class="opening-day"><h2 class="day-head">${noticeDayLabel(date)} <small>${items.length}건</small></h2><ol class="openings opening-feed">${items.join('')}</ol></div>`).join('')}</div>`;
 }
 
 const discountPeriod = (from, to) => from && to ? `${dot(from)} ~ ${dot(to)}` : from ? `${dot(from)} ~` : to ? `~ ${dot(to)}` : '';
@@ -147,19 +151,19 @@ function noticeItems(list, { level = 2, split = false } = {}) {
     const name = show ? '' : castingMap.get(n.mt20id)?.title || noticeFallbackTitle(n.title);
     const url = safeUrl(n.url);
     const excerpt = n.lines ? '' : noticeExcerpt(cleanMarkupText(n.excerpt));
-    return `<li>
+    return `<li class="notice-card notice-kind-${n.kind==='change'?'change':n.kind==='roster'?'roster':'schedule'}">
       <div class="what">
-        <em class="tag">${n.kind === 'change' ? '변경' : n.kind === 'roster' ? '출연진' : '스케줄'}</em>
+        <div class="notice-title"><em class="tag">${n.kind === 'change' ? '변경' : n.kind === 'roster' ? '출연진' : '스케줄'}</em>
         ${show ? `<strong><a href="${showPath(show.id)}">${esc(show.title)}</a></strong>` : name ? `<strong>${esc(name)}</strong>` : ''}
-        <span class="muted">${esc(noticeSource(n.source))}</span>
+        </div><span class="muted notice-source">${esc(noticeSource(n.source))}</span>
         ${n.lines
-          ? `<span class="excerpt">${n.lines.slice(0, 6).map(esc).join('<br>')}${n.lines.length > 6 ? `<br>외 ${n.lines.length - 6}건` : ''}</span>`
-          : excerpt ? `<span class="excerpt">${esc(excerpt)}…</span>` : ''}
+          ? `<span class="excerpt notice-body">${n.lines.slice(0, 6).map(esc).join('<br>')}${n.lines.length > 6 ? `<br>외 ${n.lines.length - 6}건` : ''}</span>`
+          : excerpt ? `<span class="excerpt notice-body">${esc(excerpt)}…</span>` : ''}
         ${url ? `<a class="link" href="${esc(url)}" target="_blank" rel="noopener">${sourceLinkLabel(url)}</a>` : ''}
       </div>
     </li>`;
   };
-  const block = g => `<div class="notice-day"><h${level} class="day-head">${noticeDayLabel(g.day)}</h${level}><ol class="openings notices">${g.items.map(item).join('')}</ol></div>`;
+  const block = g => `<div class="notice-day"><h${level} class="day-head">${noticeDayLabel(g.day)} <small>${g.items.length}건</small></h${level}><ol class="openings notices">${g.items.map(item).join('')}</ol></div>`;
   const groups = groupNoticesByDay(list);
   if (!split) return `<div class="notice-days">${groups.map(block).join('')}</div>`;
   const { recent, older } = splitRecentNoticeGroups(groups, today);
@@ -338,7 +342,7 @@ await emit('notices.html', page({
   path: '/notices',
   title: `뮤지컬 캐스팅 공지 | ${SITE_NAME}`,
   description: '예매처 캐스팅표를 매일 비교해 새로 공개된 스케줄과 바뀐 배우, 제작사 캐스팅 공지를 모아 보여 줍니다.',
-  body: `<h1>캐스팅 공지</h1>
+  body: `<div class="deal-heading"><h1>캐스팅 공지</h1><p>새로 공개된 스케줄과 출연진 변경을 확인하세요.</p></div>
     <p class="note">예매처 캐스팅 표를 매일 비교해 새로 공개된 구간과 바뀐 배우를 올립니다. 예매처·제작사 공지를 함께 확인하며, 기사·커뮤니티에서 발견한 정보는 원출처 확인 후 반영합니다.</p>
     ${notices.length ? noticeItems(notices.slice(0, 80), { split: true }) : '<p class="empty">아직 수집된 공지가 없습니다.</p>'}`,
 }));
@@ -347,15 +351,16 @@ await emit('openings.html', page({
   path: '/openings',
   title: `뮤지컬 티켓 오픈 일정 | ${SITE_NAME}`,
   description: `인터파크(NOL)·예스24·티켓링크·멜론티켓 등 예매처의 뮤지컬 티켓 오픈 일정 ${groupOpenings(upcomingOpenings).length}건을 날짜순으로 모아 보여 줍니다.`,
-  body: `<h1>티켓 오픈 일정</h1>${upcomingOpenings.length ? openingItems(upcomingOpenings) : '<p class="empty">등록된 오픈 일정이 없습니다.</p>'}`,
+  body: `<div class="deal-heading"><h1>티켓 오픈 일정</h1><p>예매 시작 시각과 적용 공연기간을 확인하세요.</p></div>${upcomingOpenings.length ? openingItems(upcomingOpenings,{timeline:true}) : '<p class="empty">등록된 오픈 일정이 없습니다.</p>'}`,
 }));
+const dealFilters=blankDiscountFilters();
+const dealContext={today,now:Date.now(),casting:castingMap,castingFiles};
+const dealGroups=groupDiscounts(discountsAll,shows,dealFilters,dealContext);
 await emit('discounts.html', page({
   path: '/discounts',
-  title: `뮤지컬 할인 | ${SITE_NAME}`,
-  description: `예매처 공식 공지와 공식 계정에서 확인한 뮤지컬 할인 ${discountsActive.length}건을 모아 보여 줍니다. 판매 종료일이나 적용 공연이 지난 항목은 숨깁니다.`,
-  body: `<h1>할인</h1>
-    <p class="note">예매처 공식 공지와 공식 계정에서 확인한 할인입니다. 판매 종료일이나 적용 공연이 지난 항목은 숨깁니다. 예매 전 원문을 다시 확인하세요.</p>
-    ${discountsActive.length ? discountItems(discountsActive) : '<p class="empty">진행 중인 할인이 없습니다.</p>'}`,
+  title: `뮤지컬 할인 비교 | ${SITE_NAME}`,
+  description: `공식 공지 할인 ${dealGroups.reduce((n,g)=>n+g.offers.length,0)}건을 작품 ${dealGroups.length}편으로 묶어 할인율, 가격, 관람일, 적용 조건을 비교합니다.`,
+  body: discountControls(dealFilters,shows,discountsAll,discountSummary(dealGroups,dealFilters)).replace('<div id="deal-results"></div>',`<div id="deal-results">${discountCards(dealGroups,dealContext)}</div>`),
 }));
 
 // 소개: 누가, 어떤 자료로, 얼마나 자주 모으는지. 검색엔진과 방문자가 이 사이트를 믿을 근거를 한곳에 둔다.

@@ -1,0 +1,57 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {blankDiscountFilters,groupDiscounts,lowestPrice,discountType,salePhase,discountCards,discountControls} from '../src/discount-view.js';
+import {mergeDiscounts,activeDiscounts} from '../src/discounts.js';
+import {normalizeNotionDiscount,mergeNotionSnapshot} from '../scripts/import-notion-discounts.mjs';
+const today='2026-12-28',now=Date.parse('2026-12-28T12:00:00+09:00');
+const shows=[{id:'PF1',title:'테스트 뮤지컬 [서울]',venue:'대학로 극장',area:'서울특별시',from:'2026-12-01',to:'2027-02-01',cast:'김배우, 이배우'},{id:'PF2',title:'다른 작품',venue:'인천 극장',area:'인천광역시',from:'2026-12-01',to:'2027-02-01'}];
+const base={id:'x-a',mt20id:'PF1',discountName:'타임세일',status:'verified',vendor:'타임티켓',rate:40,salePrice:'R석 54,000원 / S석 36,000원',saleFrom:'2026-12-28',saleTo:'2026-12-31',performanceFrom:'2027-01-12',performanceTo:'2027-01-24',seats:'R,S',url:'https://timeticket.co.kr/product/1'};
+const d=[base,{...base,id:'x-b',discountName:'재관람 할인',salePrice:null,rate:50,performanceFrom:'2027-01-01',performanceTo:'2027-01-10'},{...base,id:'x-c',mt20id:'PF2',saleFrom:'2026-12-29'}];
+const context={today,now,favorites:new Set(['PF1']),castingFiles:new Map([['PF1',{shows:[{date:'2027-01-14',time:'19:30',cast:['김배우']},{date:'2027-01-15',time:'19:30',cast:['이배우']}]}]])};
+test('할인을 작품별로 묶고 조건부 대신 같은 할인에 연결된 확인 가격을 대표로 보인다',()=>{
+ const groups=groupDiscounts(d,shows,{},context);assert.equal(groups.length,2);
+ assert.equal(groups[0].show.id,'PF1');assert.equal(groups[0].offers.length,2);
+ assert.equal(groups[0].offers[0].id,'x-a');assert.equal(lowestPrice(base),36000);
+ assert.equal(lowestPrice(d[1]),null);assert.equal(discountType(d[1]),'재관람·증빙');
+ const html=discountCards(groups,context);assert.match(html,/36,000원/);assert.match(html,/다른 할인 1건 비교/);assert.match(html,/적용 공연/);assert.doesNotMatch(html,/NaN/);
+});
+test('작품·극장 검색, 관람일, 예산 및 즐겨찾기 필터가 동시에 적용된다',()=>{
+ const groups=groupDiscounts(d,shows,{query:'대학로',date:'2027-01-14',budget:'40000',chip:'favorite'},context);
+ assert.equal(groups.length,1);assert.deepEqual(groups[0].offers.map(x=>x.id),['x-a']);
+ assert.equal(groupDiscounts(d,shows,{budget:'30000'},context).length,0);
+ assert.equal(groupDiscounts(d,shows,{type:'재관람·증빙'},context)[0].offers[0].id,'x-b');
+ assert.equal(groupDiscounts(d,shows,{region:'인천'},context)[0].show.id,'PF2');
+ assert.equal(groupDiscounts(d,shows,{chip:'upcoming'},context)[0].show.id,'PF2');
+});
+test('배우 회차가 확인되면 해당 관람일의 배우 조건을 정확히 적용한다',()=>{
+ assert.equal(groupDiscounts(d,shows,{actor:'김배우',date:'2027-01-14'},context)[0].actorEvidence,'해당 기간 출연 확인');
+ assert.equal(groupDiscounts(d,shows,{actor:'김배우',date:'2027-01-15'},context).length,0);
+ assert.match(discountControls(blankDiscountFilters(),shows,d),/배우 이름 검색/);
+});
+test('판매 시간과 공연일은 구분한다. 실제 종료시각 및 지난 관람 구간을 숨김',()=>{
+ assert.equal(salePhase({...base,saleFrom:'2026-12-28T15:00:00+09:00'},today,now),'upcoming');
+ assert.equal(salePhase({...base,saleTo:'2026-12-28T10:00:00+09:00'},today,now),'expired');
+ assert.equal(groupDiscounts([{...base,performanceTo:'2026-12-27'}],shows,{},context).length,0);
+ assert.equal(groupDiscounts([{...base,performanceFrom:null}],shows,{date:'2027-01-14'},context).length,0);
+});
+test('할인율이 같아도 좌석과 조건이 다른 항목은 보존한다',()=>{
+ const items=[base,{...base,id:'b',seats:'VIP',conditions:'증빙 필요'}];
+ assert.equal(activeDiscounts(items,today,shows).length,2);
+});
+const row={'할인ID':'x-1','검수상태':'verified','KOPIS ID':'PF1','작품명':'작품','할인명':'특가','할인율/특가':'40% · R석 54,000원 / S석 36,000원','예매처':'타임티켓','공연기간':'2027-01-12 ~ 2027-01-24','원문/예매링크':'https://timeticket.co.kr/product/1','출처':'https://x.com/official/status/1','date:확인일:start':'2026-12-28 06:35:00Z'};
+test('노션 필드의 KST 날짜와 좌석별 가격만 변환, 기존 자동수집행 중복 없음',()=>{
+ const n=normalizeNotionDiscount(row);
+ assert.equal(n.rate,'40%');assert.equal(n.salePrice,'R석 54,000원 / S석 36,000원');assert.equal(n.performanceTo,'2027-01-24');
+ assert.equal(n.checkedAt,'2026-12-28T15:35:00.000+09:00');
+ assert.equal(n.saleTo,undefined);
+ assert.equal(mergeDiscounts([{...n,rate:30},{...base,id:'ticketlink-1'}],[n]).length,2);
+ assert.equal(mergeDiscounts([{...n,rate:30}],[n])[0].rate,'40%');
+});
+test('누락·중복·빈 조회로 노션 스냅샷을 지우지 않고 검수대기는 숨긴다',()=>{
+ const n=normalizeNotionDiscount(row);assert.throws(()=>mergeNotionSnapshot([], [n]));
+ assert.throws(()=>mergeNotionSnapshot([row,row],[n]));
+ const next=mergeNotionSnapshot([{...row,'할인ID':'x-2'}],[n]);assert.equal(next.length,2);
+ const hold=mergeNotionSnapshot([{...row,'검수상태':'review_needed'}],[n]);
+ assert.deepEqual(hold,[{id:'x-1',status:'review_needed'}]);
+ assert.equal(activeDiscounts(mergeDiscounts([n],hold),today,shows).length,0);
+});
