@@ -1,1 +1,187 @@
-[]
+[
+  {
+    "id": "yes24-18838-조기예매할인",
+    "mt20id": "PF304068",
+    "title": "앨런 튜링 [대학로]",
+    "discountName": "조기예매 할인",
+    "rate": "25%",
+    "vendor": "예스24",
+    "performanceFrom": "2026-12-22",
+    "performanceTo": "2027-01-03",
+    "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18838",
+    "source": "예스24",
+    "status": "verified",
+    "checkedAt": "2026-12-29",
+    "saleFrom": "2026-11-19",
+    "saleTo": "2026-11-29",
+    "sourceUrl": "https://m.ticket.yes24.com/Notice/18838"
+  },
+  {
+    "id": "yes24-18935-조기예매할인",
+    "mt20id": "PF304068",
+    "title": "앨런 튜링 [대학로]",
+    "discountName": "조기예매 할인",
+    "rate": "25%",
+    "vendor": "예스24",
+    "performanceFrom": "2027-01-05",
+    "performanceTo": "2027-01-24",
+    "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18935",
+    "source": "예스24",
+    "status": "verified",
+    "checkedAt": "2026-12-29",
+    "saleFrom": "2026-12-08",
+    "saleTo": "2026-12-20",
+    "sourceUrl": "https://m.ticket.yes24.com/Notice/18935"
+  },
+  {
+    "id": "x-2134884450605637978",
+    "mt20id": "PF305499",
+    "title": "풍월주",
+    "discountName": "피처링 트랙 62 전관데이 할인",
+    "vendor": "티켓링크",
+    "rate": "40%",
+    "saleFrom": "2026-12-28T14:00:00+09:00",
+    "performanceFrom": "2027-01-14",
+    "performanceTo": "2027-01-15",
+    "conditions": "피처링 할인 권종 선택 · 시야제한석 제외 · ID당 회차별 2매 · 무통장입금 제한",
+    "sourceUrl": "https://facility.ticketlink.co.kr/help/notice/66860",
+    "bookingUrl": "http://www.ticketlink.co.kr/product/66746",
+    "url": "http://www.ticketlink.co.kr/product/66746",
+    "source": "https://x.com/nhn_ticketlink/status/2134884450605637978",
+    "status": "verified",
+    "checkedAt": "2026-12-28",
+    "seats": "R석·S석",
+    "sessionLimit": "1/14·15 각 20:00 회차만 적용",
+    "additionalSourceUrls": [
+      "https://x.com/nhn_ticketlink/status/2134884450605637978"
+    ],
+    "supersedes": [
+      "ticketlink-66860-피처링할인"
+    ]
+  },
+  {
+    "id": "x-2137375484988231694",
+    "mt20id": "PF302744",
+    "title": "식스 더 뮤지컬 (SIX THE MUSICAL)",
+    "discountName": "타임티켓 비지정석 특가",
+    "vendor": "타임티켓",
+    "rate": "40%",
+    "salePrice": "VIP석 72,000원 / R석 54,000원 / S석 36,000원",
+    "seats": "VIP석, R석, S석",
+    "saleFrom": "2026-12-28",
+    "performanceFrom": "2027-01-12",
+    "performanceTo": "2027-01-24",
+    "conditions": "권종별 10매",
+    "sourceUrl": "https://x.com/_Timeticket/status/2137375484988231694",
+    "bookingUrl": "https://timeticket.co.kr/product/7571",
+    "url": "https://timeticket.co.kr/product/7571",
+    "source": "https://x.com/_Timeticket/status/2137375484988231694",
+    "status": "verified",
+    "checkedAt": "2026-12-28",
+    "excludedDates": [
+      "2027-01-18"
+    ],
+    "sessionLimit": "1/18(월) 휴연",
+    "additionalSourceUrls": [
+      "https://artscenter.hongik.ac.kr/artcenter/0401.do?article.offset=0&articleLimit=10&articleNo=161615&mode=view"
+    ]
+  },
+  {
+    "id": "x-2136659699202506914",
+    "mt20id": "PF304068",
+    "title": "앨런 튜링 [대학로]",
+    "discountName": "3차 조기예매 할인",
+    "vendor": "예스24",
+    "rate": "25%",
+    "saleFrom": "2026-12-29",
+    "performanceFrom": "2027-01-26",
+    "performanceTo": "2027-02-09",
+    "conditions": "예스24 할인 공지 확인 · 할인 판매 종료일은 원문 확인",
+    "sourceUrl": "https://x.com/HJCULTURE/status/2136659699202506914",
+    "bookingUrl": "https://ticket.yes24.com/Perf/60658",
+    "url": "https://ticket.yes24.com/Perf/60658",
+    "source": "https://x.com/HJCULTURE/status/2136659699202506914",
+    "status": "verified",
+    "checkedAt": "2026-12-28",
+    "additionalSourceUrls": [
+      "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=19031"
+    ],
+    "supersedes": [
+      "yes24-19031-조기예매할인"
+    ]
+  },
+  {
+    "mt20id": "PF304068",
+    "title": "앨런 튜링 [대학로]",
+    "vendor": "NOL 티켓",
+    "status": "verified",
+    "checkedAt": "2026-12-29",
+    "bookingUrl": "https://nol.yanolja.com/ticket/products/26014988",
+    "url": "https://nol.yanolja.com/ticket/products/26014988",
+    "source": "NOL 티켓",
+    "id": "nol-26014988-3rd-earlybird",
+    "discountName": "3차 조기예매 할인",
+    "rate": "25%",
+    "saleFrom": "2026-12-29",
+    "saleTo": "2027-01-10",
+    "performanceFrom": "2027-01-26",
+    "performanceTo": "2027-02-09",
+    "conditions": "1인 4매",
+    "sourceUrl": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/12/2026122720534528.jpg",
+    "excludedDates": [
+      "2027-02-01",
+      "2027-02-07"
+    ]
+  },
+  {
+    "id": "x-2137565357925707846",
+    "mt20id": "PF304068",
+    "title": "앨런 튜링 [대학로]",
+    "discountName": "주민진 앨런 데뷔 20주년 기념 타임세일",
+    "vendor": "예스24, 놀티켓, 네이버",
+    "rate": "45%",
+    "seats": "전석",
+    "saleFrom": "2026-12-29T00:00:00.000+09:00",
+    "saleTo": "2026-12-29T23:59:00.000+09:00",
+    "performanceFrom": "2026-12-29",
+    "performanceTo": "2027-01-24",
+    "conditions": "일반 (예매 시 [약 20년 됐습니다.] 권종 선택, 1인 2매, 별도의 할인 증빙 자료는 확인하지 않음, 무통장 입금 예매 제한 12/29(화) 00:00~23:59)",
+    "sessionLimit": "그래이공 전관 1/9·10 및 1/4·11·18 휴연 제외",
+    "sourceUrl": "https://x.com/HJCULTURE/status/2137565357925707846",
+    "bookingUrl": "https://ticket.yes24.com/Perf/60658",
+    "url": "https://ticket.yes24.com/Perf/60658",
+    "source": "https://x.com/HJCULTURE/status/2137565357925707846",
+    "status": "verified",
+    "checkedAt": "2026-12-29",
+    "excludedDates": [
+      "2027-01-04",
+      "2027-01-09",
+      "2027-01-10",
+      "2027-01-11",
+      "2027-01-18"
+    ],
+    "additionalSourceUrls": [
+      "https://ticketimage.interpark.com/260149882026/12/29/502cca1d.jpeg",
+      "https://m.ticket.yes24.com/Notice/18993",
+      "https://nol.yanolja.com/ticket/products/26014988"
+    ]
+  },
+  {
+    "mt20id": "PF304068",
+    "title": "앨런 튜링 [대학로]",
+    "vendor": "NOL 티켓",
+    "status": "verified",
+    "checkedAt": "2026-12-29",
+    "bookingUrl": "https://nol.yanolja.com/ticket/products/26014988",
+    "url": "https://nol.yanolja.com/ticket/products/26014988",
+    "source": "NOL 티켓",
+    "id": "nol-26014988-restricted-view",
+    "discountName": "시야제한석 할인",
+    "rate": "50%",
+    "salePrice": "38,500원",
+    "seats": "A열 1번 · G~M열 1번 · K~M열 2번",
+    "saleFrom": "2026-12-28T11:00:00+09:00",
+    "conditions": "시야제한석 지정 좌석",
+    "sourceUrl": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/12/2026122414491864.jpg"
+  }
+]

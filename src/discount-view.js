@@ -1,4 +1,4 @@
-import { activeDiscounts, formatRate } from './discounts.js';
+import { activeDiscounts, formatRate } from './discounts.js?v=20261229-1';
 import { matchesTitleVenue } from './show-search.js';
 import { sameActor, actorMatch } from './actor-search.js';
 import { castingLink, mobileVendorUrl } from './announcement-links.js';
@@ -82,6 +82,7 @@ export function groupDiscounts(discounts,shows,filters={},context={}) {
     if (f.vendor&&d.vendor!==f.vendor)continue;
     if (f.type&&discountType(d)!==f.type)continue;
     if (f.budget&&(lowestPrice(d)===null||lowestPrice(d)>Number(f.budget)))continue;
+    if (f.date&&d.excludedDates?.includes(f.date))continue;
     if (f.date&&(!iso(d.performanceFrom)||!iso(d.performanceTo)||f.date<iso(d.performanceFrom)||f.date>iso(d.performanceTo)||f.date<show.from||f.date>show.to))continue;
     if (f.chip==='ending'&&phase!=='ending')continue;
     if (f.chip==='upcoming'&&phase!=='upcoming')continue;
@@ -142,7 +143,8 @@ export function discountSummary(groups,filters={},loading=false) {
 function offerLinks(d,show,context) {
   const book=safe(d.bookingUrl||d.url),source=safe(d.sourceUrl||(/^https?:\/\//.test(d.source??'')?d.source:'')), cast=castingLink(d,context.casting??new Map());
   const ext=(u,label,cls='')=>`<a class="${cls||'deal-link'}" href="${esc(mobileVendorUrl(u,context.isPhone))}" target="_blank" rel="noopener">${label}</a>`;
-  return `<div class="deal-actions">${book?ext(book,'예매처 확인','btn deal-primary'):''}${source&&source!==book?ext(source,'공식 원문'):''}${cast?`<a class="deal-link" href="${esc(cast)}">캐스팅 보기</a>`:''}</div>`;
+  const extra=[...new Set((d.additionalSourceUrls??[]).map(safe).filter(u=>u&&u!==book&&u!==source))];
+  return `<div class="deal-actions">${book?ext(book,'예매처 확인','btn deal-primary'):''}${source&&source!==book?ext(source,'공식 원문'):''}${extra.map(u=>ext(u,'추가 공식 원문')).join('')}${cast?`<a class="deal-link" href="${esc(cast)}">캐스팅 보기</a>`:''}</div>`;
 }
 function offerBlock(d,show,context,featured=false) {
   const today=context.today, now=context.now, phase=salePhase(d,today,now), rate=formatRate(d.rate), price=lowestPrice(d);

@@ -356,9 +356,9 @@
       "status": "collected",
       "label": "캐스팅 확보",
       "from": "2026-12-29",
-      "to": "2027-01-24",
-      "rows": 33,
-      "dataCheckedAt": "2026-12-27",
+      "to": "2027-02-09",
+      "rows": 51,
+      "dataCheckedAt": "2026-12-29",
       "sourceIssues": [
         {
           "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014988",

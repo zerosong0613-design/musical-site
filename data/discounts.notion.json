@@ -11,12 +11,13 @@
     "saleFrom": "2026-12-16",
     "performanceFrom": "2026-12-17",
     "performanceTo": "2027-01-03",
+    "conditions": "권종별 판매 매수 상이",
     "sourceUrl": "https://x.com/_Timeticket/status/2133026979096211553",
     "bookingUrl": "https://timeticket.co.kr/product/7654",
     "url": "https://timeticket.co.kr/product/7654",
     "source": "https://x.com/_Timeticket/status/2133026979096211553",
     "status": "verified",
-    "checkedAt": "2026-12-28T15:35:00.000+09:00"
+    "checkedAt": "2026-12-28"
   },
   {
     "id": "x-2133381669461913776",
@@ -30,12 +31,13 @@
     "saleFrom": "2026-12-17",
     "performanceFrom": "2027-01-12",
     "performanceTo": "2027-01-31",
+    "conditions": "권종별 10매",
     "sourceUrl": "https://x.com/_Timeticket/status/2133381669461913776",
     "bookingUrl": "https://timeticket.co.kr/product/7619",
     "url": "https://timeticket.co.kr/product/7619",
     "source": "https://x.com/_Timeticket/status/2133381669461913776",
     "status": "verified",
-    "checkedAt": "2026-12-28T15:35:00.000+09:00"
+    "checkedAt": "2026-12-28"
   },
   {
     "id": "x-2134816120049648017",
@@ -49,12 +51,13 @@
     "saleFrom": "2026-12-21",
     "performanceFrom": "2027-01-05",
     "performanceTo": "2027-01-24",
+    "conditions": "권종별 20매",
     "sourceUrl": "https://x.com/_Timeticket/status/2134816120049648017",
     "bookingUrl": "https://timeticket.co.kr/product/7609",
     "url": "https://timeticket.co.kr/product/7609",
     "source": "https://x.com/_Timeticket/status/2134816120049648017",
     "status": "verified",
-    "checkedAt": "2026-12-28T15:35:00.000+09:00"
+    "checkedAt": "2026-12-28"
   },
   {
     "id": "x-2134831469826601253",
@@ -68,12 +71,13 @@
     "saleTo": "2026-12-31",
     "performanceFrom": "2026-12-22",
     "performanceTo": "2027-01-08",
+    "conditions": "예스24 예매 시 [넵프라이즈] 권종 선택, 적용 매수 1인 4매, 별도의 할인 증빙 자료는 확인하지 않습니다",
     "sourceUrl": "https://x.com/HJCULTURE/status/2134831469826601253",
     "bookingUrl": "https://ticket.yes24.com/Perf/60658",
     "url": "https://ticket.yes24.com/Perf/60658",
     "source": "https://x.com/HJCULTURE/status/2134831469826601253",
     "status": "verified",
-    "checkedAt": "2026-12-28T15:35:00.000+09:00"
+    "checkedAt": "2026-12-28"
   },
   {
     "id": "x-2134884450605637978",
@@ -85,12 +89,13 @@
     "saleFrom": "2026-12-28",
     "performanceFrom": "2027-01-14",
     "performanceTo": "2027-01-15",
+    "conditions": "티켓링크 단독, 티켓오픈 2026-12-28(월) 14:00, 적용 회차 1/14(목) 20:00·1/15(금) 20:00",
     "sourceUrl": "https://x.com/nhn_ticketlink/status/2134884450605637978",
     "bookingUrl": "http://www.ticketlink.co.kr/product/66746",
     "url": "http://www.ticketlink.co.kr/product/66746",
     "source": "https://x.com/nhn_ticketlink/status/2134884450605637978",
     "status": "verified",
-    "checkedAt": "2026-12-28T15:35:00.000+09:00"
+    "checkedAt": "2026-12-28"
   },
   {
     "id": "x-2134912465872011671",
@@ -103,12 +108,13 @@
     "saleFrom": "2026-12-21",
     "performanceFrom": "2027-01-01",
     "performanceTo": "2027-01-03",
+    "conditions": "권종별 20매",
     "sourceUrl": "https://x.com/_Timeticket/status/2134912465872011671",
     "bookingUrl": "https://timeticket.co.kr/product/7454",
     "url": "https://timeticket.co.kr/product/7454",
     "source": "https://x.com/_Timeticket/status/2134912465872011671",
     "status": "verified",
-    "checkedAt": "2026-12-28T15:35:00.000+09:00"
+    "checkedAt": "2026-12-28"
   },
   {
     "id": "x-2135186058287656974",
@@ -120,12 +126,13 @@
     "seats": "전석",
     "performanceFrom": "2027-01-26",
     "performanceTo": "2027-02-09",
+    "conditions": "2024-2027 오디컴퍼니 실물유료티켓 소지자 (예매 시 '24-27OD컴퍼니실물유료티켓소지' 권종 선택)",
     "sourceUrl": "https://x.com/od_musical/status/2135186058287656974",
     "bookingUrl": "http://www.ticketlink.co.kr/product/67611",
     "url": "http://www.ticketlink.co.kr/product/67611",
     "source": "https://x.com/od_musical/status/2135186058287656974",
     "status": "verified",
-    "checkedAt": "2026-12-28T15:35:00.000+09:00"
+    "checkedAt": "2026-12-28"
   },
   {
     "id": "x-2135657421276405857",
@@ -138,31 +145,33 @@
     "saleFrom": "2026-12-23",
     "performanceFrom": "2027-01-05",
     "performanceTo": "2027-01-17",
+    "conditions": "회차별 R석 20매 / S석 10매",
     "sourceUrl": "https://x.com/_Timeticket/status/2135657421276405857",
     "bookingUrl": "https://timeticket.co.kr/product/7605",
     "url": "https://timeticket.co.kr/product/7605",
     "source": "https://x.com/_Timeticket/status/2135657421276405857",
     "status": "verified",
-    "checkedAt": "2026-12-28T15:35:00.000+09:00"
+    "checkedAt": "2026-12-28"
   },
   {
     "id": "x-2136250585766658472",
     "mt20id": "PF304086",
     "title": "닥터 두리틀 [대학로]",
     "discountName": "연말 2·3·4인 패키지",
-    "vendor": "NOL 티켓",
+    "vendor": "NOL, 티켓링크",
     "rate": "60%",
     "seats": "전등급",
     "saleFrom": "2026-12-25",
     "saleTo": "2026-12-31",
     "performanceFrom": "2026-12-25",
     "performanceTo": "2027-01-10",
+    "conditions": "[2인/3인/4인 연말 패키지] 권종 선택 시 할인 적용, 동일 회차/동일 등급 예매 시 적용(부분 취소 불가)",
     "sourceUrl": "https://x.com/drdolittle2026/status/2136250585766658472",
     "bookingUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015064",
     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015064",
     "source": "https://x.com/drdolittle2026/status/2136250585766658472",
     "status": "verified",
-    "checkedAt": "2026-12-28T15:35:00.000+09:00"
+    "checkedAt": "2026-12-28"
   },
   {
     "id": "x-2136378939883028481-PF300598",
@@ -181,7 +190,7 @@
     "url": "http://www.ticketlink.co.kr/product/65502",
     "source": "https://x.com/nepcontents/status/2136378939883028481",
     "status": "verified",
-    "checkedAt": "2026-12-28T15:35:00.000+09:00"
+    "checkedAt": "2026-12-29"
   },
   {
     "id": "x-2136378939883028481-PF306847",
@@ -200,7 +209,7 @@
     "url": "http://www.ticketlink.co.kr/product/67069",
     "source": "https://x.com/nepcontents/status/2136378939883028481",
     "status": "verified",
-    "checkedAt": "2026-12-28T15:35:00.000+09:00"
+    "checkedAt": "2026-12-29"
   },
   {
     "id": "x-2136628067078455333",
@@ -213,12 +222,13 @@
     "saleFrom": "2026-12-26",
     "performanceFrom": "2026-12-29",
     "performanceTo": "2027-01-10",
+    "conditions": "권종별 판매 매수 상이",
     "sourceUrl": "https://x.com/_Timeticket/status/2136628067078455333",
     "bookingUrl": "https://timeticket.co.kr/product/7565",
     "url": "https://timeticket.co.kr/product/7565",
     "source": "https://x.com/_Timeticket/status/2136628067078455333",
     "status": "verified",
-    "checkedAt": "2026-12-28T15:35:00.000+09:00"
+    "checkedAt": "2026-12-28"
   },
   {
     "id": "x-2136659699202506914",
@@ -230,12 +240,13 @@
     "saleFrom": "2026-12-29",
     "performanceFrom": "2027-01-26",
     "performanceTo": "2027-02-09",
+    "conditions": "선예매(예스24 단독) 12/29(화) 12-14시, 일반예매(예스24, 놀티켓) 12/29(화) 16시, 무통장 입금 예매 제한 12/29(화) 12:00~12/31(목) 23:59",
     "sourceUrl": "https://x.com/HJCULTURE/status/2136659699202506914",
     "bookingUrl": "https://ticket.yes24.com/Perf/60658",
     "url": "https://ticket.yes24.com/Perf/60658",
     "source": "https://x.com/HJCULTURE/status/2136659699202506914",
     "status": "verified",
-    "checkedAt": "2026-12-28T15:35:00.000+09:00"
+    "checkedAt": "2026-12-28"
   },
   {
     "id": "x-2137352834991501596",
@@ -249,12 +260,13 @@
     "saleTo": "2026-12-31",
     "performanceFrom": "2026-12-29",
     "performanceTo": "2027-01-03",
+    "conditions": "예매 시 'Goodnight, Seoul' 권종 선택, 잔여석에 한함(1인 4매)",
     "sourceUrl": "https://x.com/i_seensee/status/2137352834991501596",
     "bookingUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26009193",
     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26009193",
     "source": "https://x.com/i_seensee/status/2137352834991501596",
     "status": "verified",
-    "checkedAt": "2026-12-28T15:35:00.000+09:00"
+    "checkedAt": "2026-12-28"
   },
   {
     "id": "x-2137352836455284908",
@@ -268,31 +280,33 @@
     "saleTo": "2027-01-03",
     "performanceFrom": "2026-12-29",
     "performanceTo": "2027-01-21",
+    "conditions": "예매 시 [엔젤티켓] 권종 선택, 할인 중복 적용 불가, 온라인 예매 권종(현장 구매 불가), 매수제한 1인 4매",
     "sourceUrl": "https://x.com/gleam__company/status/2137352836455284908",
     "bookingUrl": "https://ticket.yes24.com/Perf/61187",
     "url": "https://ticket.yes24.com/Perf/61187",
     "source": "https://x.com/gleam__company/status/2137352836455284908",
     "status": "verified",
-    "checkedAt": "2026-12-28T15:35:00.000+09:00"
+    "checkedAt": "2026-12-28"
   },
   {
     "id": "x-2137352841048314121",
     "mt20id": "PF305850",
     "title": "언더 문보우 (UNDER MOONBOW)",
     "discountName": "해피뉴이어 타임세일",
-    "vendor": "NOL 티켓",
+    "vendor": "NOL, 티켓링크",
     "rate": "40%",
     "seats": "전석",
     "saleFrom": "2026-12-28",
     "saleTo": "2026-12-31",
     "performanceFrom": "2026-12-29",
     "performanceTo": "2027-01-17",
+    "conditions": "[운 하난 기가 막히게 좋은 놈!] 권종 선택 후 예매 시 할인 적용, 매수 제한 1인 4매",
     "sourceUrl": "https://x.com/gleam__company/status/2137352841048314121",
     "bookingUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015902",
     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015902",
     "source": "https://x.com/gleam__company/status/2137352841048314121",
     "status": "verified",
-    "checkedAt": "2026-12-28T15:35:00.000+09:00"
+    "checkedAt": "2026-12-28"
   },
   {
     "id": "x-2137352843908591909",
@@ -306,12 +320,13 @@
     "saleTo": "2026-12-31",
     "performanceFrom": "2026-12-29",
     "performanceTo": "2027-01-17",
+    "conditions": "[NOLDAY 특가] 권종 선택, 온라인 구매만 가능(현장 구매 불가), 타 할인과 중복 불가, 매수제한 1인 4매",
     "sourceUrl": "https://x.com/thegoddess_yw/status/2137352843908591909",
     "bookingUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014511",
     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014511",
     "source": "https://x.com/thegoddess_yw/status/2137352843908591909",
     "status": "verified",
-    "checkedAt": "2026-12-28T15:35:00.000+09:00"
+    "checkedAt": "2026-12-28"
   },
   {
     "id": "x-2137352844298928339",
@@ -325,12 +340,13 @@
     "saleTo": "2027-01-03",
     "performanceFrom": "2026-12-29",
     "performanceTo": "2027-01-24",
+    "conditions": "예스24, 네이버, 놀티켓 예매 시 [신년이 오면 모든 게 제로] 권종 선택, 적용 매수 1인 4매, 별도의 할인 증빙 자료는 확인하지 않습니다",
     "sourceUrl": "https://x.com/HJCULTURE/status/2137352844298928339",
     "bookingUrl": "https://ticket.yes24.com/Perf/60658",
     "url": "https://ticket.yes24.com/Perf/60658",
     "source": "https://x.com/HJCULTURE/status/2137352844298928339",
     "status": "verified",
-    "checkedAt": "2026-12-28T15:35:00.000+09:00"
+    "checkedAt": "2026-12-28"
   },
   {
     "id": "x-2137355748783042614",
@@ -344,12 +360,14 @@
     "saleTo": "2026-12-28",
     "performanceFrom": "2026-12-29",
     "performanceTo": "2027-01-10",
+    "conditions": "예매 시 [태양처럼 살아 나갈게요] 권종 선택, 매수 제한 1인 4매, 잔여석에 한하여 온라인 예매만 가능(현장 구매 시 적용 불가)",
+    "sessionLimit": "1/6 4시, 1/9 3시, 1/10 6시",
     "sourceUrl": "https://x.com/arthus_initium/status/2137355748783042614",
     "bookingUrl": "https://ticket.yes24.com/Perf/60772",
     "url": "https://ticket.yes24.com/Perf/60772",
     "source": "https://x.com/arthus_initium/status/2137355748783042614",
     "status": "verified",
-    "checkedAt": "2026-12-28T15:35:00.000+09:00"
+    "checkedAt": "2026-12-29"
   },
   {
     "id": "x-2137367932820947167",
@@ -362,12 +380,13 @@
     "saleFrom": "2026-12-28",
     "performanceFrom": "2026-12-29",
     "performanceTo": "2027-01-10",
+    "conditions": "회차별 판매 매수 상이",
     "sourceUrl": "https://x.com/_Timeticket/status/2137367932820947167",
     "bookingUrl": "https://timeticket.co.kr/product/7633",
     "url": "https://timeticket.co.kr/product/7633",
     "source": "https://x.com/_Timeticket/status/2137367932820947167",
     "status": "verified",
-    "checkedAt": "2026-12-28T15:35:00.000+09:00"
+    "checkedAt": "2026-12-28"
   },
   {
     "id": "x-2137375484988231694",
@@ -381,12 +400,13 @@
     "saleFrom": "2026-12-28",
     "performanceFrom": "2027-01-12",
     "performanceTo": "2027-01-24",
+    "conditions": "권종별 10매",
     "sourceUrl": "https://x.com/_Timeticket/status/2137375484988231694",
     "bookingUrl": "https://timeticket.co.kr/product/7571",
     "url": "https://timeticket.co.kr/product/7571",
     "source": "https://x.com/_Timeticket/status/2137375484988231694",
     "status": "verified",
-    "checkedAt": "2026-12-28T15:35:00.000+09:00"
+    "checkedAt": "2026-12-28"
   },
   {
     "id": "x-2137398143239024917",
@@ -395,14 +415,40 @@
     "discountName": "월요라이브 2시간 한정 할인",
     "vendor": "NOL",
     "rate": "20%",
+    "seats": "VIP/R/S/A",
     "saleFrom": "2026-12-28",
     "saleTo": "2026-12-28",
+    "performanceFrom": "2027-01-01",
+    "performanceTo": "2027-01-27",
+    "conditions": "권종명 All That Jazz 선택, 매수 제한 1인 4매, 판매 12/28 20:00~22:00",
+    "sessionLimit": "1/2(토) 2시, 1/2(토) 6시30분, 1/6(수) 3시, 1/6(수) 7시30분, 1/7(목) 7시30분, 1/12(화) 7시30분, 1/15(금) 3시, 1/19(화) 7시 30분, 1/22(금) 3시, 1/22(금) 7시30분, 1/26(화) 7시30분",
     "sourceUrl": "https://x.com/i_seensee/status/2137398143239024917",
     "bookingUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=L0000150",
     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=L0000150",
     "source": "https://x.com/i_seensee/status/2137398143239024917",
     "status": "verified",
-    "checkedAt": "2026-12-28T15:35:00.000+09:00"
+    "checkedAt": "2026-12-29"
+  },
+  {
+    "id": "x-2137398143239024917-afterlive",
+    "mt20id": "PF302015",
+    "title": "시카고 [서울]",
+    "discountName": "월요라이브 종료 후 할인 (월요라이브 타임세일)",
+    "vendor": "NOL",
+    "rate": "15%",
+    "seats": "VIP/R/S/A",
+    "saleFrom": "2026-12-28T22:00:00.000+09:00",
+    "saleTo": "2026-12-30T23:59:00.000+09:00",
+    "performanceFrom": "2027-01-01",
+    "performanceTo": "2027-01-27",
+    "conditions": "일반 (권종명 월요라이브 타임세일, 1인 4매 제한)",
+    "sessionLimit": "1/2(토) 2시, 1/2(토) 6시30분, 1/6(수) 3시, 1/6(수) 7시30분, 1/15(금) 3시, 1/26(화) 7시30분",
+    "sourceUrl": "https://x.com/i_seensee/status/2137398143239024917",
+    "bookingUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=L0000150",
+    "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=L0000150",
+    "source": "https://x.com/i_seensee/status/2137398143239024917",
+    "status": "verified",
+    "checkedAt": "2026-12-29"
   },
   {
     "id": "x-2137427247493689834",
@@ -415,12 +461,13 @@
     "saleFrom": "2026-12-28",
     "performanceFrom": "2026-12-29",
     "performanceTo": "2027-01-17",
+    "conditions": "회차별 10매",
     "sourceUrl": "https://x.com/_Timeticket/status/2137427247493689834",
-    "bookingUrl": "https://buly.kr/ChsGgQe",
-    "url": "https://buly.kr/ChsGgQe",
+    "bookingUrl": "https://timeticket.co.kr/product/7667",
+    "url": "https://timeticket.co.kr/product/7667",
     "source": "https://x.com/_Timeticket/status/2137427247493689834",
     "status": "verified",
-    "checkedAt": "2026-12-28T15:35:00.000+09:00"
+    "checkedAt": "2026-12-28"
   },
   {
     "id": "x-2137428334321737968",
@@ -434,11 +481,89 @@
     "saleTo": "2026-12-28",
     "performanceFrom": "2027-01-15",
     "performanceTo": "2027-02-02",
+    "conditions": "예매 시 [내게 오는 편지] 권종 선택, 제한매수 없음, 진행 12/28(월) 15:00~16:00",
     "sourceUrl": "https://x.com/theclassic_yw/status/2137428334321737968",
     "bookingUrl": "http://www.ticketlink.co.kr/product/67596",
     "url": "http://www.ticketlink.co.kr/product/67596",
     "source": "https://x.com/theclassic_yw/status/2137428334321737968",
     "status": "verified",
-    "checkedAt": "2026-12-28T15:35:00.000+09:00"
+    "checkedAt": "2026-12-28"
+  },
+  {
+    "id": "x-2137455238000820378",
+    "mt20id": "PF309153",
+    "title": "클래식",
+    "discountName": "연습실 산책 방송 기념 타임세일 연장 (내게 오는 편지)",
+    "vendor": "티켓링크",
+    "rate": "40%",
+    "seats": "전석",
+    "saleFrom": "2026-12-28T15:00:00.000+09:00",
+    "saleTo": "2026-12-28T23:59:00.000+09:00",
+    "performanceFrom": "2027-01-15",
+    "performanceTo": "2027-02-02",
+    "conditions": "예매 시 [내게 오는 편지] 권종 선택 후 적용, 제한매수 없음, 진행 12/28(월) 15:00~23:59",
+    "sourceUrl": "https://x.com/theclassic_yw/status/2137455238000820378",
+    "bookingUrl": "http://www.ticketlink.co.kr/product/67596",
+    "url": "http://www.ticketlink.co.kr/product/67596",
+    "source": "https://x.com/theclassic_yw/status/2137455238000820378",
+    "status": "verified",
+    "checkedAt": "2026-12-29"
+  },
+  {
+    "id": "x-2137458535025999964",
+    "mt20id": "PF306851",
+    "title": "하트셉수트",
+    "discountName": "스페셜 데이 할인",
+    "vendor": "예스24티켓, 티켓링크",
+    "rate": "30%",
+    "seats": "전석",
+    "saleFrom": "2026-12-31T14:00:00.000+09:00",
+    "performanceFrom": "2027-01-14",
+    "performanceTo": "2027-01-15",
+    "conditions": "스페셜 데이 공연(1/14 태양을 지키는 달, 1/15 달을 지키는 태양) 전석 30% 특가",
+    "sourceUrl": "https://x.com/gleam__company/status/2137458535025999964",
+    "bookingUrl": "https://ticket.yes24.com/Perf/61187",
+    "url": "https://ticket.yes24.com/Perf/61187",
+    "source": "https://x.com/gleam__company/status/2137458535025999964",
+    "status": "verified",
+    "checkedAt": "2026-12-29"
+  },
+  {
+    "id": "x-2137565357925707846",
+    "mt20id": "PF304068",
+    "title": "앨런 튜링 [대학로]",
+    "discountName": "주민진 앨런 데뷔 20주년 기념 타임세일",
+    "vendor": "예스24, 놀티켓, 네이버",
+    "rate": "45%",
+    "seats": "전석",
+    "saleFrom": "2026-12-29T00:00:00.000+09:00",
+    "saleTo": "2026-12-29T23:59:00.000+09:00",
+    "performanceFrom": "2026-12-29",
+    "performanceTo": "2027-01-24",
+    "conditions": "일반 (예매 시 [약 20년 됐습니다.] 권종 선택, 1인 2매, 별도의 할인 증빙 자료는 확인하지 않음, 무통장 입금 예매 제한 12/29(화) 00:00~23:59)",
+    "sessionLimit": "그래이공 제외",
+    "sourceUrl": "https://x.com/HJCULTURE/status/2137565357925707846",
+    "bookingUrl": "https://ticket.yes24.com/Perf/60658",
+    "url": "https://ticket.yes24.com/Perf/60658",
+    "source": "https://x.com/HJCULTURE/status/2137565357925707846",
+    "status": "verified",
+    "checkedAt": "2026-12-29"
+  },
+  {
+    "id": "x-2137722776463028396",
+    "mt20id": "PF306377",
+    "title": "미드나잇: 액터뮤지션 THE FINAL",
+    "discountName": "타임티켓 일정 연장",
+    "vendor": "타임티켓",
+    "salePrice": "정가 70,000원 → 41,900원",
+    "performanceFrom": "2027-01-05",
+    "performanceTo": "2027-01-31",
+    "conditions": "회차당 10매",
+    "sourceUrl": "https://x.com/_Timeticket/status/2137722776463028396",
+    "bookingUrl": "https://timeticket.co.kr/product/7599",
+    "url": "https://timeticket.co.kr/product/7599",
+    "source": "https://x.com/_Timeticket/status/2137722776463028396",
+    "status": "verified",
+    "checkedAt": "2026-12-29"
   }
 ]

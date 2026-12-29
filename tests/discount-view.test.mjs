@@ -62,3 +62,20 @@ test('모바일 날짜 선택은 그리드 안의 고정 래퍼와 빈 상태 �
  assert.match(empty,/class="deal-date-hint" aria-hidden="true">날짜 선택/);
  assert.match(discountControls({...blankDiscountFilters(),date:'2027-01-15'},shows,d),/class="deal-date-box" data-empty="false"><input type="date" name="date" aria-label="관람일" value="2027-01-15"/);
 });
+
+test('공식 휴연·제외일만 관람일 할인 검색에서 제외한다',()=>{
+ const item={...base,excludedDates:['2027-01-18']};
+ const get=date=>groupDiscounts([item],shows,{date,budget:'50000'},context);
+ assert.equal(get('2027-01-15').length,1);
+ assert.equal(get('2027-01-18').length,0);
+ assert.equal(get('2027-01-25').length,0);
+ assert.equal(get('2027-01-20').length,1); // 불완전한 캐스팅표를 휴연으로 추측하지 않음
+});
+
+test('노션 구형 필드는 새 필드가 비어 있을 때만 안전하게 보완한다',()=>{
+ const legacy={...row,'할인율/특가':'','할인율':'45%','이용 조건·증빙':'1인 2매','좌석별 할인가격':'S석 36,000원','공식 원문 URL':'https://x.com/official/status/2','실제 예매 URL':'https://timeticket.co.kr/product/2','제외 회차':'특별 회차 제외'};
+ const item=normalizeNotionDiscount(legacy);
+ assert.deepEqual([item.rate,item.conditions,item.salePrice,item.sourceUrl,item.bookingUrl,item.sessionLimit],['45%','1인 2매','S석 36,000원','https://x.com/official/status/2','https://timeticket.co.kr/product/2','특별 회차 제외']);
+ const newer=normalizeNotionDiscount({...legacy,'할인율/특가':'25%','적용 조건':'1인 4매','좌석별 가격':'R석 50,000원','공식 원문 링크':'https://x.com/official/status/3','예매 링크':'https://timeticket.co.kr/product/3','회차 제한':'평일만'});
+ assert.deepEqual([newer.rate,newer.conditions,newer.salePrice,newer.sourceUrl,newer.bookingUrl,newer.sessionLimit],['25%','1인 4매','R석 50,000원','https://x.com/official/status/3','https://timeticket.co.kr/product/3','평일만']);
+});

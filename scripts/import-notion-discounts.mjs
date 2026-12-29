@@ -22,13 +22,13 @@ export function normalizeNotionDiscount(r) {
     return { id, status: 'review_needed' }; // 원문이 검수대기로 변경되면 기존 공개 항목도 숨김
   }
   const mt20id = text(r['KOPIS ID']), title = text(r['작품명']), discountName = text(r['할인명']),
-    vendor = text(r['예매처']), original = url(r['공식 원문 링크']) || url(r['출처']),
-    booking = url(r['예매 링크']) || url(r['원문/예매링크']), checkedAt = date(r['date:확인일:start']);
+    vendor = text(r['예매처']), original = url(r['공식 원문 링크']) || url(r['공식 원문 URL']) || url(r['출처']),
+    booking = url(r['예매 링크']) || url(r['실제 예매 URL']) || url(r['원문/예매링크']), checkedAt = date(r['date:확인일:start']);
   if (!mt20id || !title || !discountName || !(original || booking) || !checkedAt) throw new Error(id + ': 필수 검증 값 누락');
   const mixed = text(r['할인율/특가']);
   // 예전 합쳐진 필드는 정확히 표시된 퍼센트·원화만 분리한다.
-  const rates = mixed.match(/\d+(?:\.\d+)?\s*%/g) ?? [];
-  const salePrice = text(r['좌석별 가격']) || (/원/.test(mixed) ? mixed.replace(/^\s*(?:\d+(?:\.\d+)?\s*%\s*[·ㆍ,/]?\s*)+/,'').trim() : '');
+  const rates = (mixed.match(/\d+(?:\.\d+)?\s*%/g)?.length ? mixed : text(r['할인율'])).match(/\d+(?:\.\d+)?\s*%/g) ?? [];
+  const salePrice = text(r['좌석별 가격']) || text(r['좌석별 할인가격']) || (/원/.test(mixed) ? mixed.replace(/^\s*(?:\d+(?:\.\d+)?\s*%\s*[·ㆍ,/]?\s*)+/,'').trim() : '');
   const perf = text(r['공연기간']).match(/^\s*(\d{4}-\d{2}-\d{2})\s*(?:~|–|—)\s*(\d{4}-\d{2}-\d{2})\s*$/);
   const start = date(r['date:적용 공연일:start']) || date(perf?.[1]);
   const end = date(r['date:적용 공연일:end']) || (date(r['date:적용 공연일:start']) ? start : date(perf?.[2]));
@@ -36,7 +36,7 @@ export function normalizeNotionDiscount(r) {
   const saleFrom = date(r['date:판매시작:start']), saleTo = date(r['date:판매종료:start']);
   if (saleFrom && saleTo && saleFrom.slice(0,10) > saleTo.slice(0,10)) throw new Error(id + ': 판매 기간 역전');
   const optional = { rate:rates.join('·'), salePrice, seats:text(r['좌석']), saleFrom, saleTo, performanceFrom:start.slice(0,10), performanceTo:end.slice(0,10),
-    discountType:text(r['할인 유형']), conditions:text(r['적용 조건']), sessionLimit:text(r['회차 제한']), sourceUrl:original, bookingUrl:booking };
+    discountType:text(r['할인 유형']), conditions:text(r['적용 조건']) || text(r['이용 조건·증빙']), sessionLimit:text(r['회차 제한']) || text(r['제외 회차']), sourceUrl:original, bookingUrl:booking };
   const host = booking ? new URL(booking).hostname : '';
   const bookingVendor = /(^|\.)ticketlink\.co\.kr$/.test(host) ? '티켓링크' : /(^|\.)(interpark\.com|yanolja\.com)$/.test(host) ? 'NOL 티켓' : /(^|\.)yes24\.com$/.test(host) ? '예스24' : /(^|\.)timeticket\.co\.kr$/.test(host) ? '타임티켓' : '';
   return { id, mt20id, title, discountName, vendor:vendor || bookingVendor, ...Object.fromEntries(Object.entries(optional).filter(([,v])=>v)),

@@ -69,6 +69,8 @@ function nearby(text, index, size = 18) {
 function classifyRange(text, start, end) {
   const after = text.slice(end, end + 24);
   const before = text.slice(Math.max(0, start - 18), start);
+  // 바로 앞의 명시 라벨은 뒤쪽 다른 날짜의 라벨보다 우선한다.
+  if (/(?:할인|예매|판매)\s*기간\s*[:：(]?\s*$/.test(before)) return 'sale';
   if (/(?:회차|공연\s*기간)\s*[:：(]?\s*$/.test(before) || /^\s*(?:\([^)]*\))?\s*(?:회차|공연)/.test(after) || /공연\s*한정/.test(after)) return 'performance';
   if (/예매\s*(?:기간|가능)|판매\s*기간/.test(before) || /예매|판매|기간\s*내/.test(after)) return 'sale';
   if (/회차|공연/.test(after) || /회차|공연/.test(before)) return 'performance';
@@ -117,7 +119,7 @@ function discountSection(text) {
 
 function splitItems(section) {
   const cleaned = section.replace(/할인\s*정보|할인\s*안내/g, ' ').trim();
-  const parts = cleaned.split(/(?:^|\s)(?:[-–•](?!\s*\d)|\d+[.)]|[①-⑳])\s*/).map(s => s.trim()).filter(Boolean);
+  const parts = cleaned.split(/(?:^|\s)(?:[-–•](?!\s*\d)|\d+[.)](?!\s*\d)|[①-⑳])\s*/).map(s => s.trim()).filter(Boolean);
   const items = [];
   for (const part of parts) {
     const continuation = items.length && !/\d{1,2}\s*%/.test(part) && !/할인|특가|타임세일|얼리버드/.test(part);

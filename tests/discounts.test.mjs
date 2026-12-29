@@ -152,3 +152,23 @@ test('개별 공지 조회가 실패하면 이전 할인을 남기고 부분 실
   assert.equal(vendorCollectionStatus({}), 'success');
   assert.equal(vendorCollectionStatus({ vendorFailed: true }), 'failed');
 });
+
+test('할인기간 라벨과 점으로 표시된 날짜는 다음 공연기간에 유실되지 않는다', () => {
+ for (const [body, saleFrom,saleTo,performanceFrom,performanceTo] of [
+  ['티켓 오픈일 : 2026년 11월 19일 할인정보 - 조기예매 할인 25% (할인기간 : 11.19(목) ~ 11.29(일), 공연기간 2026.12.22(화) ~ 2027.01.03 (일), 1인 4매)','2026-11-19','2026-11-29','2026-12-22','2027-01-03'],
+  ['티켓 오픈일 : 2026년 12월 8일 할인정보 - 조기예매 할인 25% (할인기간 : 12.8(화) ~ 12.20(일), 공연기간 2027.1.5(화) ~ 2027.1.24 (일), 1인 4매)','2026-12-08','2026-12-20','2027-01-05','2027-01-24']
+ ]) {
+  const [item]=extractDiscounts(body);
+  assert.deepEqual([item.saleFrom,item.saleTo,item.performanceFrom,item.performanceTo],[saleFrom,saleTo,performanceFrom,performanceTo]);
+  assert.equal(isActiveDiscount(item,'2026-12-29'),false);
+ }
+});
+
+test('검증된 원본 ID 별칭만 공개 중복 제거하고 다른 혜택은 남긴다',()=>{
+ const base={mt20id:'PF1',rate:'40%',vendor:'티켓링크',status:'verified',discountName:'피처링 할인'};
+ const raw=[{...base,id:'ticketlink-1'}, {...base,id:'other',performanceFrom:'2027-01-20',performanceTo:'2027-01-21'}, {...base,id:'ticketlink-1',mt20id:'PF2'}];
+ // distinct work sharing ID is retained in active view (scope guard).
+ const merged=[...raw,{...base,id:'verified-x',supersedes:['ticketlink-1'],performanceFrom:'2027-01-14',performanceTo:'2027-01-15'}];
+ assert.deepEqual(activeDiscounts(merged,'2026-12-29').map(d=>d.mt20id+'|'+d.id),['PF1|other','PF2|ticketlink-1','PF1|verified-x']);
+ assert.equal(raw.length,3);
+});
