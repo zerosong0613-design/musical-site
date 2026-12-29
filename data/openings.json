@@ -1,35 +1,5 @@
 [
  {
-  "id": "yes24-18994",
-  "at": "2026-12-22 12:00",
-  "title": "뮤지컬 [마하고니] 마지막 티켓오픈 안내",
-  "vendor": "예스24",
-  "round": "마지막",
-  "exclusive": false,
-  "presale": false,
-  "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18994",
-  "mt20id": "PF301746",
-  "auto": "announcement",
-  "announcementIds": [
-   "announcement-6c498c852324ecc72b6e"
-  ]
- },
- {
-  "id": "ticketlink-66808",
-  "at": "2026-12-22 12:00",
-  "title": "뮤지컬 <마하고니> 마지막 티켓 오픈 안내",
-  "vendor": "티켓링크",
-  "round": "마지막",
-  "exclusive": false,
-  "presale": false,
-  "url": "https://www.ticketlink.co.kr/help/notice/66808",
-  "mt20id": "PF301746",
-  "auto": "announcement",
-  "announcementIds": [
-   "announcement-18bb99cd8d03491ba961"
-  ]
- },
- {
   "id": "nol-26017784",
   "at": "2026-12-22 14:00",
   "title": "뮤지컬 〈미아 파밀리아〉 티켓오픈",
@@ -378,6 +348,21 @@
   "auto": "announcement",
   "announcementIds": [
    "announcement-f88758b7688656a340a2"
+  ]
+ },
+ {
+  "id": "yes24-19031",
+  "at": "2026-12-29 16:00",
+  "title": "뮤지컬 [앨런튜링] 3차 티켓오픈 안내",
+  "vendor": "예스24",
+  "round": "3차",
+  "exclusive": false,
+  "presale": false,
+  "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=19031",
+  "mt20id": "PF304068",
+  "auto": "announcement",
+  "announcementIds": [
+   "announcement-bd5982e5c3bc87cf4b72"
   ]
  },
  {
