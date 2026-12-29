@@ -1,27 +1,5 @@
 [
  {
-  "id": "nol-26017784",
-  "at": "2026-12-22 14:00",
-  "title": "뮤지컬 〈미아 파밀리아〉 티켓오픈",
-  "vendor": "NOL 티켓",
-  "round": "",
-  "exclusive": false,
-  "presale": false,
-  "url": "https://nol.yanolja.com/ticket/products/26017784",
-  "mt20id": null
- },
- {
-  "id": "ticketlink-66799",
-  "at": "2026-12-22 14:00",
-  "title": "뮤지컬 <미아 파밀리아> 1차 티켓오픈 안내",
-  "vendor": "티켓링크",
-  "round": "1차",
-  "exclusive": false,
-  "presale": false,
-  "url": "https://www.ticketlink.co.kr/help/notice/66799",
-  "mt20id": null
- },
- {
   "id": "nol-26017939",
   "at": "2026-12-23 10:00",
   "title": "판타지 어드벤처 뮤지컬 〈김동희 세계관 - 환장 RPG : 핵쟁이 마왕과의 대결〉 - 고양 티켓오픈",
@@ -421,10 +399,10 @@
  {
   "id": "nol-26014511",
   "at": "2026-12-31 11:00",
-  "title": "뮤지컬 〈여신님이 보고 계셔〉 티켓오픈",
+  "title": "</path></svg> <div class=\"d_flex flex-d_column gap_sp_6 w_100% min-w_0\"> 뮤지컬 〈여신님이 보고 계셔〉 4차티켓 오픈",
   "vendor": "NOL 티켓",
-  "round": "",
-  "exclusive": false,
+  "round": "4차",
+  "exclusive": true,
   "presale": false,
   "url": "https://nol.yanolja.com/ticket/products/26014511",
   "mt20id": "PF303673",

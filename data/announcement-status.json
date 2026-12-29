@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-29T03:52:40.531Z",
+ "checkedAt": "2026-12-29T08:21:31.237Z",
  "sources": [
   {
    "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=19030",
@@ -42,7 +42,7 @@
    "source": "네이버 뉴스",
    "query": "뮤지컬 티켓 오픈",
    "status": "checked",
-   "matches": 9
+   "matches": 8
   },
   {
    "source": "네이버 뉴스",
@@ -54,13 +54,13 @@
    "source": "네이버 블로그",
    "query": "뮤지컬 티켓 오픈",
    "status": "checked",
-   "matches": 7
+   "matches": 6
   },
   {
    "source": "네이버 블로그",
    "query": "뮤지컬 캐스팅 스케줄",
    "status": "checked",
-   "matches": 16
+   "matches": 13
   },
   {
    "source": "네이버 웹문서",
@@ -127,10 +127,6 @@
    "status": "review_needed"
   },
   {
-   "url": "https://www.sportsworldi.com/newsView/20261222508700",
-   "status": "review_needed"
-  },
-  {
    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16307799",
    "status": "review_needed"
   },
@@ -144,10 +140,10 @@
   },
   {
    "url": "http://www.stoo.com/article.php?aid=110399333580",
-   "status": "review_needed"
+   "status": "fetch_failed"
   },
   {
-   "url": "https://blog.naver.com/topstarnews/224535076697",
+   "url": "https://blog.naver.com/clms70/224535236432",
    "status": "review_needed"
   }
  ]
