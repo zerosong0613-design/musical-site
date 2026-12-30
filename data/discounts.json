@@ -1914,78 +1914,6 @@
   "checkedAt": "2026-12-30"
  },
  {
-  "id": "yes24-18585-마티네할인",
-  "mt20id": null,
-  "title": "뮤지컬 <아나키스트> 3차 티켓오픈 안내",
-  "discountName": "마티네 할인",
-  "rate": "30%",
-  "vendor": "예스24",
-  "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18585",
-  "source": "예스24",
-  "status": "review_needed",
-  "checkedAt": "2026-12-30"
- },
- {
-  "id": "yes24-18585-문화가있는날할인",
-  "mt20id": null,
-  "title": "뮤지컬 <아나키스트> 3차 티켓오픈 안내",
-  "discountName": "문화가 있는 날 할인",
-  "rate": "25%",
-  "vendor": "예스24",
-  "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18585",
-  "source": "예스24",
-  "status": "review_needed",
-  "checkedAt": "2026-12-30"
- },
- {
-  "id": "yes24-18585-세줄기의바람할인",
-  "mt20id": null,
-  "title": "뮤지컬 <아나키스트> 3차 티켓오픈 안내",
-  "discountName": "세 줄기의 바람 할인",
-  "rate": "20%",
-  "vendor": "예스24",
-  "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18585",
-  "source": "예스24",
-  "status": "review_needed",
-  "checkedAt": "2026-12-30"
- },
- {
-  "id": "yes24-18585-재관람할인실물할인권소지자할인",
-  "mt20id": null,
-  "title": "뮤지컬 <아나키스트> 3차 티켓오픈 안내",
-  "discountName": "재관람할인 - 실물 할인권 소지자 할인",
-  "rate": "30%·40%",
-  "vendor": "예스24",
-  "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18585",
-  "source": "예스24",
-  "status": "review_needed",
-  "checkedAt": "2026-12-30"
- },
- {
-  "id": "yes24-18585-조기예매할인",
-  "mt20id": null,
-  "title": "뮤지컬 <아나키스트> 3차 티켓오픈 안내",
-  "discountName": "조기예매할인",
-  "rate": "25%",
-  "vendor": "예스24",
-  "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18585",
-  "source": "예스24",
-  "status": "review_needed",
-  "checkedAt": "2026-12-30"
- },
- {
-  "id": "yes24-18585-혁명단할인",
-  "mt20id": null,
-  "title": "뮤지컬 <아나키스트> 3차 티켓오픈 안내",
-  "discountName": "혁명단 할인",
-  "rate": "20%",
-  "vendor": "예스24",
-  "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18585",
-  "source": "예스24",
-  "status": "review_needed",
-  "checkedAt": "2026-12-30"
- },
- {
   "id": "ticketlink-66828-복지할인",
   "mt20id": "PF302677",
   "title": "미세스 다웃파이어 [서울]",
@@ -3054,6 +2982,32 @@
   "checkedAt": "2026-12-30"
  },
  {
+  "id": "yes24-19050-3차조기예매할인",
+  "mt20id": "PF305499",
+  "title": "풍월주",
+  "discountName": "3차 조기예매 할인",
+  "rate": "20%",
+  "seats": "S석",
+  "vendor": "예스24",
+  "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=19050",
+  "source": "예스24",
+  "status": "verified",
+  "checkedAt": "2026-12-30"
+ },
+ {
+  "id": "yes24-19050-국가유공자할인",
+  "mt20id": "PF305499",
+  "title": "풍월주",
+  "discountName": "국가유공자 할인",
+  "rate": "50%",
+  "seats": "S석",
+  "vendor": "예스24",
+  "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=19050",
+  "source": "예스24",
+  "status": "verified",
+  "checkedAt": "2026-12-30"
+ },
+ {
   "id": "yes24-18972-국가유공자할인",
   "mt20id": "PF305499",
   "title": "풍월주",
@@ -3086,6 +3040,19 @@
   "rate": "50%",
   "vendor": "예스24",
   "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18760",
+  "source": "예스24",
+  "status": "verified",
+  "checkedAt": "2026-12-30"
+ },
+ {
+  "id": "yes24-19050-장애인할인",
+  "mt20id": "PF305499",
+  "title": "풍월주",
+  "discountName": "장애인 할인",
+  "rate": "50%",
+  "seats": "S석",
+  "vendor": "예스24",
+  "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=19050",
   "source": "예스24",
   "status": "verified",
   "checkedAt": "2026-12-30"
@@ -3128,6 +3095,19 @@
   "checkedAt": "2026-12-30"
  },
  {
+  "id": "yes24-19050-재관람할인",
+  "mt20id": "PF305499",
+  "title": "풍월주",
+  "discountName": "재관람 할인",
+  "rate": "25%",
+  "seats": "S석",
+  "vendor": "예스24",
+  "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=19050",
+  "source": "예스24",
+  "status": "verified",
+  "checkedAt": "2026-12-30"
+ },
+ {
   "id": "yes24-18972-재관람할인",
   "mt20id": "PF305499",
   "title": "풍월주",
@@ -3149,6 +3129,19 @@
   "seats": "S석",
   "vendor": "예스24",
   "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18830",
+  "source": "예스24",
+  "status": "verified",
+  "checkedAt": "2026-12-30"
+ },
+ {
+  "id": "yes24-19050-청소년할인",
+  "mt20id": "PF305499",
+  "title": "풍월주",
+  "discountName": "청소년 할인",
+  "rate": "50%",
+  "seats": "S석",
+  "vendor": "예스24",
+  "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=19050",
   "source": "예스24",
   "status": "verified",
   "checkedAt": "2026-12-30"
@@ -3227,6 +3220,19 @@
   "source": "https://x.com/nhn_ticketlink/status/2134884450605637978",
   "status": "verified",
   "checkedAt": "2026-12-28T15:35:00+09:00"
+ },
+ {
+  "id": "yes24-19050-풍월주인카드할인쿠폰소지자할인",
+  "mt20id": "PF305499",
+  "title": "풍월주",
+  "discountName": "풍월주인 카드 할인쿠폰 소지자 할인",
+  "rate": "50%",
+  "seats": "S석",
+  "vendor": "예스24",
+  "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=19050",
+  "source": "예스24",
+  "status": "verified",
+  "checkedAt": "2026-12-30"
  },
  {
   "id": "yes24-18972-풍월주인카드할인쿠폰소지자할인",

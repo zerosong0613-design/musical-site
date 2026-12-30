@@ -1,27 +1,5 @@
 [
  {
-  "id": "nol-26017939",
-  "at": "2026-12-23 10:00",
-  "title": "판타지 어드벤처 뮤지컬 〈김동희 세계관 - 환장 RPG : 핵쟁이 마왕과의 대결〉 - 고양 티켓오픈",
-  "vendor": "NOL 티켓",
-  "round": "",
-  "exclusive": false,
-  "presale": false,
-  "url": "https://nol.yanolja.com/ticket/products/26017939",
-  "mt20id": null
- },
- {
-  "id": "ticketlink-66854",
-  "at": "2026-12-23 10:00",
-  "title": "판타지 어드벤처 뮤지컬 <김동희 세계관 - 환장 RPG : 핵쟁이 마왕과의 대결> - 고양 티켓오픈 안내",
-  "vendor": "티켓링크",
-  "round": "",
-  "exclusive": false,
-  "presale": false,
-  "url": "https://www.ticketlink.co.kr/help/notice/66854",
-  "mt20id": null
- },
- {
   "id": "nol-26007416",
   "at": "2026-12-23 14:00",
   "title": "뮤지컬 〈겨울왕국〉 한국 초연 (FROZEN The Musical) 마지막 티켓오픈",
@@ -397,6 +375,17 @@
   ]
  },
  {
+  "id": "ticketlink-66920",
+  "at": "2026-12-31 10:00",
+  "title": "뮤지컬 <소원을 담은 의류수거함>​ 티켓오픈 안내",
+  "vendor": "티켓링크",
+  "round": "",
+  "exclusive": true,
+  "presale": false,
+  "url": "https://www.ticketlink.co.kr/help/notice/66920",
+  "mt20id": null
+ },
+ {
   "id": "nol-26014511",
   "at": "2026-12-31 11:00",
   "title": "</path></svg> <div class=\"d_flex flex-d_column gap_sp_6 w_100% min-w_0\"> 뮤지컬 〈여신님이 보고 계셔〉 4차티켓 오픈",
@@ -440,6 +429,17 @@
   "announcementIds": [
    "announcement-701774649486e32ca167"
   ]
+ },
+ {
+  "id": "nol-26018148",
+  "at": "2027-01-05 16:00",
+  "title": "뮤지컬 〈2061년〉 리딩 쇼케이스 티켓오픈",
+  "vendor": "NOL 티켓",
+  "round": "",
+  "exclusive": false,
+  "presale": false,
+  "url": "https://nol.yanolja.com/ticket/products/26018148",
+  "mt20id": null
  },
  {
   "id": "yes24-19014",

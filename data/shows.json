@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T03:46:54.509Z",
+ "generatedAt": "2026-12-30T01:56:33.667Z",
  "source": "(재)예술경영지원센터 공연예술통합전산망(www.kopis.or.kr)",
  "criteria": {
   "regions": [
@@ -723,7 +723,7 @@
    "id": "PF264855",
    "title": "와일드 와일드",
    "from": "2025-06-13",
-   "to": "2026-12-31",
+   "to": "2027-01-31",
    "openrun": true,
    "venue": "명보아트홀 (와일드와일드 전용관)",
    "venueId": "FC000883",
@@ -733,7 +733,7 @@
    "child": "N",
    "cast": "",
    "images": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF264855_202605110211593500.jpg"
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF264855_202612301030551820.jpg"
    ],
    "area": "서울특별시",
    "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF264855_250514_105144.gif",
@@ -760,7 +760,7 @@
     }
    ],
    "registeredAt": "2025-05-14 10:51:44",
-   "updatedAt": "2026-12-01 10:25:00"
+   "updatedAt": "2026-12-30 10:33:16"
   },
   {
    "id": "PF267104",
@@ -2091,6 +2091,10 @@
    "creative": true,
    "links": [
     {
+     "name": "네이버N예약",
+     "url": "https://booking.naver.com/booking/12/bizes/282445"
+    },
+    {
      "name": "놀유니버스",
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014511"
     },
@@ -2108,7 +2112,7 @@
     }
    ],
    "registeredAt": "2026-10-19 10:47:05",
-   "updatedAt": "2026-12-17 15:49:00"
+   "updatedAt": "2026-12-30 10:45:36"
   },
   {
    "id": "PF304086",
@@ -3394,88 +3398,14 @@
     {
      "name": "예스24",
      "url": "https://ticket.yes24.com/Perf/61028"
+    },
+    {
+     "name": "클립서비스주식회사",
+     "url": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79537"
     }
    ],
    "registeredAt": "2026-11-10 15:02:38",
-   "updatedAt": "2026-11-10 18:00:03.035831"
-  },
-  {
-   "id": "PF308995",
-   "title": "뮤지컬 배우 민우혁 & 유리아 & 조형균과 함께하는 송년음악회: 겨울의 여운 [안양]",
-   "from": "2026-12-29",
-   "to": "2026-12-29",
-   "openrun": false,
-   "venue": "안양아트센터 (관악홀)",
-   "venueId": "FC000021",
-   "hallId": "FC000021-01",
-   "seats": 1126,
-   "large": true,
-   "child": "N",
-   "cast": "박성혁, 방지숙, 조형균",
-   "images": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308995_202612150202329200.jpg"
-   ],
-   "area": "경기도",
-   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308995_261215_140232.gif",
-   "state": "공연중",
-   "prices": "전석 50,000원",
-   "times": "화요일(19:30)",
-   "runtime": "1시간 30분",
-   "age": "7세 이상",
-   "producer": "",
-   "company": "(재) 안양문화예술재단(안양아트센터)",
-   "planner": "(재) 안양문화예술재단(안양아트센터)",
-   "host": "(재) 안양문화예술재단(안양아트센터)",
-   "supervisor": "이유엔터테인먼트",
-   "license": false,
-   "creative": false,
-   "links": [
-    {
-     "name": "놀유니버스",
-     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017654"
-    }
-   ],
-   "registeredAt": "2026-12-15 14:02:33",
-   "updatedAt": "2026-12-15 15:00:03.181639"
-  },
-  {
-   "id": "PF308666",
-   "title": "범도 쇼케이스",
-   "from": "2026-12-29",
-   "to": "2026-12-29",
-   "openrun": false,
-   "venue": "XSCALA(엑스칼라) (공연장)",
-   "venueId": "FC004693",
-   "hallId": "FC004693-01",
-   "seats": 637,
-   "large": true,
-   "child": "N",
-   "cast": "김지훈, 최연동, 강정우, 김단이, 김무현, 이경욱, 이한밀 등",
-   "images": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308666_202612100116380380.jpg"
-   ],
-   "area": "서울특별시",
-   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308666_261210_131638.jpg",
-   "state": "공연중",
-   "prices": "R석 20,000원",
-   "times": "화요일(19:30)",
-   "runtime": "2시간",
-   "age": "12세 이상",
-   "producer": "네버엔딩플레이(N.E.P Contents)",
-   "company": "네버엔딩플레이(N.E.P Contents), 네버엔딩플레이(N.E.P Contents)",
-   "planner": "네버엔딩플레이(N.E.P Contents)",
-   "host": "(재)예술경영지원센터",
-   "supervisor": "네버엔딩플레이(N.E.P Contents)",
-   "license": false,
-   "creative": true,
-   "links": [
-    {
-     "name": "NHN티켓링크",
-     "url": "http://www.ticketlink.co.kr/product/67568"
-    }
-   ],
-   "registeredAt": "2026-12-10 13:16:38",
-   "updatedAt": "2026-12-10 16:49:32"
+   "updatedAt": "2026-12-30 10:09:18"
   },
   {
    "id": "PF306714",
@@ -3495,7 +3425,7 @@
    ],
    "area": "서울특별시",
    "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306714_261117_141626.gif",
-   "state": "공연예정",
+   "state": "공연중",
    "prices": "전석 35,000원",
    "times": "수요일 ~ 금요일(19:00), 토요일 ~ 일요일(15:00,19:00)",
    "runtime": "1시간 20분",
@@ -3534,7 +3464,7 @@
    ],
    "area": "서울특별시",
    "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307325_261124_122947.gif",
-   "state": "공연예정",
+   "state": "공연중",
    "prices": "전석 50,000원",
    "times": "수요일(14:00,19:30), 목요일(14:00)",
    "runtime": "1시간 10분",
@@ -3578,7 +3508,7 @@
    ],
    "area": "서울특별시",
    "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307792_261130_142452.jpg",
-   "state": "공연예정",
+   "state": "공연중",
    "prices": "전석 20,000원",
    "times": "수요일(19:30)",
    "runtime": "1시간 40분",
@@ -4331,12 +4261,16 @@
      "url": "https://www.ntok.go.kr/ntok/pm/prfmng/performanceDetail.do?mi=21008&perfId=267255"
     },
     {
+     "name": "나눔티켓",
+     "url": "https://www.nanumticket.or.kr/pe/detail.html?p_marking=&p_new=&start2=0&page_no2=&p_idx=14273"
+    },
+    {
      "name": "놀유니버스",
      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017564"
     }
    ],
    "registeredAt": "2026-12-15 15:38:57",
-   "updatedAt": "2026-12-16 14:14:17"
+   "updatedAt": "2026-12-29 13:58:57"
   },
   {
    "id": "PF308829",

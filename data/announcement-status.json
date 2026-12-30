@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-29T18:00:07.825Z",
+ "checkedAt": "2026-12-30T02:02:32.503Z",
  "sources": [
   {
    "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=19016",
@@ -18,7 +18,7 @@
    "source": "네이버 뉴스",
    "query": "뮤지컬 티켓 오픈",
    "status": "checked",
-   "matches": 7
+   "matches": 8
   },
   {
    "source": "네이버 뉴스",
@@ -30,7 +30,7 @@
    "source": "네이버 블로그",
    "query": "뮤지컬 티켓 오픈",
    "status": "checked",
-   "matches": 5
+   "matches": 9
   },
   {
    "source": "네이버 블로그",
@@ -42,7 +42,7 @@
    "source": "네이버 웹문서",
    "query": "뮤지컬 티켓 오픈",
    "status": "checked",
-   "matches": 6
+   "matches": 7
   },
   {
    "source": "네이버 웹문서",
@@ -69,6 +69,14 @@
   {
    "url": "https://www.ticketlink.co.kr/help/notice/65961",
    "status": "verified"
+  },
+  {
+   "url": "https://www.ticketlink.co.kr/help/notice/61156",
+   "status": "verified"
+  },
+  {
+   "url": "https://www.gpkorea.com/news/articleView.html?idxno=150089",
+   "status": "review_needed"
   },
   {
    "url": "https://www.gukjenews.com/news/articleView.html?idxno=3796068",
@@ -115,19 +123,11 @@
    "status": "review_needed"
   },
   {
-   "url": "https://blog.naver.com/dream_theone/224535654846",
+   "url": "https://blog.naver.com/tjsghk233/224536396634",
    "status": "review_needed"
   },
   {
-   "url": "https://2012kiss.tistory.com/15020",
-   "status": "review_needed"
-  },
-  {
-   "url": "https://m.ticket.yes24.com/Notice/18752?order=2",
-   "status": "verified"
-  },
-  {
-   "url": "https://blog.naver.com/something_memorable/224535554925",
+   "url": "https://blog.naver.com/trivial-0602/224536326204",
    "status": "review_needed"
   }
  ]
