@@ -4,7 +4,8 @@ import {validPeriod,overlapsPeriod,periodSessions,showFilterLink} from './date-f
 import {cleanMarkupText,isProductPage,sourceLinkLabel} from './source-content.js?v=20261104-1';
 import { actorMatch } from './actor-search.js?v=20261104-1';
 import { isEligibleShow, readLargeOnly, saveLargeOnly } from './show-filter.js?v=20261104-1';
-import { mountCasting } from './casting.js?v=20261216-1';
+import { mountCasting } from './casting.js?v=20261230-2';
+import { activeSessionEvents, renderSessionEvents, sessionEventMap, renderEventOnlySessions } from './session-events.js?v=20261230-2';
 import { mergeOpenings, castingLink, mobileVendorUrl, groupOpenings } from './announcement-links.js?v=20261230-1';
 import { mergeDiscounts, activeDiscounts, formatRate } from './discounts.js?v=20261230-1';
 import {blankDiscountFilters,groupDiscounts,discountControls,discountCards,discountSummary,discountDetailFields} from './discount-view.js?v=20261230-1';
@@ -61,7 +62,7 @@ async function getJSON(path, fallback) {
   }
 }
 
-const data = { shows: [], casting: new Map(), castingFiles: new Map(), openings: [], discounts: [], notices: [], aliases: new Map() };
+const data = { shows: [], casting: new Map(), castingFiles: new Map(), openings: [], discounts: [], sessionEvents: [], notices: [], aliases: new Map() };
 const view = { tab: 'now', largeOnly: readLargeOnly(storage), query: '', actor: '', actorLoading: false, from: '', to: '', periodOpen: false, periodLoading: false, favoriteOpen: false, favoriteMessage: '', incoming: [] };
 const actorFailures = new Set();
 async function loadActorSchedules() {
@@ -76,7 +77,7 @@ async function loadActorSchedules() {
 }
 
 async function load() {
-  const [file, castingIndex, auto, manual, discountAuto, discountNotion, discountManual, notices, events, manualShows, posters, knownAliases, siteNotices] = await Promise.all([
+  const [file, castingIndex, auto, manual, discountAuto, discountNotion, discountManual, notices, events, manualShows, posters, knownAliases, siteNotices, sessionEvents] = await Promise.all([
     getJSON('/data/shows.json'),
     getJSON('/data/casting/index.json', []),
     getJSON('/data/openings.json', []),
@@ -90,11 +91,13 @@ async function load() {
     getJSON('/data/posters.json', {}),
     getJSON('/data/show-aliases.json', {}),
     getJSON('/data/site-notices.json', []),
+    getJSON('/data/session-events.notion.json', []),
   ]);
   // KOPIS에 아직 없는 작품은 직접 넣은 목록(shows.manual.json)으로 보여 주고, KOPIS에 같은 제목이 올라오면 그쪽을 쓴다.
   // 규칙은 빌드·수집 스크립트와 같은 manual-shows.js를 쓴다.
   const { shows, aliases } = resolveShows(file.shows, manualShows, knownAliases);
   data.siteNotices = siteNotices;
+  data.sessionEvents = sessionEvents; // exact KOPIS ID only; no title/alias inference
   data.aliases = new Map([...Object.entries(knownAliases), ...aliases].filter(([, to]) => shows.some(s => s.id === to)));
   const withId = x => ({ ...x, mt20id: canonicalId(x.mt20id, data.aliases) });
   if (canonicalizeFavorites(favorites, data.aliases)) persistFavorites();
@@ -351,6 +354,7 @@ async function renderShow(id, range = {}) {
   const openings = data.openings.filter(o => o.mt20id === s.id);
   const discounts = activeDiscounts(data.discounts.filter(d => d.mt20id === s.id), today(), data.shows, Date.now());
   const notices = data.notices.filter(n => n.mt20id === s.id);
+  const showEvents = activeSessionEvents(data.sessionEvents, s.id, today());
 
   app.innerHTML = `
     <a class="back" href="/">← 작품 목록</a>
@@ -368,7 +372,8 @@ async function renderShow(id, range = {}) {
       ${officialCastingLinks(s.id,esc)}
       </div>
     </section>
-    <section><h2>캐스팅 검색</h2><div id="casting"></div></section>
+    <section><div class="casting-heading"><h2>캐스팅 검색</h2>${showEvents.length ? `<a class="link" href="#session-events">이벤트 ${showEvents.length}건 보기 ↓</a>` : ''}</div><div id="casting"></div><div id="event-only"></div></section>
+    ${renderSessionEvents(showEvents)}
     ${openings.length ? `<section><h2>티켓 오픈</h2>${openingItems(openings)}</section>` : ''}
     ${discounts.length ? `<section><h2>할인</h2>${discountItems(discounts)}</section>` : ''}
     ${notices.length ? `<section><h2>캐스팅 공지</h2>${noticeItems(notices, { level: 3 })}</section>` : ''}`;
@@ -378,6 +383,9 @@ async function renderShow(id, range = {}) {
     app.querySelector('.fav-message').textContent = favoritesSaved ? '' : '이 브라우저에 저장하지 못했어요.';
   });
   const box = app.querySelector('#casting');
+  const eventOnly = app.querySelector('#event-only');
+  const renderAdditionalSessions = (rows=[]) => { eventOnly.innerHTML=renderEventOnlySessions(sessionEventMap(showEvents, rows, today()), rows, today()); };
+  renderAdditionalSessions();
   // 표가 없거나 일부 구간만 있으면 네이버 캐스팅 일정으로 안내한다(긁어 오지 않고 링크만).
   if (!data.casting.has(id)) { box.innerHTML = castingGapHtml(s, castingGap(s, null, today()), esc) || '<p class="empty">아직 등록된 캐스팅 표가 없습니다.</p>'; return; }
   box.innerHTML = '<p class="empty">불러오는 중…</p>';
@@ -387,7 +395,8 @@ async function renderShow(id, range = {}) {
     box.innerHTML = '';
     box.parentElement.querySelector(':scope > .casting-gap')?.remove();
     box.insertAdjacentHTML('beforebegin', castingGapHtml(s, castingGap(s, casting, today()), esc));
-    mountCasting(box, casting, s, range);
+    mountCasting(box, casting, s, range, showEvents);
+    renderAdditionalSessions(casting.shows);
   }
 }
 
@@ -514,6 +523,7 @@ document.addEventListener('click', e => {
   const a = e.target.closest('a[href]');
   if (!a || a.target || a.hasAttribute('download') || e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
   const url = new URL(a.href, location.href);
+  if (url.origin === location.origin && url.pathname === location.pathname && url.search === location.search && url.hash === '#session-events') return;
   if (url.origin !== location.origin || /\.\w+$/.test(url.pathname) || STATIC_PAGES.has(url.pathname.replace(/\/+$/, ''))) return;
   e.preventDefault();
   if (url.pathname + url.search !== location.pathname + location.search) history.pushState(null, '', url.pathname + url.search);

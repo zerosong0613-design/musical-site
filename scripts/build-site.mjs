@@ -1,3 +1,4 @@
+import { activeSessionEvents, sessionEventMap, sessionBadges, renderEventOnlySessions, renderSessionEvents } from '../src/session-events.js';
 import { admissionAge } from '../src/show-facts.js';
 // 배포용 정적 사이트를 dist/에 만든다: node scripts/build-site.mjs
 // 검색엔진·AI는 JS를 실행하지 않거나 늦게 실행한다. 그래서 작품마다 실제 HTML 페이지(/show/PF…)를 미리 찍어 두고,
@@ -56,6 +57,7 @@ const { shows: merged, aliases } = resolveShows(file.shows, manualShows, knownAl
 const withId = x => ({ ...x, mt20id: canonicalId(x.mt20id, aliases) });
 const openingsAll = mergeOpenings((await read('data/openings.json', [])).map(withId), (await read('data/openings.manual.json', [])).map(withId));
 const discountsAll = mergeDiscounts(mergeDiscounts((await read('data/discounts.json', [])).map(withId), (await read('data/discounts.notion.json', [])).map(withId)), (await read('data/discounts.manual.json', [])).map(withId));
+const sessionEvents = await read('data/session-events.notion.json', []);
 const noticesRaw = (await read('data/notices.json', [])).map(withId);
 const events = (await read('data/casting/events.json', [])).map(withId);
 
@@ -244,6 +246,8 @@ for (const s of shows) {
   const openings = openingsAll.filter(o => o.mt20id === s.id);
   const showDiscounts = discountsActive.filter(d => d.mt20id === s.id);
   const showNotices = notices.filter(n => n.mt20id === s.id);
+  const showEvents = activeSessionEvents(sessionEvents, s.id, today);
+  const badges = sessionEventMap(showEvents, casting?.shows??[], today);
   const links = (s.links ?? []).filter(l => safeUrl(l.url));
   const rows = [
     ['기간', period(s)],
@@ -267,7 +271,7 @@ for (const s of shows) {
       <h3>회차별 캐스팅</h3>
       <div class="tablewrap"><table class="casttable">
         <thead><tr><th>일시</th>${casting.roles.map(r => `<th>${esc(r)}</th>`).join('')}</tr></thead>
-        <tbody>${upcoming.map(r => `<tr><td class="when"><b>${md(r.date)}</b> <span class="day d${new Date(`${r.date}T00:00:00Z`).getUTCDay()}">${dayOf(r.date)}</span><span class="time">${esc(r.time)}</span></td>${r.cast.map((n, i) => `<td data-label="${esc(casting.roles[i])}">${esc(n)}</td>`).join('')}</tr>`).join('')}</tbody>
+        <tbody>${upcoming.map(r => `<tr><td class="when"><b>${md(r.date)}</b> <span class="day d${new Date(`${r.date}T00:00:00Z`).getUTCDay()}">${dayOf(r.date)}</span><span class="time">${esc(r.time)}</span>${sessionBadges(badges,r)}</td>${r.cast.map((n, i) => `<td data-label="${esc(casting.roles[i])}">${esc(n)}</td>`).join('')}</tr>`).join('')}</tbody>
       </table></div>` : ''}`;
   }
 
@@ -326,7 +330,8 @@ for (const s of shows) {
       ${isResident(s, castingMap.has(s.id)) ? '' : `<a class="link naver-link" href="${naver}" target="_blank" rel="noopener">네이버에서 캐스팅 일정 보기 ↗</a>`}
       ${officialCastingLinks(s.id,esc)}
     </div></section>
-    <section><h2>캐스팅 스케줄</h2>${castingHtml}</section>
+    <section><div class="casting-heading"><h2>캐스팅 스케줄</h2>${showEvents.length ? `<a class="link" href="#session-events">이벤트 ${showEvents.length}건 보기 ↓</a>` : ''}</div>${castingHtml}${renderEventOnlySessions(badges, casting?.shows??[], today)}</section>
+    ${renderSessionEvents(showEvents)}
     ${openings.length ? `<section><h2>티켓 오픈</h2>${openingItems(openings)}</section>` : ''}
     ${showDiscounts.length ? `<section><h2>할인</h2>${discountItems(showDiscounts)}</section>` : ''}
     ${showNotices.length ? `<section><h2>캐스팅 공지</h2>${noticeItems(showNotices, { level: 3 })}</section>` : ''}`,

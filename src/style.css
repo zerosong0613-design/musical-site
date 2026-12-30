@@ -433,3 +433,34 @@ footer p { margin: 2px 0; }
 .update-record summary:focus-visible { outline: 2px solid var(--sat); outline-offset: 2px; border-radius: 4px; }
 .update-record-body { padding: 0 4px 12px; }
 .update-record-body h3:first-child { margin-top: 8px; }
+
+/* 회차 이벤트: 기존 캐스팅·할인과 구분하고 휴대폰에서도 날짜/태그가 줄바꿈되게 한다. */
+.casting-heading { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px; }
+.casting-heading .link { font-size: .83rem; white-space: nowrap; }
+.session-badges, .session-event-types { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; }
+.session-badges { margin-top: 4px; max-width: 180px; white-space: normal; }
+.session-badge { display: inline-block; border: 1px solid color-mix(in srgb,var(--accent) 45%,var(--line)); border-radius: 5px; padding: 1px 6px; font-size: .72rem; font-weight: 600; line-height: 1.5; background: var(--col-tint); color: var(--text); white-space: nowrap; }
+.session-events { scroll-margin-top: 24px; }
+.session-events-heading h2 small { font-size: .78rem; font-weight: 400; color: var(--muted); margin-left: 4px; }
+.session-events-heading .note { margin: -4px 0 12px; }
+.session-event-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+.session-event-card { border: 1px solid var(--line); background: var(--surface); border-radius: var(--r-md); padding: 14px 16px; min-width: 0; }
+.session-event-top { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 6px 10px; }
+.session-event-period { color: var(--muted); font-size: .8rem; font-variant-numeric: tabular-nums; }
+.session-event-card h3 { font-size: 1rem; margin: 7px 0 9px; }
+.session-event-fields { display: grid; grid-template-columns: 8.7em minmax(0,1fr); gap: 6px 12px; font-size: .85rem; margin: 0 0 8px; }
+.session-event-fields dt { color: var(--muted); }
+.session-event-fields dd { margin: 0; white-space: pre-line; overflow-wrap: anywhere; }
+.session-event-card .link { font-size: .82rem; }
+.event-only-sessions { border-top: 1px solid var(--line); margin-top: 16px; padding-top: 10px; }
+.event-only-sessions h3 { font-size: .95rem; margin: 0 0 4px; }
+.event-only-sessions ul { list-style: none; margin: 0; padding: 0; }
+.event-only-sessions li { display: flex; flex-wrap: wrap; gap: 4px 12px; align-items: baseline; border-bottom: 1px solid var(--line); padding: 7px 0; }
+.event-only-when { font-size: .85rem; font-variant-numeric: tabular-nums; font-weight: 600; }
+.event-only-sessions .session-badges { margin: 0; max-width: none; }
+@media (max-width: 640px) {
+  .casttable .session-badges { max-width: none; }
+  .session-event-card { padding: 12px; }
+  .session-event-fields { grid-template-columns: 1fr; gap: 2px; }
+  .session-event-fields dd { margin-bottom: 6px; }
+}

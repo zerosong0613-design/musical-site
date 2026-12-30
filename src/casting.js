@@ -1,5 +1,6 @@
 import { initialActorPicks, sameActor } from './actor-search.js?v=20261104-1';
 // 캐스팅 조합 검색: 배역마다 한 명씩 골라, 모두 함께 서는 회차만 남긴다.
+import { sessionEventMap, sessionBadges, kstToday } from './session-events.js?v=20261230-2';
 import { mobileVendorUrl } from './announcement-links.js?v=20261216-1';
 const DAYS = ['일', '월', '화', '수', '목', '금', '토'];
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -20,7 +21,7 @@ export function filterShows(shows, state, now = Date.now()) {
   });
 }
 
-export function mountCasting(el, casting, show, range = {}) {
+export function mountCasting(el, casting, show, range = {}, events = []) {
   const state = { pick: initialActorPicks(casting, range.actor), actor: range.actor || null, days: new Set(), time: null, includePast: false, from: /^\d{4}-\d{2}-\d{2}$/.test(range.from ?? '') ? range.from : null, to: /^\d{4}-\d{2}-\d{2}$/.test(range.to ?? '') ? range.to : null };
   if (state.pick.some(Boolean)) state.actor = null;
   const actors = casting.roles.map((_, i) => [...new Set(casting.shows.map(s => s.cast[i]))]);
@@ -36,6 +37,7 @@ export function mountCasting(el, casting, show, range = {}) {
   function render() {
     const now = Date.now();
     const list = filterShows(casting.shows, state, now);
+    const badges = sessionEventMap(events, casting.shows, kstToday(now));
     const picked = state.pick.filter(Boolean);
     if (state.actor) picked.push(state.actor);
     el.innerHTML = `
@@ -64,7 +66,7 @@ export function mountCasting(el, casting, show, range = {}) {
         const [, m, d] = s.date.split('-').map(Number);
         const day = showDay(s);
         return `<tr class="${showTime(s) < now ? 'past' : ''}">
-          <td class="when"><b>${m}/${d}</b> <span class="day d${day}">${DAYS[day]}</span><span class="time">${s.time}</span></td>
+          <td class="when"><b>${m}/${d}</b> <span class="day d${day}">${DAYS[day]}</span><span class="time">${esc(s.time)}</span>${sessionBadges(badges,s)}</td>
           ${s.cast.map((n, i) => `<td data-label="${esc(casting.roles[i])}" class="${[state.pick[i] && 'col-on', state.pick[i] === n && 'hit'].filter(Boolean).join(' ')}">${esc(n)}${
             firstOf[n] === key(s) ? '<em class="tag first">첫공</em>' : ''}${lastOf[n] === key(s) ? '<em class="tag last">막공</em>' : ''}</td>`).join('')}
         </tr>`;
