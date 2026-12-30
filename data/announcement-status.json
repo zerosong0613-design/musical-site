@@ -1,17 +1,21 @@
 {
- "checkedAt": "2026-12-30T07:57:11.504Z",
+ "checkedAt": "2026-12-30T17:42:42.239Z",
  "sources": [
-  {
-   "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=19016",
-   "status": "verified"
-  },
   {
    "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=19042",
    "status": "review_needed"
   },
   {
+   "url": "https://www.ticketlink.co.kr/help/notice/66916",
+   "status": "verified"
+  },
+  {
    "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=19050",
    "status": "review_needed"
+  },
+  {
+   "url": "https://www.ticketlink.co.kr/help/notice/66922",
+   "status": "verified"
   },
   {
    "url": "https://gall.dcinside.com/mini/board/lists/?id=theatergoing",
@@ -22,31 +26,31 @@
    "source": "네이버 뉴스",
    "query": "뮤지컬 티켓 오픈",
    "status": "checked",
-   "matches": 8
+   "matches": 9
   },
   {
    "source": "네이버 뉴스",
    "query": "뮤지컬 캐스팅 스케줄",
    "status": "checked",
-   "matches": 5
+   "matches": 4
   },
   {
    "source": "네이버 블로그",
    "query": "뮤지컬 티켓 오픈",
    "status": "checked",
-   "matches": 9
+   "matches": 1
   },
   {
    "source": "네이버 블로그",
    "query": "뮤지컬 캐스팅 스케줄",
    "status": "checked",
-   "matches": 13
+   "matches": 14
   },
   {
    "source": "네이버 웹문서",
    "query": "뮤지컬 티켓 오픈",
    "status": "checked",
-   "matches": 7
+   "matches": 6
   },
   {
    "source": "네이버 웹문서",
@@ -56,27 +60,27 @@
   },
   {
    "url": "https://www.ticketlink.co.kr/help/notice/59492",
-   "status": "fetch_failed"
+   "status": "verified"
   },
   {
    "url": "https://www.ticketlink.co.kr/help/notice/59714",
-   "status": "fetch_failed"
+   "status": "verified"
   },
   {
    "url": "https://www.ticketlink.co.kr/help/notice/55665",
-   "status": "fetch_failed"
+   "status": "verified"
   },
   {
    "url": "https://www.ticketlink.co.kr/help/notice/55839",
-   "status": "fetch_failed"
+   "status": "verified"
   },
   {
    "url": "https://www.ticketlink.co.kr/help/notice/65961",
-   "status": "fetch_failed"
+   "status": "verified"
   },
   {
-   "url": "https://www.ticketlink.co.kr/help/notice/61156",
-   "status": "fetch_failed"
+   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3797194",
+   "status": "review_needed"
   },
   {
    "url": "https://www.xportsnews.com/article/2233606",
@@ -107,10 +111,6 @@
    "status": "review_needed"
   },
   {
-   "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=411834",
-   "status": "review_needed"
-  },
-  {
    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16307799",
    "status": "review_needed"
   },
@@ -123,23 +123,11 @@
    "status": "fetch_failed"
   },
   {
-   "url": "http://www.stoo.com/article.php?aid=110399333580",
+   "url": "https://blog.naver.com/fpwjsem90/224537268155",
    "status": "review_needed"
   },
   {
    "url": "https://blog.naver.com/jekyll9207/224536859899",
-   "status": "review_needed"
-  },
-  {
-   "url": "https://blog.naver.com/dnjfcjs63/224536830053",
-   "status": "review_needed"
-  },
-  {
-   "url": "https://blog.naver.com/gongyeonmoa/224536636234",
-   "status": "review_needed"
-  },
-  {
-   "url": "https://blog.naver.com/kja_0814/224536612836",
    "status": "review_needed"
   }
  ]

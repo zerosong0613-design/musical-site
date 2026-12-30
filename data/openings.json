@@ -338,6 +338,21 @@
   ]
  },
  {
+  "id": "ticketlink-66916",
+  "at": "2027-01-05 11:00",
+  "title": "뮤지컬 <풍월주> 3차 티켓오픈 안내",
+  "vendor": "티켓링크",
+  "round": "3차",
+  "exclusive": false,
+  "presale": false,
+  "url": "https://www.ticketlink.co.kr/help/notice/66916",
+  "mt20id": "PF305499",
+  "auto": "announcement",
+  "announcementIds": [
+   "announcement-9f2a5fdc7c452006a8a4"
+  ]
+ },
+ {
   "id": "yes24-19050",
   "at": "2027-01-05 11:00",
   "title": "뮤지컬 <풍월주> 3차 티켓오픈 안내",
@@ -384,5 +399,20 @@
   "presale": false,
   "url": "https://nol.yanolja.com/ticket/products/26017969",
   "mt20id": null
+ },
+ {
+  "id": "ticketlink-66922",
+  "at": "2027-01-08 16:00",
+  "title": "뮤지컬 <미세스 다웃파이어> - 평택 티켓오픈 안내",
+  "vendor": "티켓링크",
+  "round": "",
+  "exclusive": false,
+  "presale": false,
+  "url": "https://www.ticketlink.co.kr/help/notice/66922",
+  "mt20id": "PF302677",
+  "auto": "announcement",
+  "announcementIds": [
+   "announcement-ceda745c13857611bef8"
+  ]
  }
 ]
