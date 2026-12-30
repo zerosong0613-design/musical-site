@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {blankDiscountFilters,groupDiscounts,lowestPrice,discountType,salePhase,discountCards,discountControls} from '../src/discount-view.js';
+import {blankDiscountFilters,groupDiscounts,lowestPrice,discountType,salePhase,discountCards,discountControls,discountDetailFields} from '../src/discount-view.js';
 import {mergeDiscounts,activeDiscounts} from '../src/discounts.js';
 import {normalizeNotionDiscount,mergeNotionSnapshot} from '../scripts/import-notion-discounts.mjs';
 const today='2026-12-28',now=Date.parse('2026-12-28T12:00:00+09:00');
@@ -78,4 +78,25 @@ test('노션 구형 필드는 새 필드가 비어 있을 때만 안전하게 �
  assert.deepEqual([item.rate,item.conditions,item.salePrice,item.sourceUrl,item.bookingUrl,item.sessionLimit],['45%','1인 2매','S석 36,000원','https://x.com/official/status/2','https://timeticket.co.kr/product/2','특별 회차 제외']);
  const newer=normalizeNotionDiscount({...legacy,'할인율/특가':'25%','적용 조건':'1인 4매','좌석별 가격':'R석 50,000원','공식 원문 링크':'https://x.com/official/status/3','예매 링크':'https://timeticket.co.kr/product/3','회차 제한':'평일만'});
  assert.deepEqual([newer.rate,newer.conditions,newer.salePrice,newer.sourceUrl,newer.bookingUrl,newer.sessionLimit],['25%','1인 4매','R석 50,000원','https://x.com/official/status/3','https://timeticket.co.kr/product/3','평일만']);
+});
+
+
+test('상세 할인은 원문 조건·회차·판매 시각과 안전한 분리 링크를 표시한다',()=>{
+ const item={...base,saleTo:'2026-12-28T05:00:00Z',conditions:'<시야제한석 제외> & ID당 2매',sessionLimit:'1/14·15 각 20:00',bookingUrl:'https://www.ticketlink.co.kr/product/66746',sourceUrl:'https://facility.ticketlink.co.kr/help/notice/66860',url:'https://www.ticketlink.co.kr/product/66746',additionalSourceUrls:['https://x.com/official/status/1','javascript:alert(1)']};
+ const html=discountDetailFields(item);
+ assert.match(html,/2026\.12\.28 14:00/);
+ assert.match(html,/&lt;시야제한석 제외&gt; &amp; ID당 2매/);
+ assert.match(html,/1\/14·15 각 20:00/);
+ assert.match(html,/예매처 확인/);assert.match(html,/공식 원문/);assert.match(html,/추가 공식 원문/);
+ assert.equal((html.match(/product\/66746/g)||[]).length,1);
+ assert.doesNotMatch(html,/javascript:|<시야제한석/);
+});
+test('정확한 마감시각 전후에 비교와 상세가 일치하고 날짜만 있는 할인은 유지한다',()=>{
+ const entry={...base,saleTo:'2026-12-28T14:00:00+09:00'};
+ const before=Date.parse('2026-12-28T13:59:00+09:00'),after=Date.parse('2026-12-28T14:01:00+09:00');
+ assert.equal(activeDiscounts([entry],today,shows,before).length,1);
+ assert.equal(activeDiscounts([entry],today,shows,after).length,0);
+ assert.equal(groupDiscounts([entry],shows,{}, {...context,now:before}).length,1);
+ assert.equal(groupDiscounts([entry],shows,{}, {...context,now:after}).length,0);
+ assert.equal(activeDiscounts([{...entry,saleTo:today}],today,shows,after).length,1);
 });

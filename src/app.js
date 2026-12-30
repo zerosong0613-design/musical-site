@@ -1,12 +1,13 @@
+import { admissionAge } from './show-facts.js?v=20261230-1';
 import {matchesTitleVenue} from './show-search.js?v=20261104-1';
 import {validPeriod,overlapsPeriod,periodSessions,showFilterLink} from './date-filter.js?v=20261104-1';
 import {cleanMarkupText,isProductPage,sourceLinkLabel} from './source-content.js?v=20261104-1';
 import { actorMatch } from './actor-search.js?v=20261104-1';
 import { isEligibleShow, readLargeOnly, saveLargeOnly } from './show-filter.js?v=20261104-1';
 import { mountCasting } from './casting.js?v=20261216-1';
-import { mergeOpenings, castingLink, mobileVendorUrl, groupOpenings } from './announcement-links.js?v=20261228-1';
-import { mergeDiscounts, activeDiscounts, formatRate } from './discounts.js?v=20261229-1';
-import {blankDiscountFilters,groupDiscounts,discountControls,discountCards,discountSummary} from './discount-view.js?v=20261229-1';
+import { mergeOpenings, castingLink, mobileVendorUrl, groupOpenings } from './announcement-links.js?v=20261230-1';
+import { mergeDiscounts, activeDiscounts, formatRate } from './discounts.js?v=20261230-1';
+import {blankDiscountFilters,groupDiscounts,discountControls,discountCards,discountSummary,discountDetailFields} from './discount-view.js?v=20261230-1';
 import { readFavorites, saveFavorites, syncFavorites, canonicalizeFavorites, favoritesFirst, favoritesLink, favoritesFromLink, MAX_FAVORITES } from './favorites.js?v=20261227-1';
 import { resolveShows, canonicalId } from './manual-shows.js?v=20261104-2';
 import { castingGap, castingGapHtml, naverCastingUrl, isResident } from './casting-gap.js?v=20261227-1';
@@ -218,7 +219,7 @@ function renderList() {
           <p>${dot(s.from)} ~ ${s.openrun ? '오픈런' : dot(s.to)}</p>
           <p class="muted">${esc(venueName(s.venue))}</p>
           ${view.from ? `<span class="badge">${view.periodLoading ? '회차 확인 중…' : periodSessions(data.castingFiles.get(s.id),view.from,view.to,view.actor)===null ? '공연기간 기준 · 회차 미확보' : '선택 기간 확보된 ' + (view.actor ? '출연 ' : '') + periodSessions(data.castingFiles.get(s.id),view.from,view.to,view.actor) + '회차'}</span>` : ''}
-          ${!view.from && view.actor ? `<span class="badge">${matches.get(s.id).count ? '남은 출연 ' + matches.get(s.id).count + '회차' : matches.get(s.id).hasSchedule ? '확보한 표에 남은 출연 회차 없음' : '출연진 확인 · 회차 미확보'}</span>` : !view.from && data.casting.has(s.id) ? '<span class="badge">캐스팅표 있음</span>' : ''}
+          ${!view.from && view.actor ? `<span class="badge">${matches.get(s.id).count ? '남은 출연 ' + matches.get(s.id).count + '회차' : matches.get(s.id).hasSchedule ? '확보한 표에 남은 출연 회차 없음' : data.castingFiles.get(s.id)?.shows?.length ? '공연 개요 출연진 · 확보한 표에 해당 배우 회차 없음' : '출연진 정보 · 회차 미확보'}</span>` : !view.from && data.casting.has(s.id) ? '<span class="badge">캐스팅표 있음</span>' : ''}
           ${isResident(s, data.casting.has(s.id)) ? '<span class="badge badge-resident">상설</span>' : ''}
         </div>
       </a></li>`).join('')}</ul>` : `<p class="empty">${view.actorLoading ? '캐스팅표를 확인하는 중입니다…' : view.actor ? '확보한 정보에서 일치하는 배우를 찾지 못했습니다. 배우 이름 전체를 입력해 주세요.' : '해당하는 작품이 없습니다.'}</p>`}`;
@@ -344,11 +345,11 @@ async function renderShow(id, range = {}) {
   const rows = [
     ['기간', `${dot(s.from)} ~ ${s.openrun ? '오픈런' : dot(s.to)}`],
     ['공연장', venueName(s.venue) + (s.seats ? ` · ${s.seats.toLocaleString()}석` : '')],
-    ['출연진', s.cast], ['공연 시간', s.times], ['가격', s.prices], ['러닝타임', s.runtime], ['관람 연령', s.age], ['제작', s.producer],
+    [s.id === 'PF301001' ? '출연진 (KOPIS 개요·회차별 표와 별도)' : '출연진', s.cast], ['공연 시간', s.times], ['가격', s.prices], ['러닝타임', s.runtime], ['관람 연령', admissionAge(s)], ['제작', s.producer],
   ].filter(r => r[1]);
   const naver = naverCastingUrl(s);
   const openings = data.openings.filter(o => o.mt20id === s.id);
-  const discounts = activeDiscounts(data.discounts.filter(d => d.mt20id === s.id), today(), data.shows);
+  const discounts = activeDiscounts(data.discounts.filter(d => d.mt20id === s.id), today(), data.shows, Date.now());
   const notices = data.notices.filter(n => n.mt20id === s.id);
 
   app.innerHTML = `
@@ -396,13 +397,9 @@ function renderOpenings() {
   app.innerHTML = `<div class="deal-heading"><h1>티켓 오픈 일정</h1><p>예매 시작 시각과 적용 공연기간을 확인하세요.</p></div>${list.length ? openingItems(list,{timeline:true}) : '<p class="empty">등록된 오픈 일정이 없습니다.</p>'}`;
 }
 
-const discountPeriod = (from, to) => from && to ? `${dot(from)} ~ ${dot(to)}` : from ? `${dot(from)} ~` : to ? `~ ${dot(to)}` : '';
 function discountItems(list) {
   return `<ol class="discounts">${list.map(d => {
     const show = data.shows.find(s => s.id === d.mt20id);
-    const url = vendorUrl(safeUrl(d.url));
-    const sale = discountPeriod(d.saleFrom, d.saleTo);
-    const perf = discountPeriod(d.performanceFrom, d.performanceTo);
     const rate = formatRate(d.rate);
     return `<li>
       <div class="rate">${rate ? esc(rate) : d.salePrice ? esc(d.salePrice) : ''}</div>
@@ -410,10 +407,8 @@ function discountItems(list) {
         <strong>${show ? `<a href="/show/${esc(show.id)}">${esc(show.title)}</a>` : esc(d.title)}</strong>
         <span>${esc(d.discountName)}</span>
         <span class="muted">${[d.vendor, d.seats, d.salePrice && rate ? d.salePrice : ''].filter(Boolean).map(esc).join(' · ')}</span>
-        ${sale ? `<span class="excerpt">판매 ${esc(sale)}</span>` : ''}
-        ${perf ? `<span class="excerpt">적용 공연 ${esc(perf)}</span>` : ''}
         ${d.status === 'review_needed' ? '<em class="tag">확인 필요</em>' : ''}
-        ${url ? `<a class="link" href="${esc(url)}" target="_blank" rel="noopener">${sourceLinkLabel(url)}</a>` : ''}
+        ${discountDetailFields(d, isPhone)}
       </div>
     </li>`;
   }).join('')}</ol>`;

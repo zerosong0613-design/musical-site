@@ -49,20 +49,22 @@ export function discountVisibleUntil(entry, show) {
   return isoDay(entry?.saleTo) || isoDay(entry?.performanceTo) || isoDay(show?.to) || null;
 }
 
-export function isActiveDiscount(entry, today, show) {
+export function isActiveDiscount(entry, today, show, now) {
+  const end = entry?.saleTo;
+  if (Number.isFinite(now) && /T\d{2}:\d{2}/.test(end ?? '') && Number.isFinite(Date.parse(end)) && Date.parse(end) < now) return false;
   const until = discountVisibleUntil(entry, show);
   if (!until) return true;
   return until >= today;
 }
 
-export function activeDiscounts(list, today, shows) {
+export function activeDiscounts(list, today, shows, now) {
   const seen = new Set();
   const out = [];
   // 명시적으로 검증된 동일 혜택의 원본 ID만 공개 화면에서 합친다.
   const aliases = new Set((list ?? []).filter(d => d.status === 'verified' && d.mt20id && Array.isArray(d.supersedes)).flatMap(d => d.supersedes.filter(id => id !== d.id).map(id => d.mt20id + '|' + id)));
   for (const d of list ?? []) {
     if (aliases.has(d.mt20id + '|' + d.id)) continue;
-    if (!isActiveDiscount(d, today, findShow(shows, d.mt20id))) continue;
+    if (!isActiveDiscount(d, today, findShow(shows, d.mt20id), now)) continue;
     if (d.status === 'review_needed' || !d.mt20id) continue;
     const key = `${d.mt20id}|${d.discountName ?? ''}|${d.vendor ?? ''}|${d.rate ?? ''}|${d.saleFrom ?? ''}|${d.saleTo ?? ''}|${d.salePrice ?? ''}|${d.performanceFrom ?? ''}|${d.performanceTo ?? ''}|${d.seats ?? ''}|${d.conditions ?? ''}|${d.sessionLimit ?? ''}|${d.discountType ?? ''}|${(d.excludedDates ?? []).join(',')}`;
     if (seen.has(key)) continue;

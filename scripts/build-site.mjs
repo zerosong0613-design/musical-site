@@ -1,3 +1,4 @@
+import { admissionAge } from '../src/show-facts.js';
 // 배포용 정적 사이트를 dist/에 만든다: node scripts/build-site.mjs
 // 검색엔진·AI는 JS를 실행하지 않거나 늦게 실행한다. 그래서 작품마다 실제 HTML 페이지(/show/PF…)를 미리 찍어 두고,
 // 화면 동작은 그 위에서 기존 src/app.js가 그대로 맡는다.
@@ -9,7 +10,7 @@ import { resolveShows, canonicalId, letters } from '../src/manual-shows.js';
 import { castingGap, castingGapHtml, naverCastingUrl, isResident } from '../src/casting-gap.js';
 import { mergeOpenings, castingLink, groupOpenings } from '../src/announcement-links.js';
 import { mergeDiscounts, activeDiscounts, formatRate } from '../src/discounts.js';
-import {blankDiscountFilters,groupDiscounts,discountControls,discountCards,discountSummary} from '../src/discount-view.js';
+import {blankDiscountFilters,groupDiscounts,discountControls,discountCards,discountSummary,discountDetailFields} from '../src/discount-view.js';
 import { venueName } from '../src/venue.js';
 import { cleanMarkupText, isProductPage, sourceLinkLabel } from '../src/source-content.js';
 import { eventPerformers } from '../src/event-performers.js';
@@ -60,7 +61,7 @@ const events = (await read('data/casting/events.json', [])).map(withId);
 
 // 화면·설명·구조화 데이터 모두 겹친 괄호를 뺀 공연장 이름을 쓴다.
 const shows = merged.map(s => ({ ...s, venue: venueName(s.venue), poster: safeUrl(s.poster) || safeUrl(posters[s.id]?.url) }));
-const discountsActive = activeDiscounts(discountsAll, today, shows);
+const discountsActive = activeDiscounts(discountsAll, today, shows, Date.now());
 // 캐스팅은 작품 번호로 찾는다. KOPIS 번호 파일이 있으면 그쪽을, 없으면 임시 번호 파일을 쓴다.
 const byKopisFirst = [...castingIndex].sort((a, b) => aliases.has(a.mt20id) - aliases.has(b.mt20id));
 const castingMap = new Map();
@@ -123,13 +124,9 @@ function openingItems(list, {timeline=false} = {}) {
   return `<div class="opening-timeline">${[...days].map(([date,items])=>`<div class="opening-day"><h2 class="day-head">${noticeDayLabel(date)} <small>${items.length}건</small></h2><ol class="openings opening-feed">${items.join('')}</ol></div>`).join('')}</div>`;
 }
 
-const discountPeriod = (from, to) => from && to ? `${dot(from)} ~ ${dot(to)}` : from ? `${dot(from)} ~` : to ? `~ ${dot(to)}` : '';
 function discountItems(list) {
   return `<ol class="discounts">${list.map(d => {
     const show = shows.find(s => s.id === d.mt20id);
-    const url = safeUrl(d.url);
-    const sale = discountPeriod(d.saleFrom, d.saleTo);
-    const perf = discountPeriod(d.performanceFrom, d.performanceTo);
     const rate = formatRate(d.rate);
     return `<li>
       <div class="rate">${rate ? esc(rate) : d.salePrice ? esc(d.salePrice) : ''}</div>
@@ -137,10 +134,8 @@ function discountItems(list) {
         <strong>${show ? `<a href="${showPath(show.id)}">${esc(show.title)}</a>` : esc(d.title)}</strong>
         <span>${esc(d.discountName)}</span>
         <span class="muted">${[d.vendor, d.seats, d.salePrice && rate ? d.salePrice : ''].filter(Boolean).map(esc).join(' · ')}</span>
-        ${sale ? `<span class="excerpt">판매 ${esc(sale)}</span>` : ''}
-        ${perf ? `<span class="excerpt">적용 공연 ${esc(perf)}</span>` : ''}
         ${d.status === 'review_needed' ? '<em class="tag">확인 필요</em>' : ''}
-        ${url ? `<a class="link" href="${esc(url)}" target="_blank" rel="noopener">${sourceLinkLabel(url)}</a>` : ''}
+        ${discountDetailFields(d)}
       </div>
     </li>`;
   }).join('')}</ol>`;
@@ -253,7 +248,7 @@ for (const s of shows) {
   const rows = [
     ['기간', period(s)],
     ['공연장', s.venue + (s.seats ? ` · ${Number(s.seats).toLocaleString()}석` : '')],
-    ['출연진', s.cast], ['공연 시간', s.times], ['가격', s.prices], ['러닝타임', s.runtime], ['관람 연령', s.age], ['제작', s.producer],
+    [s.id === 'PF301001' ? '출연진 (KOPIS 개요·회차별 표와 별도)' : '출연진', s.cast], ['공연 시간', s.times], ['가격', s.prices], ['러닝타임', s.runtime], ['관람 연령', admissionAge(s)], ['제작', s.producer],
   ].filter(r => r[1]);
   const naver = naverCastingUrl(s);
   // 표가 없거나 일부 구간만 있으면 네이버 캐스팅 일정으로 안내한다(긁어 오지 않고 링크만).

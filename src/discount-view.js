@@ -1,4 +1,5 @@
-import { activeDiscounts, formatRate } from './discounts.js?v=20261229-1';
+import { activeDiscounts, formatRate } from './discounts.js?v=20261230-1';
+import { sourceLinkLabel } from './source-content.js';
 import { matchesTitleVenue } from './show-search.js';
 import { sameActor, actorMatch } from './actor-search.js';
 import { castingLink, mobileVendorUrl } from './announcement-links.js';
@@ -44,6 +45,10 @@ export function salePhase(d,today,now=Date.now()) {
 function dateTime(v) {
   if (!iso(v)) return '';
   const match=String(v).match(/T(\d{2}:\d{2})/);
+  if(match && /(?:Z|[+-]\d{2}:?\d{2})$/.test(v) && Number.isFinite(Date.parse(v))) {
+    const kst=new Date(Date.parse(v)+9*3600e3).toISOString();
+    return day(kst)+' '+kst.slice(11,16);
+  }
   return day(v)+(match?' '+match[1]:'');
 }
 function period(from,to) {
@@ -74,7 +79,7 @@ export function groupDiscounts(discounts,shows,filters={},context={}) {
   const today=context.today??new Date(Date.now()+9*3600e3).toISOString().slice(0,10),now=context.now??Date.now();
   const byId=new Map(shows.map(s=>[s.id,s])),groups=new Map(),favorites=context.favorites??new Set();
   const q=normalize(f.query);
-  for (const d of activeDiscounts(discounts,today,shows)) {
+  for (const d of activeDiscounts(discounts,today,shows,now)) {
     const show=byId.get(d.mt20id), phase=salePhase(d,today,now);
     if (!show || show.to<today || iso(d.performanceTo)&&iso(d.performanceTo)<today || phase==='expired' || show.child==='Y'||show.excluded===true)continue;
     if (q && !matchesTitleVenue(show,f.query) && ![d.title,d.discountName,d.vendor,show.area].some(x=>normalize(x).includes(q)))continue;
@@ -145,6 +150,18 @@ function offerLinks(d,show,context) {
   const ext=(u,label,cls='')=>`<a class="${cls||'deal-link'}" href="${esc(mobileVendorUrl(u,context.isPhone))}" target="_blank" rel="noopener">${label}</a>`;
   const extra=[...new Set((d.additionalSourceUrls??[]).map(safe).filter(u=>u&&u!==book&&u!==source))];
   return `<div class="deal-actions">${book?ext(book,'예매처 확인','btn deal-primary'):''}${source&&source!==book?ext(source,'공식 원문'):''}${extra.map(u=>ext(u,'추가 공식 원문')).join('')}${cast?`<a class="deal-link" href="${esc(cast)}">캐스팅 보기</a>`:''}</div>`;
+}
+// 작품 상세에서도 비교 화면과 같은 기간·조건·공식 링크를 표시한다.
+export function discountDetailFields(d, isPhone = false) {
+  const sale = d.saleFrom || d.saleTo ? period(d.saleFrom,d.saleTo) : '';
+  const perf = d.performanceFrom || d.performanceTo ? period(d.performanceFrom,d.performanceTo) : '';
+  const book = safe(d.bookingUrl);
+  const source = safe(d.sourceUrl) || (safe(d.source) ? d.source : '');
+  const legacy = safe(d.url);
+  const extra = [...new Set((d.additionalSourceUrls ?? []).map(safe).filter(u=>u&&u!==book&&u!==source&&u!==legacy))];
+  const link = (url,label) => `<a class="link" href="${esc(mobileVendorUrl(url,isPhone))}" target="_blank" rel="noopener">${label}</a>`;
+  const links = [book && link(book,'예매처 확인'), source && source!==book && link(source,'공식 원문'), legacy && legacy!==source && legacy!==book && link(legacy,sourceLinkLabel(legacy)), ...extra.map(u=>link(u,'추가 공식 원문'))].filter(Boolean);
+  return `${sale ? `<span class="excerpt">판매 ${esc(sale)}</span>` : ''}${perf ? `<span class="excerpt">적용 공연 ${esc(perf)}</span>` : ''}${[d.conditions,d.sessionLimit].filter(Boolean).map(v=>`<span class="excerpt">${esc(v)}</span>`).join('')}${links.join(' ')}`;
 }
 function offerBlock(d,show,context,featured=false) {
   const today=context.today, now=context.now, phase=salePhase(d,today,now), rate=formatRate(d.rate), price=lowestPrice(d);

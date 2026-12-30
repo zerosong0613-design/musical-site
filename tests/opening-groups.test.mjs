@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { groupOpenings } from '../src/announcement-links.js';
+import { groupOpenings, castingLink } from '../src/announcement-links.js';
 
 const o = (vendor, title, extra = {}) => ({ vendor, title, at: '2026-12-16 11:00', mt20id: null, url: `https://x/${vendor}`, ...extra });
 test('같은 작품·같은 시각은 예매처가 달라도 한 줄', () => {
@@ -26,4 +26,11 @@ test('시각이 다르거나 작품이 다르면 따로, 단독 표시는 한 �
   ]);
   assert.equal(g.length, 3);
   assert.equal(g[0].exclusive, true);
+});
+
+
+test('4차 예매 공연기간이 기존 캐스팅 구간 밖이면 이전 표가 연결되지 않는다',()=>{
+ const index=new Map([['PF302744',{from:'2026-12-15',to:'2027-01-24'}]]);
+ const row={mt20id:'PF302744',performanceFrom:'2027-01-26',performanceTo:'2027-02-14'};
+ assert.equal(castingLink(row,index),null);
 });
