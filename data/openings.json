@@ -1,65 +1,5 @@
 [
  {
-  "id": "nol-26007416",
-  "at": "2026-12-23 14:00",
-  "title": "뮤지컬 〈겨울왕국〉 한국 초연 (FROZEN The Musical) 마지막 티켓오픈",
-  "vendor": "NOL 티켓",
-  "round": "마지막",
-  "exclusive": false,
-  "presale": false,
-  "url": "https://nol.yanolja.com/ticket/products/26007416",
-  "mt20id": "PF292160",
-  "auto": "announcement",
-  "announcementIds": [
-   "announcement-c1970e10d6cd64c8c11e"
-  ]
- },
- {
-  "id": "yes24-18988",
-  "at": "2026-12-23 14:00",
-  "title": "뮤지컬 <겨울왕국> 한국 초연-마지막 티켓오픈 안내",
-  "vendor": "예스24",
-  "round": "마지막",
-  "exclusive": false,
-  "presale": false,
-  "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18988",
-  "mt20id": "PF292160",
-  "auto": "announcement",
-  "announcementIds": [
-   "announcement-9e9404904e58968dd6b9"
-  ]
- },
- {
-  "id": "ticketlink-66855",
-  "at": "2026-12-23 14:00",
-  "title": "뮤지컬 <나르치스와 골드문트> 2차 티켓오픈 안내",
-  "vendor": "티켓링크",
-  "round": "2차",
-  "exclusive": false,
-  "presale": false,
-  "url": "https://www.ticketlink.co.kr/help/notice/66855",
-  "mt20id": "PF306985",
-  "auto": "announcement",
-  "announcementIds": [
-   "announcement-f6fbab5b3c775cac515d"
-  ]
- },
- {
-  "id": "yes24-19013",
-  "at": "2026-12-23 14:00",
-  "title": "좋은좌석 뮤지컬 [나르치스와 골드문트] 2차 티켓오픈 안내",
-  "vendor": "예스24",
-  "round": "2차",
-  "exclusive": false,
-  "presale": false,
-  "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=19013",
-  "mt20id": "PF306985",
-  "auto": "announcement",
-  "announcementIds": [
-   "announcement-c2c5576a5473059aa09a"
-  ]
- },
- {
   "id": "nol-26014015",
   "at": "2026-12-24 11:00",
   "title": "뮤지컬 〈미세스 다웃파이어〉 마지막 티켓오픈",
@@ -322,28 +262,6 @@
   ]
  },
  {
-  "id": "nol-26018095",
-  "at": "2026-12-30 10:00",
-  "title": "트니트니 뮤지컬 트니와 프렌즈 〈꿈나라 마법사〉 - 서울 티켓오픈",
-  "vendor": "NOL 티켓",
-  "round": "",
-  "exclusive": false,
-  "presale": false,
-  "url": "https://nol.yanolja.com/ticket/products/26018095",
-  "mt20id": null
- },
- {
-  "id": "ticketlink-66907",
-  "at": "2026-12-30 10:00",
-  "title": "트니트니 뮤지컬 트니와 프렌즈 <꿈나라 마법사> - 서울 티켓오픈 안내",
-  "vendor": "티켓링크",
-  "round": "",
-  "exclusive": true,
-  "presale": false,
-  "url": "https://www.ticketlink.co.kr/help/notice/66907",
-  "mt20id": null
- },
- {
   "id": "nol-26015650",
   "at": "2026-12-30 14:00",
   "title": "뮤지컬 〈해밀턴〉 내한공연 - 서울 (Musical HAMILTON) 티켓오픈",
@@ -373,17 +291,6 @@
    "announcement-21da4eb12b9697d37d83",
    "announcement-195c40d336a6bea2d7f1"
   ]
- },
- {
-  "id": "ticketlink-66920",
-  "at": "2026-12-31 10:00",
-  "title": "뮤지컬 <소원을 담은 의류수거함>​ 티켓오픈 안내",
-  "vendor": "티켓링크",
-  "round": "",
-  "exclusive": true,
-  "presale": false,
-  "url": "https://www.ticketlink.co.kr/help/notice/66920",
-  "mt20id": null
  },
  {
   "id": "nol-26014511",
@@ -418,9 +325,9 @@
  {
   "id": "nol-26016751",
   "at": "2027-01-04 14:00",
-  "title": "식스 더 뮤지컬(SIX THE MUSICAL) 티켓오픈",
+  "title": "식스 더 뮤지컬(SIX THE MUSICAL) 4차티켓 오픈",
   "vendor": "NOL 티켓",
-  "round": "",
+  "round": "4차",
   "exclusive": false,
   "presale": false,
   "url": "https://nol.yanolja.com/ticket/products/26016751",
@@ -428,6 +335,21 @@
   "auto": "announcement",
   "announcementIds": [
    "announcement-701774649486e32ca167"
+  ]
+ },
+ {
+  "id": "yes24-19050",
+  "at": "2027-01-05 11:00",
+  "title": "뮤지컬 <풍월주> 3차 티켓오픈 안내",
+  "vendor": "예스24",
+  "round": "3차",
+  "exclusive": false,
+  "presale": false,
+  "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=19050",
+  "mt20id": "PF305499",
+  "auto": "announcement",
+  "announcementIds": [
+   "announcement-4ac30f1d7d70d8b21f48"
   ]
  },
  {

@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-30T02:02:32.503Z",
+ "checkedAt": "2026-12-30T07:57:11.504Z",
  "sources": [
   {
    "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=19016",
@@ -7,6 +7,10 @@
   },
   {
    "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=19042",
+   "status": "review_needed"
+  },
+  {
+   "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=19050",
    "status": "review_needed"
   },
   {
@@ -36,7 +40,7 @@
    "source": "네이버 블로그",
    "query": "뮤지컬 캐스팅 스케줄",
    "status": "checked",
-   "matches": 11
+   "matches": 13
   },
   {
    "source": "네이버 웹문서",
@@ -52,27 +56,43 @@
   },
   {
    "url": "https://www.ticketlink.co.kr/help/notice/59492",
-   "status": "verified"
+   "status": "fetch_failed"
   },
   {
    "url": "https://www.ticketlink.co.kr/help/notice/59714",
-   "status": "verified"
+   "status": "fetch_failed"
   },
   {
    "url": "https://www.ticketlink.co.kr/help/notice/55665",
-   "status": "verified"
+   "status": "fetch_failed"
   },
   {
    "url": "https://www.ticketlink.co.kr/help/notice/55839",
-   "status": "verified"
+   "status": "fetch_failed"
   },
   {
    "url": "https://www.ticketlink.co.kr/help/notice/65961",
-   "status": "verified"
+   "status": "fetch_failed"
   },
   {
    "url": "https://www.ticketlink.co.kr/help/notice/61156",
-   "status": "verified"
+   "status": "fetch_failed"
+  },
+  {
+   "url": "https://www.xportsnews.com/article/2233606",
+   "status": "review_needed"
+  },
+  {
+   "url": "http://www.breaknews.com/1265504",
+   "status": "review_needed"
+  },
+  {
+   "url": "https://www.sportsseoul.com/news/read/1659753?ref=naver",
+   "status": "review_needed"
+  },
+  {
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16313560",
+   "status": "review_needed"
   },
   {
    "url": "https://www.gpkorea.com/news/articleView.html?idxno=150089",
@@ -88,22 +108,6 @@
   },
   {
    "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=411834",
-   "status": "review_needed"
-  },
-  {
-   "url": "https://www.stardailynews.co.kr/news/articleView.html?idxno=605498",
-   "status": "review_needed"
-  },
-  {
-   "url": "http://www.joynews24.com/view/9992323",
-   "status": "review_needed"
-  },
-  {
-   "url": "https://www.econovill.com/news/articleView.html?idxno=762260",
-   "status": "review_needed"
-  },
-  {
-   "url": "https://www.nc.press/news/articleView.html?idxno=633944",
    "status": "review_needed"
   },
   {
@@ -123,11 +127,19 @@
    "status": "review_needed"
   },
   {
-   "url": "https://blog.naver.com/tjsghk233/224536396634",
+   "url": "https://blog.naver.com/jekyll9207/224536859899",
    "status": "review_needed"
   },
   {
-   "url": "https://blog.naver.com/trivial-0602/224536326204",
+   "url": "https://blog.naver.com/dnjfcjs63/224536830053",
+   "status": "review_needed"
+  },
+  {
+   "url": "https://blog.naver.com/gongyeonmoa/224536636234",
+   "status": "review_needed"
+  },
+  {
+   "url": "https://blog.naver.com/kja_0814/224536612836",
    "status": "review_needed"
   }
  ]
