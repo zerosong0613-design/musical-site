@@ -172,3 +172,10 @@ test('검증된 원본 ID 별칭만 공개 중복 제거하고 다른 혜택은 
  assert.deepEqual(activeDiscounts(merged,'2026-12-29').map(d=>d.mt20id+'|'+d.id),['PF1|other','PF2|ticketlink-1','PF1|verified-x']);
  assert.equal(raw.length,3);
 });
+
+test('공식 할인 좌석 약식 표기 S/A석 및 R,S석을 누락하지 않는다',()=>{
+ for(const [input,expected] of [['S/A석','S석·A석'],['S석/A석','S석·A석'],['A석','A석'],['R,S석','R석·S석']]){
+  const [row]=extractDiscounts(`할인정보 - 청소년 할인 : ${input} 30% (1인 1매) 공연내용`);
+  assert.equal(row.seats,expected);
+ }
+});

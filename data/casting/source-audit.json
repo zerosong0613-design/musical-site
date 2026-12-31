@@ -144,6 +144,25 @@
         "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/12/2026121116383454.jpg",
         "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308269_202612040501373300.jpg"
       ]
+    },
+    "PF309806": {
+      "title": "미스터 이브 (Mr. EVE) 리딩 쇼케이스",
+      "checkedAt": "2026-12-31",
+      "result": "no_schedule_in_images",
+      "reviewedImages": [
+        "https://ticketimage.interpark.com/Play/ITM/Data/Detail/2026/12/2026121510513596.jpg",
+        "http://ticketimage.interpark.com/Play/image/etc/26/26018075-01.jpg",
+        "http://ticketimage.interpark.com/Play/image/etc/26/26018075-02.jpg",
+        "http://ticketimage.interpark.com/260180752026/12/30/9f2d0fd8.jpg"
+      ]
+    },
+    "PF309767": {
+      "title": "109 합창단 [용인]",
+      "checkedAt": "2026-12-31",
+      "result": "no_schedule_in_images",
+      "reviewedImages": [
+        "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF309767_202612301031572830.jpg"
+      ]
     }
   }
 }

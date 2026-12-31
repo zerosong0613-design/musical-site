@@ -155,7 +155,9 @@ function extractSalePrice(line) {
 }
 
 function extractSeats(line) {
-  const found = [...line.matchAll(/전\s*등급|전석|비지정석|VIP석?|OP석|R석|S석|A석/g)].map(m => m[0].replace(/\s+/g, ''));
+  // S/A석, R,S석처럼 마지막 등급에만 석을 붙인 공식 표기도 보존한다.
+  const expanded = line.replace(/\b((?:VIP|OP|R|S|A)(?:\s*[/,·]\s*(?:VIP|OP|R|S|A))+)(?=석)/g, m => m.split(/\s*[/,·]\s*/).map(x => x+'석').join('·').slice(0,-1));
+  const found = [...expanded.matchAll(/전\s*등급|전석|비지정석|VIP석?|OP석|R석|S석|A석/g)].map(m => m[0].replace(/\s+/g, ''));
   return found.length ? [...new Set(found)].join('·') : null;
 }
 

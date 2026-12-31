@@ -156,9 +156,9 @@
       "status": "collected",
       "label": "캐스팅 확보",
       "from": "2026-12-31",
-      "to": "2027-01-24",
-      "rows": 37,
-      "dataCheckedAt": "2026-12-27",
+      "to": "2027-02-14",
+      "rows": 68,
+      "dataCheckedAt": "2026-12-31",
       "sourceIssues": [
         {
           "url": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79496",
@@ -298,9 +298,9 @@
       "status": "collected",
       "label": "캐스팅 확보",
       "from": "2026-12-31",
-      "to": "2027-01-24",
-      "rows": 30,
-      "dataCheckedAt": "2026-12-27",
+      "to": "2027-02-14",
+      "rows": 55,
+      "dataCheckedAt": "2026-12-31",
       "sourceIssues": [
         {
           "url": "https://ticket.yes24.com/Perf/60484",
@@ -564,8 +564,8 @@
       "mt20id": "PF309767",
       "title": "109 합창단 [용인]",
       "checkedAt": "2026-12-31",
-      "status": "pending_extraction",
-      "label": "이미지 확보·표 판독 대기",
+      "status": "not_found_in_checked_page",
+      "label": "확인한 이미지에 회차별 캐스팅표 없음",
       "sourceCheckedAt": "2026-12-31"
     },
     {
@@ -580,8 +580,8 @@
       "mt20id": "PF309806",
       "title": "미스터 이브 (Mr. EVE) 리딩 쇼케이스",
       "checkedAt": "2026-12-31",
-      "status": "pending_extraction",
-      "label": "이미지 확보·표 판독 대기",
+      "status": "not_found_in_checked_page",
+      "label": "확인한 이미지에 회차별 캐스팅표 없음",
       "sourceCheckedAt": "2026-12-31"
     },
     {
