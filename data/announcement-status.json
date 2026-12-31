@@ -1,9 +1,9 @@
 {
- "checkedAt": "2026-12-30T17:42:42.239Z",
+ "checkedAt": "2026-12-31T01:53:02.211Z",
  "sources": [
   {
    "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=19042",
-   "status": "review_needed"
+   "status": "verified"
   },
   {
    "url": "https://www.ticketlink.co.kr/help/notice/66916",
@@ -26,7 +26,7 @@
    "source": "네이버 뉴스",
    "query": "뮤지컬 티켓 오픈",
    "status": "checked",
-   "matches": 9
+   "matches": 10
   },
   {
    "source": "네이버 뉴스",
@@ -38,19 +38,19 @@
    "source": "네이버 블로그",
    "query": "뮤지컬 티켓 오픈",
    "status": "checked",
-   "matches": 1
+   "matches": 7
   },
   {
    "source": "네이버 블로그",
    "query": "뮤지컬 캐스팅 스케줄",
    "status": "checked",
-   "matches": 14
+   "matches": 15
   },
   {
    "source": "네이버 웹문서",
    "query": "뮤지컬 티켓 오픈",
    "status": "checked",
-   "matches": 6
+   "matches": 7
   },
   {
    "source": "네이버 웹문서",
@@ -67,16 +67,24 @@
    "status": "verified"
   },
   {
-   "url": "https://www.ticketlink.co.kr/help/notice/55665",
-   "status": "verified"
-  },
-  {
    "url": "https://www.ticketlink.co.kr/help/notice/55839",
    "status": "verified"
   },
   {
    "url": "https://www.ticketlink.co.kr/help/notice/65961",
    "status": "verified"
+  },
+  {
+   "url": "https://www.ticketlink.co.kr/help/notice/61156",
+   "status": "verified"
+  },
+  {
+   "url": "https://www.dailian.co.kr/news/view/1734252/?sc=Naver",
+   "status": "review_needed"
+  },
+  {
+   "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=413423",
+   "status": "review_needed"
   },
   {
    "url": "https://www.gukjenews.com/news/articleView.html?idxno=3797194",
@@ -123,11 +131,11 @@
    "status": "fetch_failed"
   },
   {
-   "url": "https://blog.naver.com/fpwjsem90/224537268155",
+   "url": "https://blog.naver.com/jekyll9207/224537664749",
    "status": "review_needed"
   },
   {
-   "url": "https://blog.naver.com/jekyll9207/224536859899",
+   "url": "https://blog.naver.com/daily_mani/224534428337",
    "status": "review_needed"
   }
  ]

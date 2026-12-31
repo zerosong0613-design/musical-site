@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-12-30",
+  "checkedAt": "2026-12-31",
   "shows": {
     "PF272938": {
       "title": "더 맨 얼라이브: 초이스",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "pages": [
         {
           "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=25014107",
@@ -19,7 +19,7 @@
           "url": "http://ticketimage.interpark.com/Play/image/etc/26/25014107-22.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=25014107",
           "sha256": "ac381e2b174bcc0aef4ed869c7941f760cbd80c5b72d1e20303026bc395a0431",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
@@ -34,7 +34,7 @@
     },
     "PF292160": {
       "title": "겨울왕국 [서울]",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "pages": [
         {
           "url": "https://tickets.interpark.com/goods/26007416",
@@ -58,42 +58,42 @@
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/10/2026102318521897.jpg",
           "pageUrl": "https://tickets.interpark.com/goods/26007416",
           "sha256": "f53dfb35ad5915ee825c01d0595e9dfb0e11120de0f0e8c13bd771775f49391a",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "http://ticketimage.interpark.com/Play/image/etc/26/26007416-42.jpg",
           "pageUrl": "https://tickets.interpark.com/goods/26007416",
           "sha256": "83e08dfba63988023503d605dd4bd63c16608b28643adf458843aa32fbbbc7a0",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "http://ticketimage.interpark.com/Play/image/etc/26/26007416-44.jpg",
           "pageUrl": "https://tickets.interpark.com/goods/26007416",
           "sha256": "72636fbf8dadef82eaf66f211035bc7ea48abb763d99d604a62818918eba174b",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "http://ticketimage.interpark.com/Play/image/etc/26/26007416-30.jpg",
           "pageUrl": "https://tickets.interpark.com/goods/26007416",
           "sha256": "d3f4d428d051b32115b3dfc9a8b207e5a1711f7771e5394e27435ef308d53170",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "http://ticketimage.interpark.com/Play/image/etc/26/26007416-37.jpg",
           "pageUrl": "https://tickets.interpark.com/goods/26007416",
           "sha256": "7b65c5593f4a6a735df83ff307c5cbcdd9465ac802342852f82e327311e85303",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/12/2026121814414447.jpg",
           "pageUrl": "https://tickets.interpark.com/goods/26007416",
           "sha256": "a1e40b48e8e736d019e612f29854463486f5f291486d8e2e42d64fa9cf11f3e5",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
@@ -770,7 +770,7 @@
     },
     "PF300974": {
       "title": "두 도시 이야기 [서울]",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "pages": [
         {
           "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26013098",
@@ -794,35 +794,35 @@
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/12/2026122317361368.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26013098",
           "sha256": "8bdb3c486cce5f4f7e8a76a3fcabb9caa491f59ff3620e074f7a53a9665cd555",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/9/2026091614273493.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26013098",
           "sha256": "3f47ea5a3ea9182191066967db30019e4ee3043ecdc52f436b2b3632ba305394",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "http://ticketimage.interpark.com/Play/image/etc/26/26013098-09.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26013098",
           "sha256": "4e1850f68d5ac499cf93f8815f6983b033276decfd7deb32569e2bc985a98248",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "http://ticketimage.interpark.com/Play/image/etc/26/26013098-17.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26013098",
           "sha256": "7ec46a613f4375c13449dba81350a69a6d1828ca51da338db4c8132906dfd189",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/12/2026120813483956.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26013098",
           "sha256": "7a4c0524e3095397d78a0669759cac3494f0d6c938ee68184f28753cc798a5f4",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
@@ -1120,7 +1120,7 @@
     },
     "PF302744": {
       "title": "식스 더 뮤지컬 (SIX THE MUSICAL)",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "pages": [
         {
           "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016751",
@@ -1140,34 +1140,41 @@
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/11/2026111815034074.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016751",
           "sha256": "7fb40b57b875591e1ef40c408c250832fa3c848ee72d3f6ada76ae29be0926a9",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/11/2026111815034837.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016751",
           "sha256": "402618fdee1fb13d9f8456e22b7024f53e727c2f5c4468203b6c3731e24cd74b",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "http://ticketimage.interpark.com/Play/image/etc/26/26016751-05.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016751",
           "sha256": "d1037dbc1577e9421fd454d81901aeab0927f506b198948af383a2fbf2f44228",
+          "changed": false,
+          "contentType": "image/jpeg"
+        },
+        {
+          "url": "http://ticketimage.interpark.com/Play/image/etc/26/26016751-06.jpg",
+          "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016751",
+          "sha256": "ba586e7e8651b4c2f245f675bdf41eff759f89c8cc4c7a1e52f0544a9b90cc45",
           "changed": true,
           "contentType": "image/jpeg"
         },
         {
-          "url": "http://ticketimage.interpark.com/Play/image/etc/26/26016751-04.jpg",
+          "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/12/2026123015385250.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016751",
-          "sha256": "c7dcfb885b2feb1ca4f45d360f175086e2068c44b3ce72ad791d832b29132a6c",
+          "sha256": "ba545e741151cb5df6b2982284e9fb9bd6880a90103501d28351fe863ae8be87",
           "changed": true,
           "contentType": "image/jpeg"
         },
         {
-          "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/12/2026122720214516.jpg",
+          "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/12/2026123011452071.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016751",
-          "sha256": "aa7ae30208a1163f01e0eed3f37decc39625fe54c73ea8cad1ba861301fd9f69",
+          "sha256": "750eafcc56a90afc6e76cd642a774c88d5900fa4a924df722f6e36bb0f44f56b",
           "changed": true,
           "contentType": "image/jpeg"
         },
@@ -1574,7 +1581,7 @@
     },
     "PF235543": {
       "title": "난타 [명동]",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "pages": [
         {
           "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=22006637",
@@ -1590,35 +1597,35 @@
           "url": "http://ticketimage.interpark.com/220066372026/10/29/5d9bff27.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=22006637",
           "sha256": "fba52d1877f522eb2e2e147bb718f9150d635be881c25288502bbf993ab6f824",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2024/11/2024111113382310.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=22006637",
           "sha256": "ad8e9602136520d895110e30273df2fb53a009ea6cdd1a00ab6b1a244427ae71",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "http://ticketimage.interpark.com/Play/image/etc/26/22006637-12.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=22006637",
           "sha256": "07c4442133d2c3ad887a862a9b89d85ed1acdb5626e96afdbfe8175b605a3ae8",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/2/2026020615505193.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=22006637",
           "sha256": "51456268a954d154d8a1042baf7de9c29eb1ba155d311e75719ad3659b1a14f2",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/12/2026122409261383.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=22006637",
           "sha256": "6cd8941eaf4b541a56499c82b6bede6f3a8d51d156ef81ff23b040be47bfda9d",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
@@ -1633,7 +1640,7 @@
     },
     "PF236349": {
       "title": "난타 [홍대]",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "pages": [
         {
           "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=23012005",
@@ -1649,42 +1656,42 @@
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2024/12/2024120411354420.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=23012005",
           "sha256": "f3d4480316e9dd5a059e2d41295c99e4277dc8bb7a2eb9092fb2b200c98b130f",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2024/11/2024111113385231.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=23012005",
           "sha256": "ad8e9602136520d895110e30273df2fb53a009ea6cdd1a00ab6b1a244427ae71",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "http://ticketimage.interpark.com/Play/image/etc/26/23012005-08.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=23012005",
           "sha256": "219e0e2a0bef2ddee96a8a7dd4250a0e6a511b15a21502a58f9bb2f11f92eb90",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/2/2026020615495727.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=23012005",
           "sha256": "4b18ff3850406a8bbf96a7b431446ed1d3e11a9e7b81a7d1df3dc89ea7f3f3e1",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/2/2026020615500069.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=23012005",
           "sha256": "79df495d4b09ac0fda521fd11b1d68f94b2ddd2c0e7e411e580e685499c66456",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/12/2026122409234622.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=23012005",
           "sha256": "d0fa6a201e79a3676c411b7475fe9ef4b83f424b2ee468eaf3a11f94e55ca9e4",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
@@ -1699,7 +1706,7 @@
     },
     "PF242666": {
       "title": "페인터즈 [서대문전용관]",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "pages": [
         {
           "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=25005146",
@@ -1715,42 +1722,42 @@
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2025/8/2025082413314151.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=25005146",
           "sha256": "b5e0493cea4a4ef3fc3c445832fc65449d649eb487cb966769d8e24ee1538e87",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "http://ticketimage.interpark.com/Play/image/etc/26/25005146-29.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=25005146",
           "sha256": "e053035356c4ce1ddef505bd6e58cfbed71cf931c27c7d23a2ee051a79ad7c9b",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "http://ticketimage.interpark.com/Play/image/etc/26/25005146-28.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=25005146",
           "sha256": "1e3013993c9da1478359aea92db6802cb6fa7d0e205d89bf9f7276b979103365",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "http://ticketimage.interpark.com/Play/image/etc/26/25005146-30.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=25005146",
           "sha256": "29dc793a8ebb33f55670ec8c0f7ad49bd1f20d548e805ed9fad51c832f62242c",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/12/2026122415243345.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=25005146",
           "sha256": "b68f53c32090a0b4b1b89a65d899b49455cf08ca0ec8ac212359f7919b882b1c",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/10/2026100613204956.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=25005146",
           "sha256": "403c734e37c076e60256e957315933f4434ea8ba12dbda12700960af6fa118ce",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
@@ -1765,7 +1772,7 @@
     },
     "PF247938": {
       "title": "점프 JUMP",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "pages": [
         {
           "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=24015236",
@@ -1785,42 +1792,42 @@
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/6/2026063014360650.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=24015236",
           "sha256": "6b37db51b93486be5811f3ba9d26bae837dd0262026c58fe09bfb1d036390753",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "http://ticketimage.interpark.com/Play/image/etc/26/24015236-06.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=24015236",
           "sha256": "00bb3532177ed33fb4320cedc751287c793a5a3f590f6a098f3192722db1d158",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "http://ticketimage.interpark.com/240152362026/12/07/2aed2a13.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=24015236",
           "sha256": "8f74245d2e229f7114da82bb6d7e360df7a6e89903833f81704409acc8114816",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "http://ticketimage.interpark.com/240152362026/11/27/a4f0acbf.jpeg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=24015236",
           "sha256": "f15e15c3b8c261f5682ce1f1f78cc8fd52102bc90bea668789f687b2971fc2d9",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/6/2026061115191626.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=24015236",
           "sha256": "703a4b5e4b873d2442ae65aeef5013508446b4456f7b524a750845e820a6a488",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "http://ticketimage.interpark.com/240152362026/11/23/dcd94edd.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=24015236",
           "sha256": "f6f2dc98488404120d9fc1cff8997d54f67744ac541a6e1b8cc053e8d036ee80",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         }
       ],
@@ -2607,7 +2614,7 @@
     },
     "PF296104": {
       "title": "콰이어 오브 맨 [대학로]",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "pages": [
         {
           "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26009193",
@@ -2627,77 +2634,77 @@
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/9/2026092114305569.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26009193",
           "sha256": "f8588a33446c96a48921761424f1e38ca7ce7a271227e1251cf03a7bb3f47c81",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/9/2026091412480673.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26009193",
           "sha256": "6d796dc9ea9e2425d053ff7e85cf1f8bd3949612e587447933361f92047e085d",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/10/2026101314073284.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26009193",
           "sha256": "c42326820c5fc7f3f64d25599082d65e80af2545f922f07ef06f632dabeb7ec0",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "http://ticketimage.interpark.com/260091932026/11/11/6f1e1307.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26009193",
           "sha256": "611cca01bde29e1ad36cbb2bb858742fd1334424be4185cacfc5c502b47ca742",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/7/2026071317235946.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26009193",
           "sha256": "80b318863ed3fa8cc586c8bc8538e720f9ab22ffab8634d4811393b61011216a",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/9/2026092114252765.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26009193",
           "sha256": "9274b054a02fe9e8c8e3524ec95e8581634ec536c41bdcaacedf4e783f7cd85e",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "http://ticketimage.interpark.com/Play/image/etc/26/26009193-20.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26009193",
           "sha256": "38a2082b4011774eab1184d95f7c6a47de30a730d859507645318feff7bf5dd2",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "http://ticketimage.interpark.com/Play/image/etc/26/26009193-23.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26009193",
           "sha256": "3990811df8d2de9aaaa3daea67a1d2f8a07ad0aa9e3822761699f8c0328d08a6",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "http://ticketimage.interpark.com/Play/image/etc/26/26009193-22.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26009193",
           "sha256": "7854e0a3bfa10ea15d67a8378ec98377c53a0eaef18b9faee8c1b26d4f097aea",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/12/2026122311152732.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26009193",
           "sha256": "e4396e8d5e953b6a87629e8607217badf0d9fce2f2877be84e011a9fd9e41adf",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/12/2026122211134192.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26009193",
           "sha256": "db7b7bec2affd3e68847f96125fd0197fc06f4c5ea3491077a72b16524ee9b03",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
@@ -3307,7 +3314,7 @@
     },
     "PF302842": {
       "title": "오페라의 유령 40주년 스페셜 시즌",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "pages": [
         {
           "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26013995",
@@ -3331,13 +3338,20 @@
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/10/2026100619505822.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26013995",
           "sha256": "b79012f76419db2adb4a0dc72403050d7bb14d21da62ab37f77b5862696b8960",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/12/2026122511582772.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26013995",
           "sha256": "085304da03ff8cb890eeec29b7e41ef0addaa1753fcbb97ef3dc83a1de1eefd6",
+          "changed": false,
+          "contentType": "image/jpeg"
+        },
+        {
+          "url": "http://ticketimage.interpark.com/Play/image/etc/26/26013995-21.jpg",
+          "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26013995",
+          "sha256": "71a3e2f7b7a3a55acacc846ad3b17080600c691e4ef83e857b01c8a21ef80f84",
           "changed": true,
           "contentType": "image/jpeg"
         },
@@ -3345,55 +3359,62 @@
           "url": "http://ticketimage.interpark.com/Play/image/etc/26/26013995-16.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26013995",
           "sha256": "ae854693d1ea184960d10a1349c7004b9548d94216227107bfdc6ee32e8110f0",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "http://ticketimage.interpark.com/Play/image/etc/26/26013995-20.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26013995",
           "sha256": "47ae3792e6a1634f3a5ee4d3b01f5f3f337bad327fd72122f310f094e2114173",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "http://ticketimage.interpark.com/Play/image/etc/26/26013995-03.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26013995",
           "sha256": "00d74e2bbe11a56acf6d584512ddf06b75e4f59b1ac022986b46c8841c8aaad0",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "http://ticketimage.interpark.com/Play/image/etc/26/26013995-11.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26013995",
           "sha256": "92ae7edc4ec982c38be2395e0421c052edc5edf2379c6842751a9daad6601840",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "http://ticketimage.interpark.com/Play/image/etc/26/26013995-10.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26013995",
           "sha256": "532100f297076c9389c156fec0364323802f8f5a10485a52f8ee00d37330a906",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "http://ticketimage.interpark.com/Play/image/etc/26/26013995-14.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26013995",
           "sha256": "5cc244751cf2559985d85721f8b56c3e686309103ea9618ba6324bf0b047080c",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "http://ticketimage.interpark.com/Play/image/etc/26/26013995-17.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26013995",
           "sha256": "738e11c950beb6473bb43b90efd18e15aa2f949a2e490997a28aed1a4c4ce45f",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/12/2026122211313468.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26013995",
           "sha256": "c3634050590e69d5aca1daf3d3ebf4ed21a46bce19c98dcf0b46249ec3fcb163",
+          "changed": false,
+          "contentType": "image/jpeg"
+        },
+        {
+          "url": "https://commonfile.clipservice.co.kr/Storage/Management/Editor/2026/12/30/20261230123819a4f565745d394790a82d8973fdc3542a.jpg",
+          "pageUrl": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79473",
+          "sha256": "312e44007374b0950302211c5a265ae5fb571311fcede6f2f017bde7cbd49e27",
           "changed": true,
           "contentType": "image/jpeg"
         },
@@ -3429,7 +3450,7 @@
           "url": "https://commonfile.clipservice.co.kr/Storage/Management/Editor/2026/12/29/20261229022047441da055ffaa4066a9fde0cc16d2919c.jpg",
           "pageUrl": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79473",
           "sha256": "b1289cfaa9550abfa5eb8fd58966501c48bb2fb5751c0acf3651f7d083daa866",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
@@ -3465,7 +3486,7 @@
     },
     "PF301001": {
       "title": "광화문 연가 [수원]",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "pages": [
         {
           "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26013007",
@@ -3481,28 +3502,28 @@
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/9/2026091115054905.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26013007",
           "sha256": "b526a20f9473b2abba7dd078f83de0edf387442578b74a9f6d5eaa29ac3800b7",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "http://ticketimage.interpark.com/Play/image/etc/26/26013007-01.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26013007",
           "sha256": "122c1124b414d68aa7a476cd34ebf51495da5afadcd9ed518a0178cb7801bb24",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "http://ticketimage.interpark.com/Play/image/etc/26/26013007-02.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26013007",
           "sha256": "bfc2c618b464a151cf5783043903099d28026256bc0be28953df003d62d6d660",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/9/2026091115055444.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26013007",
           "sha256": "3f72ff8ab2e8829f83b971bff4f6fa295ec435b9c0d5307608fde67687732a33",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
@@ -3871,7 +3892,7 @@
     },
     "PF303673": {
       "title": "여신님이 보고 계셔 [대학로]",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "pages": [
         {
           "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014511",
@@ -3891,55 +3912,48 @@
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/12/2026122301093524.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014511",
           "sha256": "a1fcca4bee6914fbb83902967ac3e67e1823f243ad197a4d82e63e985970874e",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/12/2026122301094291.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014511",
           "sha256": "3ea800d4d0bb222edaca5738575159d84124c8f94655ba80930bc1a7e1cd36f2",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/12/2026120111590930.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014511",
           "sha256": "e6786d7c08b02f025c7d5ce62b5362477aa5159cf2e3ea4142adca3c3af04668",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "http://ticketimage.interpark.com/260145112026/12/22/c5021d0c.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014511",
           "sha256": "0deafffc375459a389b1acd64f7245383b8fb2e80156d4f5f6be522738d4d896",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/12/2026122818494514.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014511",
           "sha256": "a5ffdaf8d600b8e42b4e0bc9cac04d398420a96bf119499b0c08224582803780",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "http://ticketimage.interpark.com/Play/image/etc/26/26014511-06.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014511",
           "sha256": "e5b5a4a1271f233af6054c5f14bb37764dcaa9989065dd24ba06b9abaa0fedda",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
-          "url": "http://ticketimage.interpark.com/Play/image/etc/26/26014511-12.jpg",
+          "url": "http://ticketimage.interpark.com/Play/image/etc/26/26014511-14.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014511",
-          "sha256": "cc23a6699591d26d9ad5006aabb62a544378c9cba28c22b973d75e68400955e3",
-          "changed": true,
-          "contentType": "image/jpeg"
-        },
-        {
-          "url": "http://ticketimage.interpark.com/260145112026/12/28/bc8f8213.jpg",
-          "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014511",
-          "sha256": "21fb65abe71dbd5a6fe7cf57fb9b6fb46af615fabdeae2a4b93e3fc169ab357d",
+          "sha256": "830981ee46be929911b38cb751d6def05f8bbd5ce99c038e4a2ff2fbbce28d0f",
           "changed": true,
           "contentType": "image/jpeg"
         },
@@ -3947,13 +3961,13 @@
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/11/2026111816452843.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014511",
           "sha256": "12a36f1a969b97a47c14eaed9894cb515434bc764d40d25e9cf1baccef8ea261",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
-          "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/12/2026122301093300.jpg",
+          "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/12/2026123017303629.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014511",
-          "sha256": "a41f9c2c19317365e21d8a770f86cf4d07ef3341de4caf8be5cc059479192b8c",
+          "sha256": "a119434b36c34debd54352f971f5d2dfc59d9a8014efc4bf312e1cf804901b55",
           "changed": true,
           "contentType": "image/jpeg"
         },
@@ -3961,7 +3975,7 @@
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/12/2026122301094718.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014511",
           "sha256": "0d5b3db2999a4fc3ddbbdfc50a70258280fb5502765d337606038cd44bdd79f1",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
@@ -4065,7 +4079,7 @@
     },
     "PF304068": {
       "title": "앨런 튜링 [대학로]",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "pages": [
         {
           "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014988",
@@ -4089,42 +4103,35 @@
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/12/2026122414491864.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014988",
           "sha256": "7ae2d229bbc1e95dfef1ba0fa907efea74c88f205c04e3ca1b99e311ed92145b",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/12/2026122914570369.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014988",
           "sha256": "145505a81586f89b07ec35c03c5ff6cbb842ba5657619a9328bc06711c626ba4",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "http://ticketimage.interpark.com/Play/image/etc/26/26014988-07.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014988",
           "sha256": "3271dfa03b149734765632b71b74f9ffafa4f3be1825f6ee9c0bed99aca6b698",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "http://ticketimage.interpark.com/Play/image/etc/26/26014988-09.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014988",
           "sha256": "55bbe316d4654fc868197a31216ec0b9b600a3a5018a6b17ef4b17c445030143",
-          "changed": true,
-          "contentType": "image/jpeg"
-        },
-        {
-          "url": "http://ticketimage.interpark.com/260149882026/12/29/502cca1d.jpeg",
-          "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014988",
-          "sha256": "1eccc5075236fd385537b9a42a3fe56d5772c47d9bab5505dae703538271118e",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/12/2026122720534528.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014988",
           "sha256": "a26a44e6416ce1a6df4db6fc2de29e2ee9ed6bc634ded68a398f3dc0a824568f",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
@@ -4563,7 +4570,7 @@
     },
     "PF305507": {
       "title": "아가사 AGATHA [대학로]",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "pages": [
         {
           "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015729",
@@ -4583,49 +4590,49 @@
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/11/2026110318504071.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015729",
           "sha256": "59a5c66c84df60e2e2160769926ee22ae59a7fb19ed65417ad9c5a81b4aac3bf",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/11/2026110318503401.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015729",
           "sha256": "2d0c0c557346a5332aa8620c893ece6441ee66111fafe41a49151a26ae3a7ac8",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/12/2026122720462313.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015729",
           "sha256": "0a771e47bf405fdac0788c2ec38f48b545ba8ad8fb745dc9de32bb33399b2e7e",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/12/2026122313124519.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015729",
           "sha256": "14f508520edc8f6ef5f51d95ede4a23cdeeff5b7523474fdb68a6614014fa860",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "http://ticketimage.interpark.com/Play/image/etc/26/26015729-02.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015729",
           "sha256": "38297a7d3b5e9d123f14a9e45a6ce2b270aa602fdaa774d2ee5f182dbb82997f",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "http://ticketimage.interpark.com/Play/image/etc/26/26015729-07.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015729",
           "sha256": "494a8ab6f6d5b11adbf98a5e3bc66d2ebda809eac20e828e8d52c00c8caf3b4e",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/12/2026122612031759.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015729",
           "sha256": "b29d017cef346c523169b79ed457bb32c29691475498ef32db65f61350dc304b",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         }
       ],
@@ -4811,7 +4818,7 @@
     },
     "PF305670": {
       "title": "로미오와 줄리엣",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "pages": [
         {
           "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015424",
@@ -4839,13 +4846,20 @@
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/11/2026110412283525.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015424",
           "sha256": "50a272402ffb8b61f5713d4157cf7139bc800c6ea8dc1e0f4c3799b04f644d69",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/12/2026121613500278.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015424",
           "sha256": "4cd6db87f19404da8b2071f3ac21c44031de56a20092261158dfe7541c9a5d2a",
+          "changed": false,
+          "contentType": "image/jpeg"
+        },
+        {
+          "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/12/2026123015503926.jpg",
+          "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015424",
+          "sha256": "c415f06618c1787b8fdd604d8c1e192eb8ffba54c76ef95d189ded96d05158cc",
           "changed": true,
           "contentType": "image/jpeg"
         },
@@ -4853,13 +4867,20 @@
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/12/2026122212015255.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015424",
           "sha256": "d2761ca4ce75e6778d891a14c49ae3a5adae7ccaf92e1f8efa8bc4c8927aca82",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "http://ticketimage.interpark.com/Play/image/etc/26/26015424-14.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015424",
           "sha256": "9c2c19783e6a3241e233473ae743cca76a5b28d705dacb08a078fa6419ddfddb",
+          "changed": false,
+          "contentType": "image/jpeg"
+        },
+        {
+          "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/12/2026123011064409.jpg",
+          "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015424",
+          "sha256": "43be2211603df1fe1896890b01b4f22738e602c811d02e05245f1dd0276fede7",
           "changed": true,
           "contentType": "image/jpeg"
         },
@@ -4867,7 +4888,7 @@
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/12/2026122720582104.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015424",
           "sha256": "0880fa610b55b55f8f167cc723ee23a8927d2ecf1fa5ce5a752591b67fbb0472",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
@@ -4888,7 +4909,7 @@
           "url": "https://stkfile.yes24.com/img/mobile/loader0.gif",
           "pageUrl": "https://m.ticket.yes24.com/Notice/18752?order=2",
           "sha256": "00ba83cb8ed714d420aea50183ef471b07c8b99cb125c54825e2ef080f516dd7",
-          "changed": true,
+          "changed": false,
           "contentType": "image/gif"
         },
         {
@@ -5052,7 +5073,7 @@
     },
     "PF306119": {
       "title": "해밀턴 내한공연 (Musical HAMILTON) [서울]",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "pages": [
         {
           "url": "https://nol.yanolja.com/ticket/products/26015650",
@@ -5076,63 +5097,63 @@
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/11/2026111017331717.jpg",
           "pageUrl": "https://nol.yanolja.com/ticket/products/26015650",
           "sha256": "a9a9c1955fc9336cae7097db31af0f47487f3af605466c17f10c5b9b10a4dab4",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/11/2026110618552159.jpg",
           "pageUrl": "https://nol.yanolja.com/ticket/products/26015650",
           "sha256": "4eb6e441d5e637b1d69c64d078ed0507baf65fa89bbf81cf3650369b0880e2af",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "http://ticketimage.interpark.com/Play/image/etc/26/26015650-06.jpg",
           "pageUrl": "https://nol.yanolja.com/ticket/products/26015650",
           "sha256": "217facef432a16144ae05bd605d5a882957ce2bca3b215b6f5e2e26e8db38671",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "http://ticketimage.interpark.com/Play/image/etc/26/26015650-09.jpg",
           "pageUrl": "https://nol.yanolja.com/ticket/products/26015650",
           "sha256": "c426767b079f1d8eede570dd64ba240791c5e66bad820aadc544422cc3e42633",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "http://ticketimage.interpark.com/Play/image/etc/26/26015650-04.jpg",
           "pageUrl": "https://nol.yanolja.com/ticket/products/26015650",
           "sha256": "c5a4fe2cea204d3803721a0da2323c43d4cc0db752f198360fa9ef723e20e3d5",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "http://ticketimage.interpark.com/Play/image/etc/26/26015650-05.jpg",
           "pageUrl": "https://nol.yanolja.com/ticket/products/26015650",
           "sha256": "025d154c5d5facba1af2c5221b0f66b9bc134180c06c6e8371b1272cf13fd19b",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "http://ticketimage.interpark.com/Play/image/etc/26/26015650-07.jpg",
           "pageUrl": "https://nol.yanolja.com/ticket/products/26015650",
           "sha256": "d4b2ef3a63aa1ddf60af958d2deaad97066abe10c1cddc96435f72e1ede40df9",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "http://ticketimage.interpark.com/Play/image/etc/26/26015650-08.jpg",
           "pageUrl": "https://nol.yanolja.com/ticket/products/26015650",
           "sha256": "70fa172c3094b91f06434a1eb5c09ce8f8196752bc6daa62243f4e8c66484e2a",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/11/2026110618552531.jpg",
           "pageUrl": "https://nol.yanolja.com/ticket/products/26015650",
           "sha256": "db00cf01f6cf0cd9569a709fc7f53a5375083172c9af55465ab8d6db396336e2",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
@@ -5217,7 +5238,7 @@
     },
     "PF306459": {
       "title": "다이스 낭독공연",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "pages": [
         {
           "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016063",
@@ -5233,21 +5254,21 @@
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/11/2026111310130806.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016063",
           "sha256": "385ab6cd6c04d1b7f2908e0c7509a557a7e5ced44b5cee83d99584723b2c1596",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "http://ticketimage.interpark.com/Play/image/etc/26/26016063-02.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016063",
           "sha256": "d5e4af7acef83619c6ad481dc76d7de499ed5e4b0b59e1663416d0bc1ee918c8",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/11/2026111310131115.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016063",
           "sha256": "9b3a9a8f8d04166bdb4f7e0808af484007f05dad4b5e680d6c56fc67fe9f780d",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         }
       ],
@@ -5310,7 +5331,7 @@
     },
     "PF307325": {
       "title": "드리머스",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "pages": [
         {
           "url": "https://ticket.yes24.com/Perf/61208",
@@ -5400,7 +5421,7 @@
     },
     "PF305999": {
       "title": "얼음나무 숲 [대학로]",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "pages": [
         {
           "url": "https://ticket.yes24.com/Perf/61028",
@@ -5481,7 +5502,7 @@
     },
     "PF308266": {
       "title": "The Mission: K 새벽을 연 사람들",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "pages": [
         {
           "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=P0004950",
@@ -5505,41 +5526,48 @@
           "url": "http://ticketimage.interpark.com/P00049502026/11/30/c9fb2aa5.png",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=P0004950",
           "sha256": "adad9000ab3536a5869ebfa96a8d5a66033dc8ca272f19be718194a2c3790f28",
-          "changed": true,
+          "changed": false,
           "contentType": "image/png"
         },
         {
           "url": "http://ticketimage.interpark.com/P00049502026/12/21/d3edf8b2.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=P0004950",
           "sha256": "a4060af48a6484f0bb8567812e32da7202e00a71787e80e5bc47b61bdc40e9a5",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "http://ticketimage.interpark.com/P00049502026/12/18/6a4810c0.png",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=P0004950",
           "sha256": "60b055e131830f4a5d8c0cff1e4a56910aca38cb253eb6aca9356c95465c0533",
-          "changed": true,
+          "changed": false,
           "contentType": "image/png"
         },
         {
           "url": "http://ticketimage.interpark.com/P00049502026/12/18/6081ea93.png",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=P0004950",
           "sha256": "a9839b3b9f6b198c73354a61f6ea465fa98320270a71c413e2f859680642e6b7",
-          "changed": true,
+          "changed": false,
           "contentType": "image/png"
         },
         {
           "url": "http://ticketimage.interpark.com/Play/image/etc/P0/P0004950-04.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=P0004950",
           "sha256": "1337142f62bb6f386d09d9a9dd1123f9e22f773619cf6d5411b153a67814e3c9",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "http://ticketimage.interpark.com/Play/image/etc/P0/P0004950-02.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=P0004950",
           "sha256": "813afc6b50bebf8b80c4aaffe7c96a9d1a9dc20e9de56020505daf4044f11342",
+          "changed": false,
+          "contentType": "image/jpeg"
+        },
+        {
+          "url": "http://ticketimage.interpark.com/P00049502026/12/31/5ef14192.jpg",
+          "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=P0004950",
+          "sha256": "97d8ed679aac28980b20b33e7d5af5d6920f7138a1544327c9a5773805887000",
           "changed": true,
           "contentType": "image/jpeg"
         },
@@ -5547,14 +5575,14 @@
           "url": "http://ticketimage.interpark.com/P00049502026/12/30/171a4067.png",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=P0004950",
           "sha256": "d533544364da420ce13f1e7ac662032574c5687b686e9a907780885f518604cd",
-          "changed": true,
+          "changed": false,
           "contentType": "image/png"
         },
         {
           "url": "http://ticketimage.interpark.com/P00049502026/12/14/1203441c.png",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=P0004950",
           "sha256": "eeaa11ee4cfb4d4a6f8e56e98470edb5655c542724c2f6d6ca88e251b413a81d",
-          "changed": true,
+          "changed": false,
           "contentType": "image/png"
         },
         {
@@ -5589,7 +5617,7 @@
           "url": "https://commonfile.clipservice.co.kr/Storage/Management/Editor/2026/12/30/2026123009454943d048ffe29340e1991c6143679391fc.png",
           "pageUrl": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79591",
           "sha256": "9435f3864f8ba7f09d8c2d4e0608045352ba6ea021d216c38fd6db0fd20bfd65",
-          "changed": true,
+          "changed": false,
           "contentType": "image/png"
         },
         {
@@ -5639,7 +5667,7 @@
     },
     "PF308269": {
       "title": "캣츠 내한공연 (Musical CATS) [성남]",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "pages": [
         {
           "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017105",
@@ -5655,21 +5683,21 @@
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/12/2026120111211595.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017105",
           "sha256": "3a10d4b3fa3eac4fe055a7561c4e8dbfb6649294f42143f33e2ddf375a5a2739",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "http://ticketimage.interpark.com/Play/image/etc/26/26017105-02.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017105",
           "sha256": "01a03d9dd0567166564bd18e2095c49dc373837c79c704a4748f1861f3440b3a",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/12/2026121116383454.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017105",
           "sha256": "4c4ed4be923a8dc231053ae793161b64987bae222705dad086062b26834e8f88",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         }
       ],
@@ -5994,7 +6022,7 @@
     },
     "PF308733": {
       "title": "이상한 변호사 우영우",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "pages": [
         {
           "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017428",
@@ -6018,42 +6046,42 @@
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/12/2026120814282334.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017428",
           "sha256": "7facdd472f85da5ecc64793f6d77b2c8b8c87ccd7ce972d37a8164d590de4983",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/12/2026120920154397.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017428",
           "sha256": "3c893c0a98fdb6ce14cd3749f83066eda78d4933f2480a483c280343aa53e938",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "http://ticketimage.interpark.com/Play/image/etc/26/26017428-04.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017428",
           "sha256": "85031a5a97b76fd9901423b5a580410afe81966139b93c0820adbe392d29fbf5",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "http://ticketimage.interpark.com/Play/image/etc/26/26017428-03.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017428",
           "sha256": "2a90c8f96ada4352809109644785935407a90f777aa070a3b0c22cf93ee1a28d",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/12/2026122414175251.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017428",
           "sha256": "165ea58ac9e49497de3adc4517d99e43fbc41b96f61302f5e49d28ef8c34737b",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Modify/2026/12/2026120814284181.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017428",
           "sha256": "74703a951d4a3245898e7334cd3ae4c262ff635fe77889620cef8fcf3e4a1719",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
@@ -6107,7 +6135,7 @@
     },
     "PF309019": {
       "title": "신과 함께: 저승편 [서울]",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "pages": [
         {
           "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017564",
@@ -6123,13 +6151,13 @@
           "url": "http://ticketimage.interpark.com/260175642026/12/14/08f40c59.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017564",
           "sha256": "6f657688ec5dee63027ba48c7cd87a02b0bf2e438ce14da0cf65b7b5715a37a3",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
-          "url": "http://ticketimage.interpark.com/Play/image/etc/26/26017564-01.jpg",
+          "url": "http://ticketimage.interpark.com/Play/image/etc/26/26017564-03.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017564",
-          "sha256": "1f324ec628f8120a4d958375b095c6435ab9043a7183669917cda67e752790fa",
+          "sha256": "9926e052fa4d2bc365bebc7b43514a67d25d3ad9021fe04e0ed6347812d2171f",
           "changed": true,
           "contentType": "image/jpeg"
         },
@@ -6137,13 +6165,20 @@
           "url": "http://ticketimage.interpark.com/Play/image/etc/26/26017564-02.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017564",
           "sha256": "8600b0aa018a1ea40ccc879ab8e9f1bb5fea7fe6900ca5cc243f4bcbce6869dc",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "http://ticketimage.interpark.com/260175642026/12/14/480b301e.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017564",
           "sha256": "47b2a61d22532bb14b2765c0e66e52397b2cf190ca8aa20cb4cdcac426f11e05",
+          "changed": false,
+          "contentType": "image/jpeg"
+        },
+        {
+          "url": "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF309019_202612150338569960.jpg",
+          "pageUrl": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF309019",
+          "sha256": "1f324ec628f8120a4d958375b095c6435ab9043a7183669917cda67e752790fa",
           "changed": true,
           "contentType": "image/jpeg"
         }
@@ -6152,7 +6187,7 @@
     },
     "PF309040": {
       "title": "캣츠 내한공연 (Musical CATS) [평택]",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "pages": [
         {
           "url": "https://ticket.yes24.com/Perf/61502",
@@ -6190,7 +6225,7 @@
     },
     "PF309153": {
       "title": "클래식",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "pages": [
         {
           "url": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79647",
@@ -6263,7 +6298,7 @@
     },
     "PF309301": {
       "title": "실비아, 살다",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "pages": [
         {
           "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF309301",
@@ -6283,7 +6318,7 @@
     },
     "PF309359": {
       "title": "두 도시 이야기 [인천]",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "pages": [
         {
           "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017779",
@@ -6299,28 +6334,28 @@
           "url": "http://ticketimage.interpark.com/260177792026/12/17/b6f7a21a.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017779",
           "sha256": "afaf50a1edcb30b647ccd6e4b73e6c0597ce22eea7f2e428492202a5b57a0c31",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "http://ticketimage.interpark.com/Play/image/etc/26/26017779-01.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017779",
           "sha256": "3890000bb08448392ffaaac0cb385a0b51b8a83f9ad92e4b9ac473619b1add5e",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "http://ticketimage.interpark.com/Play/image/etc/26/26017779-02.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017779",
           "sha256": "4b2a2aa0f0c41854b94ceeb696cf435b15ccf976cd22d52b8e9b032f0cd9027c",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "http://ticketimage.interpark.com/260177792026/12/17/d20c9c9a.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017779",
           "sha256": "dd2d8f5e23d650e790ddb582726f0a5aaac920e10118754d2ffd79eb0901518a",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         }
       ],
@@ -6328,7 +6363,7 @@
     },
     "PF309438": {
       "title": "산타, M I OK 낭독공연",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "pages": [
         {
           "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017821",
@@ -6344,20 +6379,85 @@
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Detail/2026/12/2026121411034520.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017821",
           "sha256": "db79af49d93854a19c3b88afd324c9df64f78c5eb9699c0b73d9378a7508a97a",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "http://ticketimage.interpark.com/Play/image/etc/26/26017821-01.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017821",
           "sha256": "c036d76e8c21984feb4f50402be63b3a898ed04a369a34013c03f333f8df4000",
-          "changed": true,
+          "changed": false,
           "contentType": "image/jpeg"
         },
         {
           "url": "https://ticketimage.interpark.com/Play/ITM/Data/Detail/2026/12/2026121411034873.jpg",
           "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017821",
           "sha256": "d8e4f00c64080a7e958d1ae447b5baee28b0fe9051429256c93f6de58ab88917",
+          "changed": false,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "status": "images_need_extraction"
+    },
+    "PF309767": {
+      "title": "109 합창단 [용인]",
+      "checkedAt": "2026-12-31",
+      "pages": [
+        {
+          "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF309767",
+          "status": "images_found"
+        }
+      ],
+      "images": [
+        {
+          "url": "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF309767_202612301031572830.jpg",
+          "pageUrl": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF309767",
+          "sha256": "7c81087fa551738cc8ce0e71fbe36ba1ffeb71c4b303058420a80474c44774dd",
+          "changed": true,
+          "contentType": "image/jpeg"
+        }
+      ],
+      "status": "images_need_extraction"
+    },
+    "PF309806": {
+      "title": "미스터 이브 (Mr. EVE) 리딩 쇼케이스",
+      "checkedAt": "2026-12-31",
+      "pages": [
+        {
+          "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26018075",
+          "status": "images_found"
+        },
+        {
+          "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF309806",
+          "status": "images_found"
+        }
+      ],
+      "images": [
+        {
+          "url": "https://ticketimage.interpark.com/Play/ITM/Data/Detail/2026/12/2026121510513596.jpg",
+          "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26018075",
+          "sha256": "392a7d88e6da0d56b72bbc825197e7179356eea8d2e4f7bd72d9007854e5d270",
+          "changed": true,
+          "contentType": "image/jpeg"
+        },
+        {
+          "url": "http://ticketimage.interpark.com/Play/image/etc/26/26018075-01.jpg",
+          "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26018075",
+          "sha256": "6adc0a2f36e994e04403914fca88a9bb2cf87d45d4f483c9eb8f84644836a25a",
+          "changed": true,
+          "contentType": "image/jpeg"
+        },
+        {
+          "url": "http://ticketimage.interpark.com/Play/image/etc/26/26018075-02.jpg",
+          "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26018075",
+          "sha256": "fc43ba3a7935884d66517405cc63764dc3cdd350f4dfcf207b08ee2bbd88cf27",
+          "changed": true,
+          "contentType": "image/jpeg"
+        },
+        {
+          "url": "http://ticketimage.interpark.com/260180752026/12/30/9f2d0fd8.jpg",
+          "pageUrl": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26018075",
+          "sha256": "c6fe0e478bc9ac23d59a29ffaeed59278af3b5593dcca618e36a445a9c6ff2e9",
           "changed": true,
           "contentType": "image/jpeg"
         }

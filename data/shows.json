@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T01:56:33.667Z",
+ "generatedAt": "2026-12-31T01:47:10.650Z",
  "source": "(재)예술경영지원센터 공연예술통합전산망(www.kopis.or.kr)",
  "criteria": {
   "regions": [
@@ -813,7 +813,7 @@
    "id": "PF273014",
    "title": "스폿라이트 [대학로]",
    "from": "2025-08-28",
-   "to": "2026-12-31",
+   "to": "2027-01-31",
    "openrun": true,
    "venue": "스폿라이트 (스폿라이트)",
    "venueId": "FC004537",
@@ -865,7 +865,7 @@
     }
    ],
    "registeredAt": "2025-09-01 10:37:06",
-   "updatedAt": "2026-12-01 10:01:42"
+   "updatedAt": "2026-12-30 13:58:15"
   },
   {
    "id": "PF286497",
@@ -3070,12 +3070,16 @@
      "url": "https://ticket.yes24.com/Perf/61187"
     },
     {
+     "name": "클립서비스주식회사",
+     "url": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79641"
+    },
+    {
      "name": "타임티켓",
      "url": "https://timeticket.co.kr/product/7619"
     }
    ],
    "registeredAt": "2026-11-18 15:23:53",
-   "updatedAt": "2026-12-18 09:52:38"
+   "updatedAt": "2026-12-31 09:50:44"
   },
   {
    "id": "PF307133",
@@ -3119,48 +3123,6 @@
    ],
    "registeredAt": "2026-11-23 10:32:36",
    "updatedAt": "2026-12-09 15:00:03.172044"
-  },
-  {
-   "id": "PF308941",
-   "title": "윈디시티",
-   "from": "2026-12-21",
-   "to": "2026-12-30",
-   "openrun": false,
-   "venue": "윤당아트홀 (1관)",
-   "venueId": "FC000055",
-   "hallId": "FC000055-01",
-   "seats": 265,
-   "large": false,
-   "child": "N",
-   "cast": "김단, 김예은, 서승원, 서태경, 신예림, 우민서, 임성하 등",
-   "images": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308941_202612151012438843.jpg",
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308941_202612151012438792.jpg",
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308941_202612151012438621.jpg",
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308941_202612151012438440.jpg"
-   ],
-   "area": "서울특별시",
-   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308941_261215_101243.gif",
-   "state": "공연중",
-   "prices": "주말 80,000원, 평일 70,000원",
-   "times": "월요일 ~ 목요일(19:30), 토요일(15:00,19:00), 일요일(17:00), HOL(15:00,19:00)",
-   "runtime": "1시간 50분",
-   "age": "만 9세 이상",
-   "producer": "",
-   "company": "극단 쏠라이트미션",
-   "planner": "극단 쏠라이트미션",
-   "host": "극단 쏠라이트미션",
-   "supervisor": "",
-   "license": false,
-   "creative": true,
-   "links": [
-    {
-     "name": "놀유니버스",
-     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017665"
-    }
-   ],
-   "registeredAt": "2026-12-15 10:12:44",
-   "updatedAt": "2026-12-15 15:00:03.181639"
   },
   {
    "id": "PF306985",
@@ -3490,46 +3452,6 @@
    "updatedAt": "2026-11-30 14:39:27"
   },
   {
-   "id": "PF307792",
-   "title": "소현, 새벽을 연 자",
-   "from": "2026-12-30",
-   "to": "2026-12-30",
-   "openrun": false,
-   "venue": "백암아트홀 (백암아트홀)",
-   "venueId": "FC000062",
-   "hallId": "FC000062-01",
-   "seats": 417,
-   "large": false,
-   "child": "N",
-   "cast": "박주혁, 최영우, 전민지, 전하영, 김수빈, 박건우, 박범 등",
-   "images": [
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307792_202611300224525311.jpg",
-    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307792_202611300224524870.png"
-   ],
-   "area": "서울특별시",
-   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307792_261130_142452.jpg",
-   "state": "공연중",
-   "prices": "전석 20,000원",
-   "times": "수요일(19:30)",
-   "runtime": "1시간 40분",
-   "age": "8세 이상",
-   "producer": "",
-   "company": "",
-   "planner": "",
-   "host": "(재)예술경영지원센터",
-   "supervisor": "(주)플래너코리아",
-   "license": false,
-   "creative": true,
-   "links": [
-    {
-     "name": "놀유니버스",
-     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017095"
-    }
-   ],
-   "registeredAt": "2026-11-30 14:24:53",
-   "updatedAt": "2026-11-30 18:00:03.103222"
-  },
-  {
    "id": "PF306459",
    "title": "다이스 낭독공연",
    "from": "2026-12-31",
@@ -3547,7 +3469,7 @@
    ],
    "area": "서울특별시",
    "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306459_261116_111027.gif",
-   "state": "공연예정",
+   "state": "공연중",
    "prices": "전석 20,000원",
    "times": "목요일(19:30)",
    "runtime": "2시간",
@@ -3942,6 +3864,48 @@
    "updatedAt": "2026-12-11 11:05:11"
   },
   {
+   "id": "PF309805",
+   "title": "모태솔로 마법사",
+   "from": "2027-01-16",
+   "to": "2027-01-17",
+   "openrun": false,
+   "venue": "대학로 무하아트센터 (2관(2F))",
+   "venueId": "FC003868",
+   "hallId": "FC003868-02",
+   "seats": 0,
+   "large": false,
+   "child": "N",
+   "cast": "황지환, 황수빈, 정지아",
+   "images": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF309805_202612301259009613.jpg",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF309805_202612301259009582.jpg",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF309805_202612301259009521.jpg",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF309805_202612301259009350.jpg"
+   ],
+   "area": "서울특별시",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309805_261230_125900.jpg",
+   "state": "공연예정",
+   "prices": "전석 40,000원",
+   "times": "토요일 ~ 일요일(14:00,16:00,19:00)",
+   "runtime": "1시간",
+   "age": "만 12세 이상",
+   "producer": "극단 무하",
+   "company": "극단 무하, 극단 무하",
+   "planner": "극단 무하",
+   "host": "극단 무하",
+   "supervisor": "극단 무하",
+   "license": false,
+   "creative": true,
+   "links": [
+    {
+     "name": "타임티켓",
+     "url": "https://timeticket.co.kr/product/7668"
+    }
+   ],
+   "registeredAt": "2026-12-30 12:59:01",
+   "updatedAt": "2026-12-30 15:00:03.057205"
+  },
+  {
    "id": "PF308733",
    "title": "이상한 변호사 우영우",
    "from": "2027-01-17",
@@ -4324,6 +4288,45 @@
    "updatedAt": "2026-12-14 15:00:03.211331"
   },
   {
+   "id": "PF309767",
+   "title": "109 합창단 [용인]",
+   "from": "2027-01-29",
+   "to": "2027-01-30",
+   "openrun": false,
+   "venue": "용인시평생학습관 (여성회관) (큰어울마당)",
+   "venueId": "FC002433",
+   "hallId": "FC002433-01",
+   "seats": 599,
+   "large": true,
+   "child": "N",
+   "cast": "박철웅, 이지연, 이동준, 장정은, 추보경, 홍지수, 최강현 등",
+   "images": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF309767_202612301031572830.jpg"
+   ],
+   "area": "경기도",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309767_261230_103157.jpg",
+   "state": "공연예정",
+   "prices": "전석 10,000원",
+   "times": "금요일(19:30), 토요일(15:00)",
+   "runtime": "1시간 40분",
+   "age": "8세 이상",
+   "producer": "",
+   "company": "",
+   "planner": "",
+   "host": "(재)예술경영지원센터",
+   "supervisor": "(재)강원문화재단, (재)용인문화재단",
+   "license": false,
+   "creative": true,
+   "links": [
+    {
+     "name": "네이버N예약",
+     "url": "https://booking.naver.com/booking/12/bizes/1801693"
+    }
+   ],
+   "registeredAt": "2026-12-30 10:31:57",
+   "updatedAt": "2026-12-30 15:00:03.057205"
+  },
+  {
    "id": "PF308269",
    "title": "캣츠 내한공연 (Musical CATS) [성남]",
    "from": "2027-01-29",
@@ -4361,6 +4364,47 @@
    ],
    "registeredAt": "2026-12-04 17:01:37",
    "updatedAt": "2026-12-16 11:12:02"
+  },
+  {
+   "id": "PF309806",
+   "title": "미스터 이브 (Mr. EVE) 리딩 쇼케이스",
+   "from": "2027-02-01",
+   "to": "2027-02-01",
+   "openrun": false,
+   "venue": "KT&G 상상마당 대치아트홀 (KT&G 상상마당 대치아트홀)",
+   "venueId": "FC000052",
+   "hallId": "FC000052-01",
+   "seats": 422,
+   "large": false,
+   "child": "N",
+   "cast": "이충주, 정평, 전호준, 김명지, 박란주, 김성수, 김기정 등",
+   "images": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF309806_202612300104259712.jpg",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF309806_202612300104259411.jpg",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF309806_202612300104259220.jpg"
+   ],
+   "area": "서울특별시",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309806_261230_130425.gif",
+   "state": "공연예정",
+   "prices": "전석 20,000원",
+   "times": "월요일(19:30)",
+   "runtime": "1시간 20분",
+   "age": "만 14세 이상",
+   "producer": "",
+   "company": "리드에이치앤피 (Lead H&P)",
+   "planner": "리드에이치앤피 (Lead H&P)",
+   "host": "(재)예술경영지원센터",
+   "supervisor": "리드에이치앤피 (Lead H&P)",
+   "license": false,
+   "creative": true,
+   "links": [
+    {
+     "name": "놀유니버스",
+     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26018075"
+    }
+   ],
+   "registeredAt": "2026-12-30 13:04:26",
+   "updatedAt": "2026-12-30 15:00:03.057205"
   },
   {
    "id": "PF309453",
@@ -4404,6 +4448,53 @@
    ],
    "registeredAt": "2026-12-23 10:11:28",
    "updatedAt": "2026-12-23 15:00:03.078909"
+  },
+  {
+   "id": "PF309814",
+   "title": "화이트 클로버 (WHITE CLAWER)",
+   "from": "2027-02-02",
+   "to": "2027-04-11",
+   "openrun": false,
+   "venue": "et theatre 1 (구. 눈빛극장) (et theatre 1 (구. 눈빛극장) )",
+   "venueId": "FC004285",
+   "hallId": "FC004285-01",
+   "seats": 233,
+   "large": false,
+   "child": "N",
+   "cast": "전하영, 조성필, 최민경, 유태율, 정의, 박선영, 이새롬 등",
+   "images": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF309814_202612300142358704.jpg",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF309814_202612300142358653.jpg",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF309814_202612300142358612.jpg",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF309814_202612300142358481.jpg",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF309814_202612300142358400.jpg"
+   ],
+   "area": "서울특별시",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF309814_261230_134235.jpg",
+   "state": "공연예정",
+   "prices": "전석 66,000원",
+   "times": "화요일 ~ 수요일(20:00), 목요일(16:00,20:00), 금요일(20:00), 토요일(15:00,19:00), 일요일(14:00,18:00), HOL(14:00,18:00)",
+   "runtime": "1시간 30분",
+   "age": "만 13세 이상",
+   "producer": "포커스테이지",
+   "company": "포커스테이지, 포커스테이지",
+   "planner": "포커스테이지",
+   "host": "포커스테이지",
+   "supervisor": "",
+   "license": true,
+   "creative": false,
+   "links": [
+    {
+     "name": "NHN티켓링크",
+     "url": "http://www.ticketlink.co.kr/product/67880"
+    },
+    {
+     "name": "네이버N예약",
+     "url": "https://booking.naver.com/booking/12/bizes/1815023"
+    }
+   ],
+   "registeredAt": "2026-12-30 13:42:36",
+   "updatedAt": "2026-12-30 15:00:03.057205"
   },
   {
    "id": "PF309542",

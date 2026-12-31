@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T01:56:33.667Z",
+ "generatedAt": "2026-12-31T01:47:10.650Z",
  "shows": [
   {
    "id": "PF229985",
@@ -4780,6 +4780,47 @@
    "droppedAt": "2026-12-26"
   },
   {
+   "id": "PF307792",
+   "title": "소현, 새벽을 연 자",
+   "from": "2026-12-30",
+   "to": "2026-12-30",
+   "openrun": false,
+   "venue": "백암아트홀 (백암아트홀)",
+   "venueId": "FC000062",
+   "hallId": "FC000062-01",
+   "seats": 417,
+   "large": false,
+   "child": "N",
+   "cast": "박주혁, 최영우, 전민지, 전하영, 김수빈, 박건우, 박범 등",
+   "images": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307792_202611300224525311.jpg",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307792_202611300224524870.png"
+   ],
+   "area": "서울특별시",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307792_261130_142452.jpg",
+   "state": "공연중",
+   "prices": "전석 20,000원",
+   "times": "수요일(19:30)",
+   "runtime": "1시간 40분",
+   "age": "8세 이상",
+   "producer": "",
+   "company": "",
+   "planner": "",
+   "host": "(재)예술경영지원센터",
+   "supervisor": "(주)플래너코리아",
+   "license": false,
+   "creative": true,
+   "links": [
+    {
+     "name": "놀유니버스",
+     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017095"
+    }
+   ],
+   "registeredAt": "2026-11-30 14:24:53",
+   "updatedAt": "2026-11-30 18:00:03.103222",
+   "droppedAt": "2026-12-31"
+  },
+  {
    "id": "PF307887",
    "title": "제1025회 목요예술무대, 아홉 번째 파장: 이아름솔 & 김환희",
    "from": "2026-12-10",
@@ -5458,6 +5499,49 @@
    "registeredAt": "2026-12-14 14:49:04",
    "updatedAt": "2026-12-14 15:00:03.211331",
    "droppedAt": "2026-12-21"
+  },
+  {
+   "id": "PF308941",
+   "title": "윈디시티",
+   "from": "2026-12-21",
+   "to": "2026-12-30",
+   "openrun": false,
+   "venue": "윤당아트홀 (1관)",
+   "venueId": "FC000055",
+   "hallId": "FC000055-01",
+   "seats": 265,
+   "large": false,
+   "child": "N",
+   "cast": "김단, 김예은, 서승원, 서태경, 신예림, 우민서, 임성하 등",
+   "images": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308941_202612151012438843.jpg",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308941_202612151012438792.jpg",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308941_202612151012438621.jpg",
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF308941_202612151012438440.jpg"
+   ],
+   "area": "서울특별시",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF308941_261215_101243.gif",
+   "state": "공연중",
+   "prices": "주말 80,000원, 평일 70,000원",
+   "times": "월요일 ~ 목요일(19:30), 토요일(15:00,19:00), 일요일(17:00), HOL(15:00,19:00)",
+   "runtime": "1시간 50분",
+   "age": "만 9세 이상",
+   "producer": "",
+   "company": "극단 쏠라이트미션",
+   "planner": "극단 쏠라이트미션",
+   "host": "극단 쏠라이트미션",
+   "supervisor": "",
+   "license": false,
+   "creative": true,
+   "links": [
+    {
+     "name": "놀유니버스",
+     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26017665"
+    }
+   ],
+   "registeredAt": "2026-12-15 10:12:44",
+   "updatedAt": "2026-12-15 15:00:03.181639",
+   "droppedAt": "2026-12-31"
   },
   {
    "id": "PF308995",
