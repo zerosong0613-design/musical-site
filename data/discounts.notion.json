@@ -97,7 +97,7 @@
     "url": "https://ticket.yes24.com/Perf/60658",
     "source": "https://x.com/HJCULTURE/status/2134831469826601253",
     "status": "verified",
-    "checkedAt": "2026-12-28"
+    "checkedAt": "2027-01-01"
   },
   {
     "id": "x-2134884450605637978",
@@ -191,7 +191,7 @@
     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015064",
     "source": "https://x.com/drdolittle2026/status/2136250585766658472",
     "status": "verified",
-    "checkedAt": "2026-12-28"
+    "checkedAt": "2027-01-01"
   },
   {
     "id": "x-2136378939883028481-PF300598",
@@ -286,7 +286,7 @@
     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26009193",
     "source": "https://x.com/i_seensee/status/2137352834991501596",
     "status": "verified",
-    "checkedAt": "2026-12-28"
+    "checkedAt": "2027-01-01"
   },
   {
     "id": "x-2137352836455284908",
@@ -326,7 +326,7 @@
     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015902",
     "source": "https://x.com/gleam__company/status/2137352841048314121",
     "status": "verified",
-    "checkedAt": "2026-12-28"
+    "checkedAt": "2027-01-01"
   },
   {
     "id": "x-2137352843908591909",
@@ -336,8 +336,8 @@
     "vendor": "NOL",
     "rate": "40%",
     "seats": "전석",
-    "saleFrom": "2026-12-28",
-    "saleTo": "2026-12-31",
+    "saleFrom": "2026-12-28T10:00:00.000+09:00",
+    "saleTo": "2026-12-31T09:59:00.000+09:00",
     "performanceFrom": "2026-12-29",
     "performanceTo": "2027-01-17",
     "conditions": "[NOLDAY 특가] 권종 선택, 온라인 구매만 가능(현장 구매 불가), 타 할인과 중복 불가, 매수제한 1인 4매",
@@ -346,7 +346,7 @@
     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014511",
     "source": "https://x.com/thegoddess_yw/status/2137352843908591909",
     "status": "verified",
-    "checkedAt": "2026-12-28"
+    "checkedAt": "2027-01-01"
   },
   {
     "id": "x-2137352844298928339",
@@ -626,7 +626,7 @@
     "url": "https://ticket.yes24.com/Perf/61187",
     "source": "https://x.com/gleam__company/status/2137790720341606493",
     "status": "verified",
-    "checkedAt": "2026-12-29"
+    "checkedAt": "2027-01-01"
   },
   {
     "id": "x-2137838499869212967",
@@ -647,7 +647,7 @@
     "url": "https://ticket.melon.com/performance/index.htm?prodId=214417",
     "source": "https://x.com/emk_musical/status/2137838499869212967",
     "status": "verified",
-    "checkedAt": "2026-12-30"
+    "checkedAt": "2027-01-01"
   },
   {
     "id": "x-2137838624465191259",
@@ -668,7 +668,7 @@
     "url": "https://ticket.melon.com/performance/index.htm?prodId=213984",
     "source": "https://x.com/emk_musical/status/2137838624465191259",
     "status": "verified",
-    "checkedAt": "2026-12-30"
+    "checkedAt": "2027-01-01"
   },
   {
     "id": "x-2138062969556828552",
@@ -750,7 +750,7 @@
     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015902",
     "source": "https://x.com/gleam__company/status/2138258815418040519",
     "status": "verified",
-    "checkedAt": "2026-12-31"
+    "checkedAt": "2027-01-01"
   },
   {
     "id": "x-2138440014627492150",
@@ -793,5 +793,100 @@
     "source": "https://x.com/od_musical/status/2138441525394854291",
     "status": "verified",
     "checkedAt": "2026-12-31"
+  },
+  {
+    "id": "x-2138455101446803838",
+    "mt20id": "PF304068",
+    "title": "앨런 튜링 [대학로]",
+    "discountName": "그래이공 DAY 전석 35% 할인",
+    "vendor": "",
+    "rate": "35%",
+    "seats": "전석",
+    "performanceFrom": "2027-01-09",
+    "performanceTo": "2027-01-10",
+    "conditions": "'그래이공DAY' 예매 시 전석 35% 할인. 유료 예매자 대상 카드형 USB(8GB)+미공개 하이라이트 영상, 예스24 티켓 3,000원 할인 쿠폰 증정.",
+    "sourceUrl": "https://x.com/HJCULTURE/status/2138455101446803838",
+    "url": "https://x.com/HJCULTURE/status/2138455101446803838",
+    "source": "https://x.com/HJCULTURE/status/2138455101446803838",
+    "status": "verified",
+    "checkedAt": "2026-12-31"
+  },
+  {
+    "id": "x-2138472376149106758",
+    "mt20id": "PF305999",
+    "title": "얼음나무 숲 [대학로]",
+    "discountName": "타임티켓 비지정석 특가",
+    "vendor": "타임티켓",
+    "salePrice": "R석 42,350원 (정가 77,000원) / S석 27,500원 (정가 66,000원)",
+    "seats": "R석, S석",
+    "performanceFrom": "2027-01-01",
+    "performanceTo": "2027-01-24",
+    "discountType": "특가·타임세일",
+    "conditions": "비지정석. 권종별 20매.",
+    "sourceUrl": "https://x.com/_Timeticket/status/2138472376149106758",
+    "bookingUrl": "https://timeticket.co.kr/product/7676",
+    "url": "https://timeticket.co.kr/product/7676",
+    "source": "https://x.com/_Timeticket/status/2138472376149106758",
+    "status": "verified",
+    "checkedAt": "2026-12-31"
+  },
+  {
+    "id": "x-2138505986117910843",
+    "mt20id": "PF306847",
+    "title": "리플리",
+    "discountName": "타임티켓 비지정석 특가",
+    "vendor": "타임티켓",
+    "salePrice": "전석 40,000원 (정가 60,000원)",
+    "seats": "전석",
+    "performanceFrom": "2026-12-31",
+    "performanceTo": "2027-01-31",
+    "discountType": "특가·타임세일",
+    "conditions": "비지정석. 회차별 판매 매수 상이.",
+    "sourceUrl": "https://x.com/_Timeticket/status/2138505986117910843",
+    "bookingUrl": "https://timeticket.co.kr/product/7678",
+    "url": "https://timeticket.co.kr/product/7678",
+    "source": "https://x.com/_Timeticket/status/2138505986117910843",
+    "status": "verified",
+    "checkedAt": "2026-12-31"
+  },
+  {
+    "id": "x-2138618465368117314",
+    "mt20id": "PF306847",
+    "title": "리플리",
+    "discountName": "매진 기념 감사 타임세일",
+    "vendor": "",
+    "rate": "50%",
+    "saleFrom": "2027-01-01T09:00:00.000+09:00",
+    "saleTo": "2027-01-01T23:59:00.000+09:00",
+    "performanceFrom": "2027-01-01",
+    "performanceTo": "2027-02-07",
+    "discountType": "특가·타임세일",
+    "conditions": "권종명: 이 티켓, 내가 살게 회차는 얼마든지 줄 수 있어 전부 다",
+    "sessionLimit": "1/3(일) 18시, 1/6(수) 20시, 1/9(토) 19시, 1/10(일) 18시, 1/15(금) 20시, 1/17(일) 18시, 1/23(토) 19시, 1/27(수) 20시, 1/31(일) 14시 제외",
+    "sourceUrl": "https://x.com/nepcontents/status/2138618465368117314",
+    "url": "https://x.com/nepcontents/status/2138618465368117314",
+    "source": "https://x.com/nepcontents/status/2138618465368117314",
+    "status": "verified",
+    "checkedAt": "2027-01-01"
+  },
+  {
+    "id": "x-2138621199685132721",
+    "mt20id": "PF306851",
+    "title": "하트셉수트",
+    "discountName": "새해맞이 특별 할인",
+    "vendor": "예스24티켓, 티켓링크",
+    "salePrice": "R석 30,000원 / S석 20,000원",
+    "seats": "R석, S석",
+    "saleFrom": "2026-12-31T22:00:00.000+09:00",
+    "saleTo": "2027-01-03T18:00:00.000+09:00",
+    "performanceFrom": "2027-01-01",
+    "performanceTo": "2027-01-03",
+    "discountType": "특가·타임세일",
+    "conditions": "예매 시 [이 밤이 지나면 모든 게 변할테니] 권종 선택. 할인 중복 적용 불가. 매수제한 1인 4매. 공연 당일 현장 구매 시에도 할인 적용 가능하며, 동일한 권종명으로 발권됩니다.",
+    "sourceUrl": "https://x.com/gleam__company/status/2138621199685132721",
+    "url": "https://x.com/gleam__company/status/2138621199685132721",
+    "source": "https://x.com/gleam__company/status/2138621199685132721",
+    "status": "verified",
+    "checkedAt": "2027-01-01"
   }
 ]

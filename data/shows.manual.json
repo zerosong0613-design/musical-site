@@ -17,9 +17,99 @@
   "age": "14세 이상",
   "producer": "오디컴퍼니",
   "links": [
-   { "name": "티켓링크", "url": "https://www.ticketlink.co.kr/product/66145" },
-   { "name": "NOL 티켓", "url": "https://nol.yanolja.com/ticket/products/26014509" }
+   {
+    "name": "티켓링크",
+    "url": "https://www.ticketlink.co.kr/product/66145"
+   },
+   {
+    "name": "NOL 티켓",
+    "url": "https://nol.yanolja.com/ticket/products/26014509"
+   }
   ],
   "note": "KOPIS 등록 전이라 예매처 티켓 오픈 공지 기준으로 직접 넣은 작품"
+ },
+ {
+  "id": "PF236349",
+  "title": "난타 [홍대]",
+  "from": "2024-04-01",
+  "to": "2027-03-31",
+  "openrun": true,
+  "venue": "홍대난타극장(구. 뮤직쇼웨딩 전용관) (홍대난타극장(구. 뮤직쇼웨딩 전용관))",
+  "venueId": "FC000090",
+  "hallId": "FC000090-01",
+  "seats": 323,
+  "large": false,
+  "child": "N",
+  "cast": "",
+  "images": [
+   "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF236349_202508050234058770.jpg"
+  ],
+  "area": "서울특별시",
+  "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF236349_251016_133538.gif",
+  "state": "공연중",
+  "prices": "VIP석 70,000원, S석 60,000원, A석 50,000원",
+  "times": "수~금 17:00 / 토 14:00,17:00 / 일 14:00 (공식 예매처 특별 회차는 원문 확인)",
+  "runtime": "1시간 30분",
+  "age": "12개월 이상",
+  "producer": "(주)피엠씨프러덕션(PMC Production)",
+  "company": "(주)피엠씨프러덕션(PMC Production)",
+  "planner": "",
+  "host": "",
+  "supervisor": "",
+  "license": false,
+  "creative": true,
+  "links": [
+   {
+    "name": "난타 공식 홈페이지",
+    "url": "https://www.nanta.co.kr/kr/show/detail.php?id=2"
+   },
+   {
+    "name": "NOL 티켓",
+    "url": "https://nol.yanolja.com/ticket/products/23012005"
+   }
+  ],
+  "registeredAt": "2024-02-28 14:09:49",
+  "updatedAt": "2026-11-19 15:46:33",
+  "note": "상설 공연. 2027-01-01 공식 제작사 OPEN RUN 및 NOL 2027-03-31까지 일정 확인; KOPIS 연말 목록에서 빠져 기존 ID 임시 보완."
+ },
+ {
+  "id": "PF272938",
+  "title": "더 맨 얼라이브: 초이스",
+  "from": "2025-01-15",
+  "to": "2027-02-28",
+  "openrun": true,
+  "venue": "서울숲씨어터 1관 (더 서울라이티움·갤러리아포레)",
+  "venueId": "FC002012",
+  "hallId": "FC002012-01",
+  "seats": 261,
+  "large": false,
+  "child": "N",
+  "cast": "김종민, 한민성, 남충화, 오진욱, 김종훈, 김준형, 장노아 등",
+  "images": [
+   "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF272938_202609080238533430.jpg"
+  ],
+  "area": "서울특별시",
+  "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF272938_260506_110502.gif",
+  "state": "공연중",
+  "prices": "Special석  110,000원, Alive석  99,000원, Choice석  77,000원",
+  "times": "2월 목·금 20:00 / 토 19:30 (특별 회차는 공식 원문 확인)",
+  "runtime": "1시간 15분",
+  "age": "만 19세 이상",
+  "producer": "",
+  "company": "(주)아트피엠",
+  "planner": "(주)아트피엠",
+  "host": "(주)아트피엠",
+  "supervisor": "(주)아트피엠",
+  "license": false,
+  "creative": true,
+  "links": [
+   {
+    "name": "NOL 티켓",
+    "url": "https://nol.yanolja.com/ticket/products/25014107"
+   }
+  ],
+  "registeredAt": "2025-08-29 11:11:21",
+  "updatedAt": "2026-10-06 16:39:29",
+  "note": "2027-01-01 NOL 공연 기간 2027-02-28까지 확인(예매대기), 서울숲씨어터 1관 운영사 261석 확인: https://hqcreations.co.kr/TheaterManagement. 800석은 시설 전체 수치로 실제 1관 좌석수 아님. KOPIS 연말 목록에서 빠져 기존 ID 임시 보완."
  }
 ]

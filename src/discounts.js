@@ -1,3 +1,4 @@
+import { unlinkRegionalOpening } from './announcement-links.js';
 // 할인 자동 수집분과 수동 확인분을 합치고, 판매·적용 공연이 끝난 항목은 화면에서 숨긴다.
 const NOTICE_VENDORS = new Set(['예스24', '티켓링크', 'NOL 티켓', '멜론티켓']);
 
@@ -57,7 +58,13 @@ export function isActiveDiscount(entry, today, show, now) {
   return until >= today;
 }
 
+export function normalizeDiscountRegion(entry) {
+  const corrected = unlinkRegionalOpening(entry);
+  return corrected === entry ? entry : { ...corrected, status: 'review_needed', ...(entry.mt20id === 'PF302677' ? { title: '미세스 다웃파이어 [평택]' } : {}) };
+}
+
 export function activeDiscounts(list, today, shows, now) {
+  list = (list ?? []).map(normalizeDiscountRegion);
   const seen = new Set();
   const out = [];
   // 명시적으로 검증된 동일 혜택의 원본 ID만 공개 화면에서 합친다.

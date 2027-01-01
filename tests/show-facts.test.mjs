@@ -13,3 +13,10 @@ test('공식 관람 연도 및 학령 제한을 작품별로 표시한다',()=>{
  assert.match(admissionAge({id:'PF303043'}),/미취학 아동·초등학생 관람 불가.*2014년생/);
  assert.match(admissionAge({id:'PF305499'}),/2027년 공연: 2014년생/);
 });
+
+test('2027년 새 공식 관람연령 안내를 공연별로 보강한다',()=>{
+ assert.match(admissionAge({id:'PF302677'}),/2027년 공연: 2020년생/);
+ assert.match(admissionAge({id:'PF305850'}),/2027년 공연: 2014년생/);
+ assert.match(admissionAge({id:'PF308829'}),/중학생 이상.*2014년생/);
+ assert.match(admissionAge({id:'PF296104'}),/2014년생.*초등학생 관람 불가/);
+});

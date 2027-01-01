@@ -321,5 +321,73 @@
     "mt20id": null,
     "performanceFrom": "2027-01-25",
     "performanceTo": "2027-01-25"
+  },
+  {
+    "id": "ticketlink-66916",
+    "at": "2027-01-05 11:00",
+    "title": "뮤지컬 <풍월주> 3차 티켓오픈 안내",
+    "vendor": "티켓링크",
+    "round": "3차",
+    "exclusive": false,
+    "presale": false,
+    "url": "https://www.ticketlink.co.kr/help/notice/66916",
+    "mt20id": "PF305499",
+    "auto": "announcement",
+    "announcementIds": [
+      "announcement-9f2a5fdc7c452006a8a4"
+    ],
+    "performanceFrom": "2027-01-26",
+    "performanceTo": "2027-02-14"
+  },
+  {
+    "id": "ticketlink-66942",
+    "at": "2027-01-07 15:00",
+    "title": "뮤지컬 <윌리엄과 윌리엄의 윌리엄들> 3차 티켓오픈 안내",
+    "vendor": "티켓링크",
+    "round": "3차",
+    "exclusive": false,
+    "presale": false,
+    "url": "https://www.ticketlink.co.kr/help/notice/66942",
+    "mt20id": "PF304963",
+    "auto": "announcement",
+    "announcementIds": [
+      "announcement-805190469845356cb38e"
+    ],
+    "performanceFrom": "2027-01-26",
+    "performanceTo": "2027-02-14"
+  },
+  {
+    "id": "ticketlink-66943",
+    "at": "2027-01-08 14:00",
+    "title": "뮤지컬 워더링하이츠(WUTHERING HEIGHTS) - 월드 프리미어 마지막 티켓 오픈 안내",
+    "vendor": "티켓링크",
+    "round": "마지막",
+    "exclusive": false,
+    "presale": false,
+    "url": "https://www.ticketlink.co.kr/help/notice/66943",
+    "mt20id": "PF308829",
+    "auto": "announcement",
+    "announcementIds": [
+      "announcement-7f4b42c7f9c5afd0ebc7"
+    ],
+    "performanceFrom": "2027-02-10",
+    "performanceTo": "2027-02-28"
+  },
+  {
+    "id": "ticketlink-66922",
+    "at": "2027-01-08 16:00",
+    "title": "뮤지컬 <미세스 다웃파이어> - 평택 티켓오픈 안내",
+    "vendor": "티켓링크",
+    "round": "",
+    "exclusive": false,
+    "presale": false,
+    "url": "https://www.ticketlink.co.kr/help/notice/66922",
+    "mt20id": null,
+    "auto": "announcement",
+    "announcementIds": [
+      "announcement-ceda745c13857611bef8"
+    ],
+    "performanceFrom": "2027-03-06",
+    "performanceTo": "2027-03-07"
   }
 ]

@@ -2,7 +2,7 @@
 // X 등 공지가 아닌 기존 항목은 지우지 않는다. data/discounts.manual.json은 읽지도 쓰지도 않는다.
 import { readFile, writeFile } from 'node:fs/promises';
 import { resolveShows } from '../src/manual-shows.js';
-import { isXDiscount, isNoticeDiscount } from '../src/discounts.js';
+import { isXDiscount, isNoticeDiscount, normalizeDiscountRegion } from '../src/discounts.js';
 import { isBlocked } from './lib/source-images.mjs';
 import {
   extractDiscounts, isDiscountNotice, matchDiscountShow, noticePlain, plausibleDiscount, preserveFailedNoticeDiscounts,
@@ -243,7 +243,7 @@ const byId = new Map();
 for (const item of [...preserved, ...collected]) {
   if (!item?.id || !item.url) continue;
   if (isNoticeDiscount(item) && !plausibleDiscount(item)) continue;
-  byId.set(item.id, item);
+  byId.set(item.id, normalizeDiscountRegion(item));
 }
 const discounts = [...byId.values()].sort((a, b) =>
   String(a.saleTo ?? '9999-99-99').localeCompare(String(b.saleTo ?? '9999-99-99'))

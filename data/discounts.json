@@ -1638,27 +1638,27 @@
  },
  {
   "id": "ticketlink-66922-장애인및국가유공자할인",
-  "mt20id": "PF302677",
-  "title": "미세스 다웃파이어 [서울]",
+  "mt20id": null,
+  "title": "미세스 다웃파이어 [평택]",
   "discountName": "장애인 및 국가유공자 할인",
   "rate": "20%",
   "vendor": "티켓링크",
   "url": "https://www.ticketlink.co.kr/help/notice/66922",
   "source": "티켓링크",
-  "status": "verified",
+  "status": "review_needed",
   "checkedAt": "2027-01-01"
  },
  {
   "id": "ticketlink-66922-청소년할인",
-  "mt20id": "PF302677",
-  "title": "미세스 다웃파이어 [서울]",
+  "mt20id": null,
+  "title": "미세스 다웃파이어 [평택]",
   "discountName": "청소년 할인",
   "rate": "20%",
   "seats": "S석·A석",
   "vendor": "티켓링크",
   "url": "https://www.ticketlink.co.kr/help/notice/66922",
   "source": "티켓링크",
-  "status": "verified",
+  "status": "review_needed",
   "checkedAt": "2027-01-01"
  },
  {

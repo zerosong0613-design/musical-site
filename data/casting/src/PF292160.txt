@@ -2,10 +2,10 @@
 # title: 겨울왕국 [서울]
 # year: 2026
 # roles: 엘사 안나 크리스토프 한스 올라프 위즐튼_공작
-# source: 제작사 캐스팅 스케줄 이미지 (클립서비스 게시, 원본 대조 확인)
+# source: 제작사 캐스팅 스케줄 이미지 (클립서비스 게시, 1/2 크리스토프 변경 공식 공지 및 수정 표 대조 확인)
 # sourcePage: https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79228
-# sourceImage: https://commonfile.clipservice.co.kr/Storage/Management/Editor/2026/12/16/20261216100459524cb08907544114ab85aa897e445291.jpg
-# checkedAt: 2026-12-27
+# sourceImage: https://commonfile.clipservice.co.kr/Storage/Management/Editor/2026/12/16/20261231021625cf963d9361a94b49afd99ef3ae47a4c5.jpg
+# checkedAt: 2027-01-01
 # auto: verified-image
 1215 화 19:30 정선아 홍금비 차윤해 김원빈 이창호 임진웅
 1216 수 14:30 정유지 최지혜 신재범 황건하 정원영 임진웅
@@ -30,8 +30,8 @@
 1231 목 19:30 정유지 최지혜 차윤해 황건하 한규정 정열
 0101 금 14:00 민경아 홍금비 신재범 황건하 정원영 정열
 0101 금 19:00 정유지 박진주 신재범 황건하 이창호 정열
-0102 토 14:00 민경아 최지혜 차윤해 김원빈 한규정 임진웅
-0102 토 19:00 정유지 박진주 차윤해 김원빈 정원영 임진웅
+0102 토 14:00 민경아 최지혜 신재범 김원빈 한규정 임진웅
+0102 토 19:00 정유지 박진주 신재범 김원빈 정원영 임진웅
 0103 일 15:00 정선아 홍금비 신재범 황건하 이창호 정열
 0105 화 19:30 민경아 박진주 차윤해 김원빈 정원영 임진웅
 0106 수 19:30 정유지 최지혜 차윤해 김원빈 한규정 임진웅

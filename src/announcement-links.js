@@ -20,6 +20,7 @@ const FAMILY_OPENING_IDS = new Set([
  'ticketlink-66879', 'nol-26018006', // 번개맨 시즌3: NOL 아동/가족 분류
  'ticketlink-66907', 'nol-26018095', // 트니트니: NOL 아동/가족, 티켓링크 영유아 놀이뮤지컬
  'ticketlink-66920', // 인터플롯 공식 어린이 가족 뮤지컬
+ 'ticketlink-66941', 'nol-26018259', // 환장 RPG: NOL 아동/가족극, 동일 용인 공연
 ]);
 const FAMILY_PRODUCTIONS = [
  '타키포오몬스터전쟁의서막더좀비',
@@ -29,6 +30,7 @@ const FAMILY_PRODUCTIONS = [
  '번개맨시즌3엄마아빠가사라진날',
  '트니트니뮤지컬트니와프렌즈꿈나라마법사',
  '소원을담은의류수거함',
+ '김동희세계관환장RPG핵쟁이마왕과의대결',
 ];
 // 어린이 캐릭터 공연: 제목에 캐릭터 이름이 있으면 가족 공연으로 본다
 const KIDS_BRANDS = /아기상어|핑크퐁|뽀로로|꼬마버스타요|캐치티니핑|티니핑|브레드이발소|신비아파트|코코몽|로보카폴리|미니특공대|슈퍼윙스/;
@@ -40,14 +42,21 @@ export function isFamilyOpening({ id, title }) {
   || FAMILY_PRODUCTIONS.some(known => name.includes(known));
 }
 
-// 인천 티켓링크 공지를 서울 광림아트센터 공연(PF300974)에 연결하지 않는다.
-export function unlinkIncheonOpening(record) {
- if (record.mt20id !== 'PF300974') return record;
+// 지방 공연 공지를 다른 지역의 기존 작품으로 잘못 연결하지 않는다.
+// 확인된 원문 ID/URL과 잘못 연결된 서울 ID가 모두 일치할 때만 보류한다.
+export function unlinkRegionalOpening(record) {
  const id = record.id ?? '';
- const known = id === 'ticketlink-66813' || id === 'announcement-7baecfe5b7a1852c48c5'
-  || /^https:\/\/(?:[\w-]+\.)?ticketlink\.co\.kr\/help\/notice\/66813\/?(?:[?#]|$)/.test(record.url ?? '');
- return known ? { ...record, mt20id: null } : record;
+ const url = record.url ?? record.sourceUrl ?? '';
+ const incheon = record.mt20id === 'PF300974' && (
+  id === 'ticketlink-66813' || id === 'announcement-7baecfe5b7a1852c48c5'
+  || /^https:\/\/(?:[\w-]+\.)?ticketlink\.co\.kr\/help\/notice\/66813\/?(?:[?#]|$)/.test(url));
+ const pyeongtaek = record.mt20id === 'PF302677' && (
+  id === 'ticketlink-66922' || id === 'announcement-ceda745c13857611bef8' || id.startsWith('ticketlink-66922-')
+  || /^https:\/\/(?:[\w-]+\.)?ticketlink\.co\.kr\/help\/notice\/66922\/?(?:[?#]|$)/.test(url));
+ return incheon || pyeongtaek ? { ...record, mt20id: null } : record;
 }
+// 기존 수집기가 사용하던 함수명도 동일한 보호 규칙으로 유지한다.
+export const unlinkIncheonOpening = unlinkRegionalOpening;
 
 export function mergeOpenings(auto,manual) {
  auto=auto.map(unlinkIncheonOpening);manual=manual.map(unlinkIncheonOpening);

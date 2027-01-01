@@ -36,3 +36,9 @@ test('filters both retained and manual rows, including repeated merges', () => {
  assert.deepEqual(merged.map(o=>o.id), expected);
  assert.deepEqual(mergeOpenings(merged, family).map(o=>o.id), expected);
 });
+
+test('NOL 공식 아동·가족극으로 확인된 환장 RPG 용인 두 예매처만 제외', () => {
+  assert.equal(isFamilyOpening(row('nol-26018259','판타지 어드벤처 뮤지컬 〈김동희 세계관 - 환장 RPG : 핵쟁이 마왕과의 대결〉 - 용인')),true);
+  assert.equal(isFamilyOpening(row('ticketlink-66941','뮤지컬 환장 RPG - 용인')),true);
+  assert.equal(isFamilyOpening(row('unmatched','판타지 어드벤처 뮤지컬 〈다른 작품〉')),false);
+});
