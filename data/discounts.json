@@ -638,7 +638,7 @@
   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13532",
   "source": "멜론티켓",
   "status": "verified",
-  "checkedAt": "2026-12-31"
+  "checkedAt": "2027-01-01"
  },
  {
   "id": "melon-13447-2026쇼노트할인",
@@ -651,7 +651,7 @@
   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13447",
   "source": "멜론티켓",
   "status": "verified",
-  "checkedAt": "2026-12-31"
+  "checkedAt": "2027-01-01"
  },
  {
   "id": "yes24-19021-국가유공자할인",
@@ -687,7 +687,7 @@
   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13532",
   "source": "멜론티켓",
   "status": "verified",
-  "checkedAt": "2026-12-31"
+  "checkedAt": "2027-01-01"
  },
  {
   "id": "melon-13447-국가유공자할인",
@@ -699,7 +699,7 @@
   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13447",
   "source": "멜론티켓",
   "status": "verified",
-  "checkedAt": "2026-12-31"
+  "checkedAt": "2027-01-01"
  },
  {
   "id": "yes24-18805-국가유공자할인",
@@ -757,12 +757,12 @@
   "title": "두 도시 이야기 [서울]",
   "discountName": "문화가 있는 수요일 할인",
   "rate": "10%·15%",
-  "seats": "VIP석·A석",
+  "seats": "VIP석·R석·S석·A석",
   "vendor": "멜론티켓",
   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13532",
   "source": "멜론티켓",
   "status": "verified",
-  "checkedAt": "2026-12-31"
+  "checkedAt": "2027-01-01"
  },
  {
   "id": "melon-13447-문화가있는수요일할인",
@@ -770,12 +770,12 @@
   "title": "두 도시 이야기 [서울]",
   "discountName": "문화가 있는 수요일 할인",
   "rate": "10%·15%",
-  "seats": "VIP석·A석",
+  "seats": "VIP석·R석·S석·A석",
   "vendor": "멜론티켓",
   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13447",
   "source": "멜론티켓",
   "status": "verified",
-  "checkedAt": "2026-12-31"
+  "checkedAt": "2027-01-01"
  },
  {
   "id": "yes24-19021-수험생할인",
@@ -814,7 +814,7 @@
   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13532",
   "source": "멜론티켓",
   "status": "verified",
-  "checkedAt": "2026-12-31"
+  "checkedAt": "2027-01-01"
  },
  {
   "id": "melon-13447-수험생할인",
@@ -827,7 +827,7 @@
   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13447",
   "source": "멜론티켓",
   "status": "verified",
-  "checkedAt": "2026-12-31"
+  "checkedAt": "2027-01-01"
  },
  {
   "id": "yes24-19021-장애인할인",
@@ -887,7 +887,7 @@
   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13532",
   "source": "멜론티켓",
   "status": "verified",
-  "checkedAt": "2026-12-31"
+  "checkedAt": "2027-01-01"
  },
  {
   "id": "melon-13447-장애인할인",
@@ -899,7 +899,7 @@
   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13447",
   "source": "멜론티켓",
   "status": "verified",
-  "checkedAt": "2026-12-31"
+  "checkedAt": "2027-01-01"
  },
  {
   "id": "yes24-19021-청소년할인",
@@ -959,12 +959,12 @@
   "title": "두 도시 이야기 [서울]",
   "discountName": "청소년 할인",
   "rate": "30%",
-  "seats": "A석",
+  "seats": "R석·S석·A석",
   "vendor": "멜론티켓",
   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13532",
   "source": "멜론티켓",
   "status": "verified",
-  "checkedAt": "2026-12-31"
+  "checkedAt": "2027-01-01"
  },
  {
   "id": "melon-13447-청소년할인",
@@ -972,12 +972,12 @@
   "title": "두 도시 이야기 [서울]",
   "discountName": "청소년 할인",
   "rate": "30%",
-  "seats": "A석",
+  "seats": "R석·S석·A석",
   "vendor": "멜론티켓",
   "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13447",
   "source": "멜론티켓",
   "status": "verified",
-  "checkedAt": "2026-12-31"
+  "checkedAt": "2027-01-01"
  },
  {
   "id": "yes24-18771-4차조기예매할인",

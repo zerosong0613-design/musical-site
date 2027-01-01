@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T01:47:10.650Z",
+ "generatedAt": "2027-01-01T01:58:29.430Z",
  "shows": [
   {
    "id": "PF229985",
@@ -4076,6 +4076,46 @@
    "droppedAt": "2026-12-04"
   },
   {
+   "id": "PF306459",
+   "title": "다이스 낭독공연",
+   "from": "2026-12-31",
+   "to": "2026-12-31",
+   "openrun": false,
+   "venue": "KT&G 상상마당 대치아트홀 (KT&G 상상마당 대치아트홀)",
+   "venueId": "FC000052",
+   "hallId": "FC000052-01",
+   "seats": 422,
+   "large": false,
+   "child": "N",
+   "cast": "김찬종, 이효은, 문경초, 김보근, 장민수, 옥경민, 박혜원 등",
+   "images": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF306459_202611161110276790.jpg"
+   ],
+   "area": "서울특별시",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF306459_261116_111027.gif",
+   "state": "공연중",
+   "prices": "전석 20,000원",
+   "times": "목요일(19:30)",
+   "runtime": "2시간",
+   "age": "만 13세 이상",
+   "producer": "",
+   "company": "컬처마인",
+   "planner": "컬처마인",
+   "host": "(재)예술경영지원센터",
+   "supervisor": "컬처마인",
+   "license": false,
+   "creative": true,
+   "links": [
+    {
+     "name": "놀유니버스",
+     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016063"
+    }
+   ],
+   "registeredAt": "2026-11-16 11:10:28",
+   "updatedAt": "2026-11-16 15:00:03.091877",
+   "droppedAt": "2027-01-01"
+  },
+  {
    "id": "PF306469",
    "title": "김의 나라 리딩 쇼케이스",
    "from": "2026-12-01",
@@ -4477,6 +4517,50 @@
    "droppedAt": "2026-12-28"
   },
   {
+   "id": "PF307133",
+   "title": "비트드라마, 블랙홀 (BLACK HOLE)",
+   "from": "2026-12-21",
+   "to": "2026-12-31",
+   "openrun": false,
+   "venue": "소극장 성북오름 (소극장 성북오름)",
+   "venueId": "FC004866",
+   "hallId": "FC004866-01",
+   "seats": 101,
+   "large": false,
+   "child": "N",
+   "cast": "심완준, 강호석, 박진성, 최동혁, 백석, 김하린, 나은비 등",
+   "images": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307133_202612080602044180.jpg"
+   ],
+   "area": "서울특별시",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307133_261208_180204.gif",
+   "state": "공연중",
+   "prices": "전석 40,000원",
+   "times": "월요일 ~ 목요일(19:30), 금요일(16:00), 토요일 ~ 일요일(16:00)",
+   "runtime": "1시간 20분",
+   "age": "전체 관람가",
+   "producer": "극단 불휘",
+   "company": "극단 불휘, 극단 불휘",
+   "planner": "극단 불휘",
+   "host": "극단 불휘",
+   "supervisor": "극단 불휘",
+   "license": false,
+   "creative": true,
+   "links": [
+    {
+     "name": "네이버N예약",
+     "url": "https://booking.naver.com/booking/12/bizes/1769603"
+    },
+    {
+     "name": "놀유니버스",
+     "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015888"
+    }
+   ],
+   "registeredAt": "2026-11-23 10:32:36",
+   "updatedAt": "2026-12-09 15:00:03.172044",
+   "droppedAt": "2027-01-01"
+  },
+  {
    "id": "PF307151",
    "title": "그레이하우스 낭독공연",
    "from": "2026-11-30",
@@ -4586,6 +4670,50 @@
    "registeredAt": "2026-11-24 10:25:53",
    "updatedAt": "2026-11-24 15:00:03.04272",
    "droppedAt": "2026-12-12"
+  },
+  {
+   "id": "PF307325",
+   "title": "드리머스",
+   "from": "2026-12-30",
+   "to": "2026-12-31",
+   "openrun": false,
+   "venue": "세종문화회관 (세종M씨어터)",
+   "venueId": "FC000020",
+   "hallId": "FC000020-03",
+   "seats": 609,
+   "large": true,
+   "child": "N",
+   "cast": "유시몬, 이한길, 한소라, 채승원, 이영석, 정현수, 안휘목 등",
+   "images": [
+    "https://www.kopis.or.kr/upload/pfmIntroImage/PF_PF307325_202611241232450200.png"
+   ],
+   "area": "서울특별시",
+   "poster": "https://www.kopis.or.kr/upload/pfmPoster/PF_PF307325_261124_122947.gif",
+   "state": "공연중",
+   "prices": "전석 50,000원",
+   "times": "수요일(14:00,19:30), 목요일(14:00)",
+   "runtime": "1시간 10분",
+   "age": "12개월 이상",
+   "producer": "",
+   "company": "(사)라하프 (극단 라하프)",
+   "planner": "(사)라하프 (극단 라하프)",
+   "host": "(사)라하프 (극단 라하프)",
+   "supervisor": "(사)라하프 (극단 라하프)",
+   "license": false,
+   "creative": true,
+   "links": [
+    {
+     "name": "세종문화회관",
+     "url": "https://www.sejongpac.or.kr/portal/performance/performance/performTicket.do?performIdx=37885&menuNo=200320"
+    },
+    {
+     "name": "예스24",
+     "url": "https://ticket.yes24.com/Perf/61208"
+    }
+   ],
+   "registeredAt": "2026-11-24 12:29:48",
+   "updatedAt": "2026-11-30 14:39:27",
+   "droppedAt": "2027-01-01"
   },
   {
    "id": "PF307443",
