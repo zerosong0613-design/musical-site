@@ -1637,6 +1637,19 @@
   "checkedAt": "2027-01-01"
  },
  {
+  "id": "ticketlink-66828-청소년할인",
+  "mt20id": "PF302677",
+  "title": "미세스 다웃파이어 [서울]",
+  "discountName": "청소년 할인",
+  "rate": "20%",
+  "seats": "S석·A석",
+  "vendor": "티켓링크",
+  "url": "https://www.ticketlink.co.kr/help/notice/66828",
+  "source": "티켓링크",
+  "status": "verified",
+  "checkedAt": "2027-01-01"
+ },
+ {
   "id": "ticketlink-66922-장애인및국가유공자할인",
   "mt20id": null,
   "title": "미세스 다웃파이어 [평택]",
@@ -1659,19 +1672,6 @@
   "url": "https://www.ticketlink.co.kr/help/notice/66922",
   "source": "티켓링크",
   "status": "review_needed",
-  "checkedAt": "2027-01-01"
- },
- {
-  "id": "ticketlink-66828-청소년할인",
-  "mt20id": "PF302677",
-  "title": "미세스 다웃파이어 [서울]",
-  "discountName": "청소년 할인",
-  "rate": "20%",
-  "seats": "S석·A석",
-  "vendor": "티켓링크",
-  "url": "https://www.ticketlink.co.kr/help/notice/66828",
-  "source": "티켓링크",
-  "status": "verified",
   "checkedAt": "2027-01-01"
  },
  {
@@ -2602,31 +2602,6 @@
   "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=18937",
   "source": "예스24",
   "status": "verified",
-  "checkedAt": "2027-01-01"
- },
- {
-  "id": "ticketlink-66854-상시예매할인",
-  "mt20id": null,
-  "title": "판타지 어드벤처 뮤지컬 <김동희 세계관 - 환장 RPG : 핵쟁이 마왕과의 대결> - 고양 티켓오픈 안내",
-  "discountName": "상시예매할인",
-  "rate": "42%",
-  "vendor": "티켓링크",
-  "url": "https://www.ticketlink.co.kr/help/notice/66854",
-  "source": "티켓링크",
-  "status": "review_needed",
-  "checkedAt": "2027-01-01"
- },
- {
-  "id": "ticketlink-66941-RPGR석46000원상시할인RPGS석3900",
-  "mt20id": null,
-  "title": "판타지 어드벤처 뮤지컬 <김동희 세계관 - 환장 RPG : 핵쟁이 마왕과의 대결> - 용인 티켓오픈 안내",
-  "discountName": "RPG R석 – 46,000원 상시할인 RPG S석 – 39,000원 상",
-  "rate": "40%·50%",
-  "seats": "R석·S석",
-  "vendor": "티켓링크",
-  "url": "https://www.ticketlink.co.kr/help/notice/66941",
-  "source": "티켓링크",
-  "status": "review_needed",
   "checkedAt": "2027-01-01"
  },
  {
