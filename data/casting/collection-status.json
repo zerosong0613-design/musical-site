@@ -1,36 +1,36 @@
 {
-  "checkedAt": "2027-01-01",
+  "checkedAt": "2027-01-02",
   "shows": [
     {
       "mt20id": "PF235543",
       "title": "난타 [명동]",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "resident",
       "label": "상설 공연·회차별 스케줄표 없음"
     },
     {
       "mt20id": "PF242666",
       "title": "페인터즈 [서대문전용관]",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "resident",
       "label": "상설 공연·회차별 스케줄표 없음"
     },
     {
       "mt20id": "PF247938",
       "title": "점프 JUMP",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "resident",
       "label": "상설 공연·회차별 스케줄표 없음"
     },
     {
       "mt20id": "PF292160",
       "title": "겨울왕국 [서울]",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "collected",
       "label": "캐스팅 확보",
-      "from": "2027-01-01",
+      "from": "2027-01-02",
       "to": "2027-03-01",
-      "rows": 73,
+      "rows": 71,
       "dataCheckedAt": "2027-01-01",
       "sourceIssues": [
         {
@@ -42,12 +42,12 @@
     {
       "mt20id": "PF296104",
       "title": "콰이어 오브 맨 [대학로]",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "collected",
       "label": "캐스팅 확보",
-      "from": "2027-01-01",
+      "from": "2027-01-02",
       "to": "2027-01-03",
-      "rows": 5,
+      "rows": 4,
       "dataCheckedAt": "2026-12-27",
       "sourceIssues": [
         {
@@ -59,13 +59,13 @@
     {
       "mt20id": "PF299346",
       "title": "렛미플라이 [서울]",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "collected",
       "label": "캐스팅 확보",
-      "from": "2027-01-01",
+      "from": "2027-01-02",
       "to": "2027-01-03",
-      "rows": 6,
-      "dataCheckedAt": "2027-01-01",
+      "rows": 4,
+      "dataCheckedAt": "2027-01-02",
       "sourceIssues": [
         {
           "url": "https://ticket.yes24.com/Perf/59852",
@@ -80,25 +80,25 @@
     {
       "mt20id": "PF302270",
       "title": "V 에버 애프터 [대학로]",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "collected",
       "label": "캐스팅 확보",
-      "from": "2027-01-01",
+      "from": "2027-01-02",
       "to": "2027-01-17",
-      "rows": 24,
-      "dataCheckedAt": "2027-01-01",
+      "rows": 22,
+      "dataCheckedAt": "2027-01-02",
       "sourceIssues": []
     },
     {
       "mt20id": "PF301746",
       "title": "마하고니 [대학로]",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "collected",
       "label": "캐스팅 확보",
-      "from": "2027-01-01",
+      "from": "2027-01-02",
       "to": "2027-01-24",
-      "rows": 35,
-      "dataCheckedAt": "2027-01-01",
+      "rows": 34,
+      "dataCheckedAt": "2027-01-02",
       "sourceIssues": [
         {
           "url": "https://ticket.yes24.com/Perf/60316",
@@ -109,13 +109,13 @@
     {
       "mt20id": "PF300974",
       "title": "두 도시 이야기 [서울]",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "collected",
       "label": "캐스팅 확보",
-      "from": "2027-01-01",
+      "from": "2027-01-02",
       "to": "2027-02-08",
-      "rows": 46,
-      "dataCheckedAt": "2027-01-01",
+      "rows": 44,
+      "dataCheckedAt": "2027-01-02",
       "sourceIssues": [
         {
           "url": "https://ticket.yes24.com/Perf/60128",
@@ -126,24 +126,24 @@
     {
       "mt20id": "PF302516",
       "title": "레베카 [서울]",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "collected",
       "label": "캐스팅 확보",
-      "from": "2027-01-01",
+      "from": "2027-01-02",
       "to": "2027-02-19",
-      "rows": 61,
-      "dataCheckedAt": "2027-01-01",
+      "rows": 59,
+      "dataCheckedAt": "2027-01-02",
       "sourceIssues": []
     },
     {
       "mt20id": "PF303673",
       "title": "여신님이 보고 계셔 [대학로]",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "collected",
       "label": "캐스팅 확보",
-      "from": "2027-01-01",
+      "from": "2027-01-02",
       "to": "2027-02-14",
-      "rows": 67,
+      "rows": 65,
       "dataCheckedAt": "2026-12-31",
       "sourceIssues": [
         {
@@ -155,13 +155,13 @@
     {
       "mt20id": "PF304086",
       "title": "닥터 두리틀 [대학로]",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "collected",
       "label": "캐스팅 확보",
-      "from": "2027-01-01",
+      "from": "2027-01-02",
       "to": "2027-01-24",
-      "rows": 39,
-      "dataCheckedAt": "2027-01-01",
+      "rows": 37,
+      "dataCheckedAt": "2027-01-02",
       "sourceIssues": [
         {
           "url": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79527",
@@ -172,12 +172,12 @@
     {
       "mt20id": "PF305670",
       "title": "로미오와 줄리엣",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "collected",
       "label": "캐스팅 확보",
-      "from": "2027-01-01",
+      "from": "2027-01-02",
       "to": "2027-01-31",
-      "rows": 36,
+      "rows": 35,
       "dataCheckedAt": "2027-01-01",
       "sourceIssues": [
         {
@@ -189,49 +189,49 @@
     {
       "mt20id": "PF302677",
       "title": "미세스 다웃파이어 [서울]",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "collected",
       "label": "캐스팅 확보",
-      "from": "2027-01-01",
+      "from": "2027-01-02",
       "to": "2027-02-21",
-      "rows": 65,
-      "dataCheckedAt": "2027-01-01",
+      "rows": 63,
+      "dataCheckedAt": "2027-01-02",
       "sourceIssues": []
     },
     {
       "mt20id": "PF303043",
       "title": "스위니토드 (SWEENEY TODD)",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "collected",
       "label": "캐스팅 확보",
-      "from": "2027-01-01",
+      "from": "2027-01-02",
       "to": "2027-03-01",
-      "rows": 79,
-      "dataCheckedAt": "2027-01-01",
+      "rows": 78,
+      "dataCheckedAt": "2027-01-02",
       "sourceIssues": []
     },
     {
       "mt20id": "PF302015",
       "title": "시카고 [서울]",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "collected",
       "label": "캐스팅 확보",
-      "from": "2027-01-01",
+      "from": "2027-01-02",
       "to": "2027-02-21",
-      "rows": 61,
-      "dataCheckedAt": "2027-01-01",
+      "rows": 59,
+      "dataCheckedAt": "2027-01-02",
       "sourceIssues": []
     },
     {
       "mt20id": "PF304963",
       "title": "윌리엄과 윌리엄의 윌리엄들",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "collected",
       "label": "캐스팅 확보",
-      "from": "2027-01-01",
+      "from": "2027-01-02",
       "to": "2027-01-24",
-      "rows": 32,
-      "dataCheckedAt": "2027-01-01",
+      "rows": 31,
+      "dataCheckedAt": "2027-01-02",
       "sourceIssues": [
         {
           "url": "https://ticket.yes24.com/Perf/60836",
@@ -242,12 +242,12 @@
     {
       "mt20id": "PF305507",
       "title": "아가사 AGATHA [대학로]",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "collected",
       "label": "캐스팅 확보",
-      "from": "2027-01-01",
+      "from": "2027-01-02",
       "to": "2027-01-31",
-      "rows": 42,
+      "rows": 40,
       "dataCheckedAt": "2026-12-27",
       "sourceIssues": [
         {
@@ -259,13 +259,13 @@
     {
       "mt20id": "PF305499",
       "title": "풍월주",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "collected",
       "label": "캐스팅 확보",
-      "from": "2027-01-01",
+      "from": "2027-01-02",
       "to": "2027-01-24",
-      "rows": 28,
-      "dataCheckedAt": "2027-01-01",
+      "rows": 26,
+      "dataCheckedAt": "2027-01-02",
       "sourceIssues": [
         {
           "url": "https://ticket.yes24.com/Perf/60967",
@@ -280,12 +280,12 @@
     {
       "mt20id": "PF302744",
       "title": "식스 더 뮤지컬 (SIX THE MUSICAL)",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "collected",
       "label": "캐스팅 확보",
-      "from": "2027-01-01",
+      "from": "2027-01-02",
       "to": "2027-02-14",
-      "rows": 53,
+      "rows": 52,
       "dataCheckedAt": "2026-12-31",
       "sourceIssues": [
         {
@@ -297,12 +297,12 @@
     {
       "mt20id": "PF304068",
       "title": "앨런 튜링 [대학로]",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "collected",
       "label": "캐스팅 확보",
-      "from": "2027-01-01",
+      "from": "2027-01-02",
       "to": "2027-02-09",
-      "rows": 48,
+      "rows": 46,
       "dataCheckedAt": "2026-12-29",
       "sourceIssues": [
         {
@@ -318,24 +318,24 @@
     {
       "mt20id": "PF306985",
       "title": "나르치스와 골드문트",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "collected",
       "label": "캐스팅 확보",
-      "from": "2027-01-01",
+      "from": "2027-01-02",
       "to": "2027-01-31",
-      "rows": 42,
-      "dataCheckedAt": "2027-01-01",
+      "rows": 40,
+      "dataCheckedAt": "2027-01-02",
       "sourceIssues": []
     },
     {
       "mt20id": "PF302842",
       "title": "오페라의 유령 40주년 스페셜 시즌",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "collected",
       "label": "캐스팅 확보",
-      "from": "2027-01-01",
+      "from": "2027-01-02",
       "to": "2027-02-28",
-      "rows": 74,
+      "rows": 72,
       "dataCheckedAt": "2026-12-28",
       "sourceIssues": [
         {
@@ -347,13 +347,13 @@
     {
       "mt20id": "PF305999",
       "title": "얼음나무 숲 [대학로]",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "collected",
       "label": "캐스팅 확보",
-      "from": "2027-01-01",
+      "from": "2027-01-02",
       "to": "2027-02-14",
-      "rows": 54,
-      "dataCheckedAt": "2027-01-01",
+      "rows": 53,
+      "dataCheckedAt": "2027-01-02",
       "sourceIssues": [
         {
           "url": "https://ticket.yes24.com/Perf/61028",
@@ -368,7 +368,7 @@
     {
       "mt20id": "PF301001",
       "title": "광화문 연가 [수원]",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "collected",
       "label": "캐스팅 확보",
       "from": "2027-01-02",
@@ -380,7 +380,7 @@
     {
       "mt20id": "PF309301",
       "title": "실비아, 살다",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "not_found_in_checked_page",
       "label": "확인한 이미지에 회차별 캐스팅표 없음",
       "sourceCheckedAt": "2026-12-27"
@@ -388,7 +388,7 @@
     {
       "mt20id": "PF308266",
       "title": "The Mission: K 새벽을 연 사람들",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "collected",
       "label": "캐스팅 확보",
       "from": "2027-01-13",
@@ -405,19 +405,19 @@
     {
       "mt20id": "PF309292",
       "title": "오셀로와 이아고 [대학로]",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "collected",
       "label": "캐스팅 확보",
       "from": "2027-01-14",
       "to": "2027-01-31",
       "rows": 19,
-      "dataCheckedAt": "2027-01-01",
+      "dataCheckedAt": "2027-01-02",
       "sourceIssues": []
     },
     {
       "mt20id": "PF309153",
       "title": "클래식",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "collected",
       "label": "캐스팅 확보",
       "from": "2027-01-15",
@@ -429,13 +429,13 @@
     {
       "mt20id": "PF308634",
       "title": "모차르트!",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "collected",
       "label": "캐스팅 확보",
       "from": "2027-01-16",
       "to": "2027-01-31",
       "rows": 21,
-      "dataCheckedAt": "2027-01-01",
+      "dataCheckedAt": "2027-01-02",
       "sourceIssues": [
         {
           "url": "https://ticket.yes24.com/Perf/61507",
@@ -446,7 +446,7 @@
     {
       "mt20id": "PF308733",
       "title": "이상한 변호사 우영우",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "collected",
       "label": "캐스팅 확보",
       "from": "2027-01-17",
@@ -467,7 +467,7 @@
     {
       "mt20id": "PF309438",
       "title": "산타, M I OK 낭독공연",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "not_found_in_checked_page",
       "label": "확인한 이미지에 회차별 캐스팅표 없음",
       "sourceCheckedAt": "2026-12-27"
@@ -475,7 +475,7 @@
     {
       "mt20id": "PF306119",
       "title": "해밀턴 내한공연 (Musical HAMILTON) [서울]",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "not_found_in_checked_page",
       "label": "확인한 이미지에 회차별 캐스팅표 없음",
       "sourceCheckedAt": "2026-12-27",
@@ -489,7 +489,7 @@
     {
       "mt20id": "PF309040",
       "title": "캣츠 내한공연 (Musical CATS) [평택]",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "not_found_in_checked_page",
       "label": "확인한 이미지에 회차별 캐스팅표 없음",
       "sourceCheckedAt": "2026-12-27",
@@ -503,7 +503,7 @@
     {
       "mt20id": "PF309019",
       "title": "신과 함께: 저승편 [서울]",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "collected",
       "label": "캐스팅 확보",
       "from": "2027-01-23",
@@ -515,19 +515,19 @@
     {
       "mt20id": "PF308829",
       "title": "워더링하이츠 (WUTHERING HEIGHTS) 월드 프리미어",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "collected",
       "label": "캐스팅 확보",
       "from": "2027-01-26",
       "to": "2027-02-09",
       "rows": 19,
-      "dataCheckedAt": "2027-01-01",
+      "dataCheckedAt": "2027-01-02",
       "sourceIssues": []
     },
     {
       "mt20id": "PF309767",
       "title": "109 합창단 [용인]",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "not_found_in_checked_page",
       "label": "확인한 이미지에 회차별 캐스팅표 없음",
       "sourceCheckedAt": "2026-12-31"
@@ -535,7 +535,7 @@
     {
       "mt20id": "PF308269",
       "title": "캣츠 내한공연 (Musical CATS) [성남]",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "not_found_in_checked_page",
       "label": "확인한 이미지에 회차별 캐스팅표 없음",
       "sourceCheckedAt": "2026-12-27"
@@ -543,7 +543,7 @@
     {
       "mt20id": "PF309806",
       "title": "미스터 이브 (Mr. EVE) 리딩 쇼케이스",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "not_found_in_checked_page",
       "label": "확인한 이미지에 회차별 캐스팅표 없음",
       "sourceCheckedAt": "2026-12-31"
@@ -551,31 +551,31 @@
     {
       "mt20id": "PF309453",
       "title": "미아 파밀리아 [대학로]",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "collected",
       "label": "캐스팅 확보",
       "from": "2027-02-02",
       "to": "2027-02-14",
       "rows": 17,
-      "dataCheckedAt": "2027-01-01",
+      "dataCheckedAt": "2027-01-02",
       "sourceIssues": []
     },
     {
       "mt20id": "PF308642",
       "title": "쉐도우 [대학로]",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "collected",
       "label": "캐스팅 확보",
       "from": "2027-02-13",
       "to": "2027-02-21",
       "rows": 13,
-      "dataCheckedAt": "2027-01-01",
+      "dataCheckedAt": "2027-01-02",
       "sourceIssues": []
     },
     {
       "mt20id": "PF309359",
       "title": "두 도시 이야기 [인천]",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "collected",
       "label": "캐스팅 확보",
       "from": "2027-02-20",
@@ -587,7 +587,7 @@
     {
       "mt20id": "PF236349",
       "title": "난타 [홍대]",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "resident",
       "label": "상설 공연·회차별 스케줄표 없음"
     }
@@ -596,7 +596,7 @@
     {
       "mt20id": null,
       "title": "스타크로스드",
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "status": "excluded",
       "label": "수집 대상 제외",
       "reason": "현재 자동수집은 뮤지컬 장르를 대상으로 하므로 연극은 수집 대상에서 제외됩니다.",
