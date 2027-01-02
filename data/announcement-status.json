@@ -1,5 +1,5 @@
 {
- "checkedAt": "2027-01-02T02:08:17.472Z",
+ "checkedAt": "2027-01-02T07:45:25.524Z",
  "sources": [
   {
    "url": "https://ticket.yes24.com/New/Notice/NoticeMain.aspx#id=19042",
@@ -50,13 +50,13 @@
    "source": "네이버 블로그",
    "query": "뮤지컬 티켓 오픈",
    "status": "checked",
-   "matches": 3
+   "matches": 5
   },
   {
    "source": "네이버 블로그",
    "query": "뮤지컬 캐스팅 스케줄",
    "status": "checked",
-   "matches": 17
+   "matches": 16
   },
   {
    "source": "네이버 웹문서",
@@ -108,7 +108,7 @@
   },
   {
    "url": "http://www.breaknews.com/1265504",
-   "status": "review_needed"
+   "status": "fetch_failed"
   },
   {
    "url": "https://www.sportsseoul.com/news/read/1659753?ref=naver",
@@ -136,6 +136,22 @@
   },
   {
    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16306407",
+   "status": "review_needed"
+  },
+  {
+   "url": "https://blog.naver.com/owaaaaa2/224540236098",
+   "status": "review_needed"
+  },
+  {
+   "url": "https://blog.naver.com/sinazugawa/224539098702",
+   "status": "review_needed"
+  },
+  {
+   "url": "https://blog.naver.com/qkffps1067/224540415539",
+   "status": "review_needed"
+  },
+  {
+   "url": "https://blog.naver.com/owaaaaa2/224540215639",
    "status": "review_needed"
   }
  ]
